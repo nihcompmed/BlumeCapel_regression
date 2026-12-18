@@ -1,0 +1,34 @@
+{
+  "python_bin": "python",
+  "datasets": ["HighRhoNoise"],
+  "train_sizes": [30],
+  "rho_values": [0.925],
+  "sigma_values": [0.05, 0.15, 0.30, 0.45, 0.60],
+  "methods": ["bc_full", "vg"],
+  "repeats": [
+    0, 1, 2, 3, 4, 5, 6, 7, 8, 9,
+    10, 11, 12, 13, 14, 15, 16, 17, 18, 19
+  ],
+  "path_seeds": [0, 1, 2, 3, 4],
+  "directions": ["forward", "backward"],
+  "gamma_grid_old_bc": [
+    0.25, 0.5, 0.75, 1.0, 1.25, 1.5, 1.75, 2.0,
+    2.25, 2.5, 2.75, 3.0, 3.25, 3.5, 3.75, 4.0,
+    4.25, 4.5, 4.75, 5.0, 5.5, 6.0, 7.0, 8.0,
+    9.0, 10.0, 12.0, 15.0
+  ],
+  "steps_per_gamma": 3000,
+  "eval_every": 50,
+  "delta": 0.0,
+  "lr": 0.03,
+  "lr_final": 0.00001,
+  "batch_size": 999999,
+  "support_k_max": 80,
+  "base_seed": 26100824,
+  "device": "cpu",
+  "restore_best_per_gamma": true,
+  "compress": false,
+  "overwrite": false,
+  "paths_per_swarm_row": 8,
+  "max_swarm_rows": 1000
+}

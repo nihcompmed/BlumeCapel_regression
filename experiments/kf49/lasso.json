@@ -1,0 +1,89 @@
+{
+  "status": "prepared_not_submitted",
+  "method": "our transcription of Wu-Yang-Liu 2014 nonnegative LASSO multiplicative updates",
+  "references": {
+    "paper_doi": "10.1016/j.csda.2013.08.012",
+    "data": "inputs/kf49_semisynthetic_pilot.npz",
+    "data_sha256": "c677e13048c53b4ccb400aecab2941f7f4aed5ab23dc63780717195eee24a65b",
+    "implementation": "nonneg_lasso_mu_v01.py",
+    "protocol": "PROTOCOL_v01.txt",
+    "convergence_amendment": "CONVERGENCE_v03.txt"
+  },
+  "objective": "||y-X beta||^2/(2n)+alpha*sum(beta), beta>=0; paper lambda_n=2*n*alpha",
+  "algorithm": {
+    "update": "Eq. (6) simultaneous multiplicative update with Eq. (7) quadratic coefficients",
+    "initialization": "independent_uniform_1/49",
+    "initialization_source": "benchmark choice, not specified by the paper",
+    "warm_start": false,
+    "author_released_code": false
+  },
+  "search": {
+    "K_targets": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fractions": 601,
+    "grid": "unique(linspace(1,.8,201),geomspace(.8,1e-5,401)), descending",
+    "alpha_max": "max(0,max(X_train.T@y_train/n))",
+    "selection": "minimum validation RMSE over all converged exact-K candidates",
+    "tie_rule": "first descending-alpha candidate",
+    "bisection": false,
+    "first_exact_K_stopping": false
+  },
+  "numerical_controls": {
+    "support_tolerance": 1e-08,
+    "coefficient_tolerance": 1e-09,
+    "kkt_tolerance": 1e-10,
+    "nominal_iteration_cap": 1000000,
+    "check_every": 10,
+    "automatic_cap_extension": false,
+    "convergence": "relative coefficient change, threshold-aware KKT and complementarity",
+    "status_codes": {
+      "0": "converged",
+      "1": "iteration cap",
+      "2": "undefined update",
+      "3": "nonfinite update"
+    }
+  },
+  "evaluation": {
+    "cases": 1472,
+    "candidates": 884672,
+    "K_targets": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "preprocessing": "frozen raw uncentered unstandardized data, no intercept",
+    "validation_and_test": "zero beta<=1e-8, use retained coefficients",
+    "post_selection_refit": false,
+    "missing_K": "unavailable, never force a top-K subset",
+    "test_based_tuning": false,
+    "NRMSE": "||test residual||/||test response||",
+    "F1": "2*TP/(K+5)"
+  },
+  "execution": {
+    "array_tasks": 128,
+    "workers_per_task": 1,
+    "cpus_per_task": 1,
+    "memory_gb": 2,
+    "historical_runtime": "historical_runtime_v01.json",
+    "full_run_completed": false,
+    "environment_policy": "same exact pins and user-site policy as successful MCP and SCAD",
+    "full_run_requires_historical_runtime": true
+  }
+}

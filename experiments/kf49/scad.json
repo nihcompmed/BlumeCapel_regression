@@ -1,0 +1,150 @@
+{
+  "status": "prepared_not_submitted",
+  "method": "our objective-consistent implementation of Xia-Yang-Yang nonnegative SCAD multiplicative updates",
+  "scope": "all exact support sizes K=1,...,10 on the frozen KF49 semi-synthetic dataset",
+  "reference_precedence": [
+    "Explicit user instructions and common frozen KF49 evaluation",
+    "Paper objective and explicit shape and initialization choices",
+    "Common MCP numerical controls and dense-grid selection",
+    "Disclosed implementation interpretations"
+  ],
+  "references": {
+    "paper_doi": "10.1016/j.amc.2022.127766",
+    "source_audit": "provenance/SOURCE_CHECK_v01.txt",
+    "implementation_protocol": "PROTOCOL_AND_FAIRNESS.txt",
+    "core": "scad_mu_core_v01_snapshot.py",
+    "data": "inputs/kf49_semisynthetic_pilot.npz",
+    "data_sha256": "c677e13048c53b4ccb400aecab2941f7f4aed5ab23dc63780717195eee24a65b"
+  },
+  "objective": "||y-X beta||^2/(2n) + sum SCAD(beta_j;lambda,a), beta>=0",
+  "algorithm": {
+    "update": "simultaneous multiplicative update with objective-consistent A,b",
+    "shape_grid": [
+      3.7
+    ],
+    "shape_grid_source": "Paper Section 4 fixes a=3.7",
+    "indicator_schedule": "Recompute SCAD regions before every update",
+    "indicator_schedule_provenance": "Our implementation interpretation, not an explicitly repeated instruction in the printed algorithm",
+    "normalization": "A=G-D_middle/(a-1), b=lambda*I_first+a*lambda*I_middle/(a-1)-c; consistent with the stated objective, not the literal printed A,b",
+    "initialization": {
+      "policy": "independent abs(X_train.T@y_train)/n at each lambda",
+      "warm_start": false,
+      "source": "Algorithm 1 initial value; independent restart for every grid value is our benchmark choice"
+    }
+  },
+  "search": {
+    "K_targets": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "penalty_grid_source": "Same fraction construction as completed nonnegative MCP and earlier KF49 SCAD coordinate descent",
+    "linear_fraction_segment": {
+      "start": 1.0,
+      "stop": 0.8,
+      "points": 201
+    },
+    "geometric_fraction_segment": {
+      "start": 0.8,
+      "stop": 1e-05,
+      "points": 401
+    },
+    "remove_duplicate_fractions": true,
+    "fraction_order": "descending",
+    "fractions_per_shape": 601,
+    "candidates_per_case_primary": 601,
+    "upper_penalty": "max_j(max(c_j,0), max(c_j,0)/sqrt((a+1)*G_jj))*(1+1e-10)",
+    "upper_penalty_scope": "inherited coordinatewise zero-solution bound; not a global-optimum certificate",
+    "first_exact_K_stopping": false,
+    "bisection": false,
+    "selection": "For each K separately, minimize validation RMSE over all numerically converged grid candidates with exactly K coefficients above support tolerance",
+    "tie_rule": "first candidate in the fixed shape order and descending penalty order",
+    "missing_K": "report unavailable; do not fill by taking the nearest K or forcing a larger support to K"
+  },
+  "numerical_controls": {
+    "support_tolerance": 1e-08,
+    "coefficient_tolerance": 1e-09,
+    "kkt_tolerance": 1e-10,
+    "nominal_iteration_cap": 20000,
+    "cap_source": "Same 20000 multiplicative-update cap as completed nonnegative MCP; replaces SCAD paper coefficient-change-only termination",
+    "automatic_cap_extension": false,
+    "convergence_checks": "Relative coefficient change<=1e-9, threshold-aware nonnegative KKT<=1e-10, complementarity<=1e-10, checked every 10 iterations",
+    "unconverged_candidates": "ineligible for selection; preserve diagnostics and report coverage",
+    "global_optimality_claim": false,
+    "undefined_update": "Record status 2, exclude unless previous relative change and current KKT and complementarity already meet convergence checks; no floor or alternate solver",
+    "status_codes": {
+      "0": "converged",
+      "1": "iteration_cap",
+      "2": "undefined_update",
+      "3": "nonfinite_update"
+    }
+  },
+  "evaluation": {
+    "response_replicates": 8,
+    "target_R2": [
+      0.7,
+      0.9
+    ],
+    "train_months": [
+      24,
+      36
+    ],
+    "validation_months": 12,
+    "test_months": 12,
+    "rolling_windows_per_condition_and_replicate": 46,
+    "primary_cases": 1472,
+    "total_primary_grid_fits": 884672,
+    "preprocessing": "same frozen raw uncentered and unstandardized data, no intercept",
+    "validation_prediction": "zero beta<=1e-8 and use only the retained coefficients",
+    "test_prediction": "same retained coefficients as validation",
+    "post_selection_refit": false,
+    "NRMSE": "||y_test-X_test beta_retained||/||y_test||",
+    "F1": "2*TP/(K+5), based on exact planted feature identities",
+    "paired_comparison": "For a three-method table, intersect BC, MCP and SCAD case keys at each K, recompute all absolute values and paired differences, report availability separately",
+    "uncertainty": "Average matched windows per response realization, then equal-weight means and sample SD/sqrt(n); report actual n when a realization has no matched windows",
+    "test_based_tuning": false,
+    "paper_adaptations": "Raw uncentered KF49 inputs with no intercept; dense validation-selected grid instead of the paper empirical bisection-like cardinality search",
+    "BC_support_rule": "Historical BC rounds K_soft and retains largest absolute coefficients; penalty methods count beta>1e-8. Compare realized retained K without changing either method."
+  },
+  "initialization_sensitivity": {
+    "status": "not_run_for_SCAD",
+    "rationale": "Use explicit paper start without selecting among alternatives. No initialization-robustness claim."
+  },
+  "execution_status": {
+    "preserve_old_outputs": true,
+    "full_run_completed": false,
+    "required_before_performance_claims": [
+      "Compute-node historical-runtime preflight",
+      "Complete primary run",
+      "Independent all-candidate audit",
+      "Matched-case analysis"
+    ]
+  },
+  "execution": {
+    "scheduler": "Biowulf swarm",
+    "array_tasks": 128,
+    "cases_per_task": [
+      11,
+      12
+    ],
+    "workers_per_task": 1,
+    "shard_plan": "shard_plan_v01.json",
+    "maximum_simultaneous_tasks": 128,
+    "memory_per_task": "2g",
+    "walltime_limit_per_task": "01:00:00",
+    "hyperthreading": false,
+    "changes": "Only work partition and scheduling; same data, objective, grid, starts, tolerances, selection and evaluation.",
+    "environment": "Historical /usr/local/bin/python launcher, Python 3.9.15; exact numerical package versions verified before submission and each fit job. No module load. PYTHON_BIN may override the executable, but not the required versions.",
+    "historical_runtime": "historical_runtime_v01.json",
+    "remote_environment_verified": false,
+    "environment_policy": "Same exact Python/package pins and user-site policy as successful MCP v04; no automatic installation",
+    "compute_node_preflight": "Saved independent scalar and convex references, literal objective-consistent matrix-update checks, zero-lock/undefined-update checks, four full 601-point training/validation grids and independent audit"
+  }
+}

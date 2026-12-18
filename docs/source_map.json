@@ -1,0 +1,2442 @@
+[
+  {
+    "path": "blumecapel/bc.py",
+    "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/scripts/core/train_bc.py",
+    "source_sha256": "b638e8381403e4121de180f3152b4c29db50aaf2cc317634eb3ac9eb95db626e",
+    "sha256": "b638e8381403e4121de180f3152b4c29db50aaf2cc317634eb3ac9eb95db626e",
+    "role": "unchanged numerical implementation",
+    "changed": false
+  },
+  {
+    "path": "blumecapel/vg.py",
+    "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/scripts/core/train_vg.py",
+    "source_sha256": "4b3c169ae4a5e24d11b718fa6de485aa78da83900f3738b5f798e661fff9119f",
+    "sha256": "4b3c169ae4a5e24d11b718fa6de485aa78da83900f3738b5f798e661fff9119f",
+    "role": "unchanged numerical implementation",
+    "changed": false
+  },
+  {
+    "path": "blumecapel/toy_matched_core.py",
+    "source": "Biowulfmirror/bc_biowulftasks/bc260722_task002/scripts/toy_matched_core.py",
+    "source_sha256": "4d4c2e3d491595505832f927321d7b287d9baf76aa5c9615caea423ffb178bbc",
+    "sha256": "4d4c2e3d491595505832f927321d7b287d9baf76aa5c9615caea423ffb178bbc",
+    "role": "unchanged numerical implementation",
+    "changed": false
+  },
+  {
+    "path": "blumecapel/toy_sign_prior.py",
+    "source": "Biowulfmirror/bc_biowulftasks/bc260921_task005_signprior_landscape/scripts/toy_delta_core.py",
+    "source_sha256": "fd4db5f0134dbc2a4dbdd0c1a06e3a36e367d7f68a3f416098e4ac843bba95ab",
+    "sha256": "fd4db5f0134dbc2a4dbdd0c1a06e3a36e367d7f68a3f416098e4ac843bba95ab",
+    "role": "unchanged numerical implementation",
+    "changed": false
+  },
+  {
+    "path": "blumecapel/kf49_variational.py",
+    "source": "Biowulfmirror/bc_biowulftasks/bc260923_task010_kf49_semisynthetic_positive/scripts/bcvg_core.py",
+    "source_sha256": "a68c799535ede00e450afeaf3a18beca34c6e395c4fff5dc02efd9325a05184d",
+    "sha256": "a68c799535ede00e450afeaf3a18beca34c6e395c4fff5dc02efd9325a05184d",
+    "role": "unchanged numerical implementation",
+    "changed": false
+  },
+  {
+    "path": "experiments/toy/_slice_core.py",
+    "source": "Biowulfmirror/bc_biowulftasks/bc260722_task003/scripts/task003_core.py",
+    "source_sha256": "848bccb9764b84f858f2ab3cd9efae8cef96155d2f8c073932a77e7ef1a534b3",
+    "sha256": "936bc5555eec5ebe47dd6630fa83a96c76d733e228d6a29146d409165fe0b5c3",
+    "role": "relocated code",
+    "changed": true
+  },
+  {
+    "path": "experiments/toy/run_scan_worker.py",
+    "source": "Biowulfmirror/bc_biowulftasks/bc260722_task002/scripts/run_scan_worker.py",
+    "source_sha256": "ece7cdb78e6e895682771b41b6ccdc977bab20282a2723f863ef74c7f862688f",
+    "sha256": "201803ea4cd062bc9198d76f0824ba6fec5c82edaa3a0c97173a5d3ab5aa1ce3",
+    "role": "relocated code",
+    "changed": true
+  },
+  {
+    "path": "experiments/toy/check_core.py",
+    "source": "Biowulfmirror/bc_biowulftasks/bc260722_task002/scripts/validate_core.py",
+    "source_sha256": "05826d5115f506523d29cd9ecc0a439b0368317c51d9ca420b1a5487537a79f3",
+    "sha256": "ec1220565a4e6a0f3401650a33a0a33e15528e8d3b87e78a48fbbdd9ca9a3144",
+    "role": "relocated code",
+    "changed": true
+  },
+  {
+    "path": "experiments/toy/run_fine_slice_chunk.py",
+    "source": "Biowulfmirror/bc_biowulftasks/bc260722_task003/scripts/run_fine_slice_chunk.py",
+    "source_sha256": "ab569fed285b4ac7c74cf29153d81349948e35c65c2adf6ea08a1c31003ab10e",
+    "sha256": "4c60c020f36b284abf65973586ed5a18beb0f4c2c8864bbc344a7fb5a7a520c7",
+    "role": "source",
+    "changed": true
+  },
+  {
+    "path": "experiments/toy/run_sign_grid_chunk.py",
+    "source": "Biowulfmirror/bc_biowulftasks/bc260722_task003/scripts/run_sign_grid_chunk.py",
+    "source_sha256": "b4562e9c6c6c2bfb67bf25768e8c87ed6ae38ea7ab6d0d6405030128db6b8aff",
+    "sha256": "d3bb41c889cecaa03522f869258b2dd9766b4efa47ab0c94642cf4e03f70f622",
+    "role": "source",
+    "changed": true
+  },
+  {
+    "path": "experiments/toy/merge_and_analyze.py",
+    "source": "Biowulfmirror/bc_biowulftasks/bc260722_task003/scripts/merge_and_analyze.py",
+    "source_sha256": "23ac6cf192d66b60809d3aa08e9c790298ec034b1acf6a77142889d8a070003c",
+    "sha256": "3a8074a088371c875d16cfddf631b6579fcfe32eec0d519159805d8cc85daf36",
+    "role": "source",
+    "changed": true
+  },
+  {
+    "path": "experiments/toy/run_sign_prior.py",
+    "source": "Biowulfmirror/bc_biowulftasks/bc260921_task005_signprior_landscape/scripts/run_delta_grid.py",
+    "source_sha256": "415fa0186800d30d849280ac72066efb8f1d0f2ad9ab86c166d6f75195191cec",
+    "sha256": "05c594fcae0f56fa716b3d0e06c660b01dbdd15ae6c58adebd62cf1f69c0eeaa",
+    "role": "relocated code",
+    "changed": true
+  },
+  {
+    "path": "experiments/toy/current_prior.py",
+    "source": "Biowulfmirror/biowulf_vg2bc_upload/scripts/compute_toy_current_prior_landscapes.py",
+    "source_sha256": "6946eb74191903f5e80d5dac59255ba2fa813b15e66b72625117da8351d6a9d1",
+    "sha256": "5e80dcd4be69fe3029262f331d174d2190b3c5933101d0063a28db469449a370",
+    "role": "source",
+    "changed": true
+  },
+  {
+    "path": "experiments/diagnostics/ablation.json",
+    "source": "Biowulfmirror/bc_biowulftasks/bc260930_task021_a1a2_mechanism_diagnostics/config/production_20reps_5seeds.json",
+    "source_sha256": "92d872d4534044da528e09fd70a6d2447b65b8640b8f00388bee2ccfd610f7dd",
+    "sha256": "92d872d4534044da528e09fd70a6d2447b65b8640b8f00388bee2ccfd610f7dd",
+    "role": "recorded production settings",
+    "changed": false
+  },
+  {
+    "path": "experiments/diagnostics/correlation.json",
+    "source": "Biowulfmirror/bc_biowulftasks/bc261002_task022_rho_sweep_a1a2_mechanism/config/production_M40_20reps_5seeds.json",
+    "source_sha256": "4304187312b3e9a963698a2dd4f291e2e96f0e3b44f6f3abbbd131ebd2573d31",
+    "sha256": "4304187312b3e9a963698a2dd4f291e2e96f0e3b44f6f3abbbd131ebd2573d31",
+    "role": "recorded production settings",
+    "changed": false
+  },
+  {
+    "path": "experiments/diagnostics/prepare_correlation.py",
+    "source": "Biowulfmirror/bc_biowulftasks/bc261002_task022_rho_sweep_a1a2_mechanism/scripts/make_task022_data.py",
+    "source_sha256": "be21dba48c94a5ff86df7d753b813e62c1934c4e475a773727e4ce3491665680",
+    "sha256": "be21dba48c94a5ff86df7d753b813e62c1934c4e475a773727e4ce3491665680",
+    "role": "source",
+    "changed": false
+  },
+  {
+    "path": "experiments/diagnostics/noise.json",
+    "source": "Biowulfmirror/bc_biowulftasks/bc261008_task024_highrho_noise_sweep/config/production_M30_20reps_5seeds.json",
+    "source_sha256": "77bf248119f673a6361ca3d320a1dceb1cb2481a1e0152180385d862030bf76f",
+    "sha256": "77bf248119f673a6361ca3d320a1dceb1cb2481a1e0152180385d862030bf76f",
+    "role": "recorded production settings",
+    "changed": false
+  },
+  {
+    "path": "experiments/diagnostics/prepare_noise.py",
+    "source": "Biowulfmirror/bc_biowulftasks/bc261008_task024_highrho_noise_sweep/scripts/make_task024_data.py",
+    "source_sha256": "61783123b937c5ad2cdc41546db49b8079614a733dc025bd60c06ba2263716ac",
+    "sha256": "32ebe500668ffc674dbceec55aa05776c157e1ddd95657eedf2f447a4571c1f4",
+    "role": "source",
+    "changed": true
+  },
+  {
+    "path": "experiments/diagnostics/run_path.py",
+    "source": "Biowulfmirror/bc_biowulftasks/bc260930_task021_a1a2_mechanism_diagnostics/scripts/run_path.py",
+    "source_sha256": "78231e3fac6825453ca06914b25c26c64aeac6f3fe8f198afd866e5d59e44379",
+    "sha256": "e1fa338c27564f51d3b731e8efe457a3e5f934a04f95aa01d509f545c8721d5c",
+    "role": "relocated code",
+    "changed": true
+  },
+  {
+    "path": "experiments/diagnostics/summarize.py",
+    "source": "Biowulfmirror/bc_biowulftasks/bc260930_task021_a1a2_mechanism_diagnostics/scripts/aggregate_results.py",
+    "source_sha256": "36f5e2029a5e456a5612336350a825dcef7964dc9679343421413809b0fcc7a4",
+    "sha256": "36f5e2029a5e456a5612336350a825dcef7964dc9679343421413809b0fcc7a4",
+    "role": "source",
+    "changed": false
+  },
+  {
+    "path": "experiments/diagnostics/select_exact_k.py",
+    "source": "Biowulfmirror/bc_biowulftasks/bc260930_task021_a1a2_mechanism_diagnostics/scripts/aggregate_exact_k.py",
+    "source_sha256": "31b9982c69ae6854c681e9c97ffec5bd2d71c162ca905d23d09e15bc9808464b",
+    "sha256": "31b9982c69ae6854c681e9c97ffec5bd2d71c162ca905d23d09e15bc9808464b",
+    "role": "source",
+    "changed": false
+  },
+  {
+    "path": "experiments/diagnostics/coefficient_spectrum.py",
+    "source": "Biowulfmirror/bc_biowulftasks/bc260930_task021_a1a2_mechanism_diagnostics/scripts/aggregate_gamma_matched_coeff_spectrum_by_M.py",
+    "source_sha256": "4d926bd625d80f1e7066edbf398382edd9b41aade0c5c1343d6c3edfc264c537",
+    "sha256": "4d926bd625d80f1e7066edbf398382edd9b41aade0c5c1343d6c3edfc264c537",
+    "role": "source",
+    "changed": false
+  },
+  {
+    "path": "experiments/diagnostics/sign_activity.py",
+    "source": "Biowulfmirror/bc_biowulftasks/bc260930_task021_a1a2_mechanism_diagnostics/scripts/aggregate_bc_p_anatomy_by_gamma.py",
+    "source_sha256": "39358874ccefb5482fec82622761597d7345f6db1036c499e2b606e65df47a4a",
+    "sha256": "39358874ccefb5482fec82622761597d7345f6db1036c499e2b606e65df47a4a",
+    "role": "source",
+    "changed": false
+  },
+  {
+    "path": "experiments/synthetic/prepare_a1.py",
+    "source": "Biowulfmirror/biowulf_vg2bc_upload/results/A1b_synthetic_Mgrid_R100_total1000_UNEQUALbeta_260616/code/make_A1b_Mgrid_R100_total1000_UNEQUALbeta.py",
+    "source_sha256": "3a8f6c473f854dc1285cad305c4f168347edcf83dbb34cc8fc9cad37ac781e36",
+    "sha256": "3a8f6c473f854dc1285cad305c4f168347edcf83dbb34cc8fc9cad37ac781e36",
+    "role": "source",
+    "changed": false
+  },
+  {
+    "path": "experiments/synthetic/fit_bc_a1.py",
+    "source": "Biowulfmirror/biowulf_vg2bc_upload/results/A1b_UNEQUALbeta_noise0p15_BC_Lasso_MCP_SCAD_R100_Mgrid_260616/code/step01_a1b_bc_fwdbwd_worker.py",
+    "source_sha256": "fedb527a586e354cda4cbd0d2d80d4edb967d2de0f3de08269c1c2fe309e1ce2",
+    "sha256": "b79b9f245ac0f2b72d76d4b854b1369d520f1d6f575be98b59af96ea771f46ea",
+    "role": "source",
+    "changed": true
+  },
+  {
+    "path": "experiments/synthetic/fit_bc_a2.py",
+    "source": "Biowulfmirror/biowulf_vg2bc_upload/results/A2_UNEQUALbeta_noise0p45_BC_Lasso_MCP_SCAD_R100_Mgrid_260616/code/step01_a2_bc_fwdbwd_worker.py",
+    "source_sha256": "fedb527a586e354cda4cbd0d2d80d4edb967d2de0f3de08269c1c2fe309e1ce2",
+    "sha256": "b79b9f245ac0f2b72d76d4b854b1369d520f1d6f575be98b59af96ea771f46ea",
+    "role": "source",
+    "changed": true
+  },
+  {
+    "path": "experiments/synthetic/fit_lasso_a1.py",
+    "source": "Biowulfmirror/biowulf_vg2bc_upload/results/A1b_UNEQUALbeta_noise0p15_BC_Lasso_MCP_SCAD_R100_Mgrid_260616/code/step06_a1b_lasso_chunk_SAVECOEF.py",
+    "source_sha256": "09713cb89cee734384a3bcd7437349136e904e07ae391b22ba1aefc317d8f215",
+    "sha256": "09713cb89cee734384a3bcd7437349136e904e07ae391b22ba1aefc317d8f215",
+    "role": "source",
+    "changed": false
+  },
+  {
+    "path": "experiments/synthetic/fit_ncvreg_a1.py",
+    "source": "Biowulfmirror/biowulf_vg2bc_upload/results/A1b_UNEQUALbeta_noise0p15_BC_Lasso_MCP_SCAD_R100_Mgrid_260616/code/step07_a1b_ncvreg_chunk_SAVECOEF.py",
+    "source_sha256": "808d5323fd5a6bd4b0c635b173dc2a5960120721729975224ac4b24c1c59f310",
+    "sha256": "53ee36e3e5adc8a12f1b822b130db6fed7b63607467d0cfe9cbacac0ff662293",
+    "role": "source",
+    "changed": true
+  },
+  {
+    "path": "experiments/synthetic/ncvreg_a1.R",
+    "source": "Biowulfmirror/biowulf_vg2bc_upload/results/A1b_UNEQUALbeta_noise0p15_BC_Lasso_MCP_SCAD_R100_Mgrid_260616/code/step07_a1b_ncvreg_one_from_csv_SAVECOEF.R",
+    "source_sha256": "95e1e8fbca9e2c8f4802ea15fba0e38677223069ac7f4d5bf7e2570c459f8fc8",
+    "sha256": "95e1e8fbca9e2c8f4802ea15fba0e38677223069ac7f4d5bf7e2570c459f8fc8",
+    "role": "source",
+    "changed": false
+  },
+  {
+    "path": "experiments/synthetic/fit_lasso_a2.py",
+    "source": "Biowulfmirror/biowulf_vg2bc_upload/results/A2_UNEQUALbeta_noise0p45_BC_Lasso_MCP_SCAD_R100_Mgrid_260616/code/step02_a2_lasso_chunk_SAVECOEF.py",
+    "source_sha256": "09713cb89cee734384a3bcd7437349136e904e07ae391b22ba1aefc317d8f215",
+    "sha256": "09713cb89cee734384a3bcd7437349136e904e07ae391b22ba1aefc317d8f215",
+    "role": "source",
+    "changed": false
+  },
+  {
+    "path": "experiments/synthetic/fit_ncvreg_a2.py",
+    "source": "Biowulfmirror/biowulf_vg2bc_upload/results/A2_UNEQUALbeta_noise0p45_BC_Lasso_MCP_SCAD_R100_Mgrid_260616/code/step03_a2_ncvreg_chunk_SAVECOEF.py",
+    "source_sha256": "808d5323fd5a6bd4b0c635b173dc2a5960120721729975224ac4b24c1c59f310",
+    "sha256": "78e14e703b3b154dd9379df97708bb7e7d51484c06e1d1c36b9277bae5a5242c",
+    "role": "source",
+    "changed": true
+  },
+  {
+    "path": "experiments/synthetic/ncvreg_a2.R",
+    "source": "Biowulfmirror/biowulf_vg2bc_upload/results/A2_UNEQUALbeta_noise0p45_BC_Lasso_MCP_SCAD_R100_Mgrid_260616/code/step03_a2_ncvreg_one_from_csv_SAVECOEF.R",
+    "source_sha256": "95e1e8fbca9e2c8f4802ea15fba0e38677223069ac7f4d5bf7e2570c459f8fc8",
+    "sha256": "95e1e8fbca9e2c8f4802ea15fba0e38677223069ac7f4d5bf7e2570c459f8fc8",
+    "role": "source",
+    "changed": false
+  },
+  {
+    "path": "experiments/real_data/run_paths.py",
+    "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/scripts/run/step03b_run_final_rawpath_chunk.py",
+    "source_sha256": "059469497aa17057ae806b0501bb004b7b6df8502270344ed8593e2e25de2594",
+    "sha256": "9b8d20fda99fcaaa7f8f63be72283ae00dfb85f1673a8528e269fbe2afae6202",
+    "role": "relocated code",
+    "changed": true
+  },
+  {
+    "path": "experiments/real_data/fit_vg.py",
+    "source": "Biowulfmirror/biowulf_vg2bc_upload/scripts/vg_stateful_real_ribo_bike_260622/step01_vg_extval_stateful_worker.py",
+    "source_sha256": "e1b23d7b4a57eac2544eb5feb7c4e6aa6b086bf49d826f0f5a0bfe2806cdeb3c",
+    "sha256": "10f64b2bd17b8c88f256d14c0e86489ed12ff52d9a6ca574e610243e91c8fe19",
+    "role": "relocated code",
+    "changed": true
+  },
+  {
+    "path": "blumecapel/nonnegative_lasso.py",
+    "source": "kf49_nonneg_lasso_wu2014_20261215_v01/biowulf_kf49_nonneg_lasso_wu2014_allK_swarm128_py3915_20261215_v03/nonneg_lasso_mu_v01.py",
+    "source_sha256": "fb3a63ac3a5bb48729fbcfc41bd6f18e3d6b5a3c1b07a1f8062eb367411346c5",
+    "sha256": "fb3a63ac3a5bb48729fbcfc41bd6f18e3d6b5a3c1b07a1f8062eb367411346c5",
+    "role": "unchanged numerical implementation",
+    "changed": false
+  },
+  {
+    "path": "experiments/kf49/lasso.json",
+    "source": "kf49_nonneg_lasso_wu2014_20261215_v01/biowulf_kf49_nonneg_lasso_wu2014_allK_swarm128_py3915_20261215_v03/config_v01.json",
+    "source_sha256": "0446350fa471931df1274b54f2a8cd4c6adbe175d8d6e23b53eeda20b2191e97",
+    "sha256": "0446350fa471931df1274b54f2a8cd4c6adbe175d8d6e23b53eeda20b2191e97",
+    "role": "frozen baseline settings",
+    "changed": false
+  },
+  {
+    "path": "data/kf49/inputs.npz",
+    "source": "kf49_nonneg_lasso_wu2014_20261215_v01/biowulf_kf49_nonneg_lasso_wu2014_allK_swarm128_py3915_20261215_v03/inputs/kf49_semisynthetic_pilot.npz",
+    "source_sha256": "c677e13048c53b4ccb400aecab2941f7f4aed5ab23dc63780717195eee24a65b",
+    "sha256": "c677e13048c53b4ccb400aecab2941f7f4aed5ab23dc63780717195eee24a65b",
+    "role": "frozen processed inputs",
+    "changed": false
+  },
+  {
+    "path": "docs/kf49_lasso_protocol.txt",
+    "source": "kf49_nonneg_lasso_wu2014_20261215_v01/biowulf_kf49_nonneg_lasso_wu2014_allK_swarm128_py3915_20261215_v03/PROTOCOL_v01.txt",
+    "source_sha256": "962fa7c3a21a06298a72206985d3a0758f49c7c3c6cf38f2cea27ec7e58e4c9b",
+    "sha256": "962fa7c3a21a06298a72206985d3a0758f49c7c3c6cf38f2cea27ec7e58e4c9b",
+    "role": "protocol",
+    "changed": false
+  },
+  {
+    "path": "blumecapel/nonnegative_mcp.py",
+    "source": "kf49_nonneg_mcp_allK_protocol_20261214_v01/biowulf_kf49_nonneg_mcp_allK_swarm128_py3915_20261214_v04/mcp_mu_core_v04_snapshot.py",
+    "source_sha256": "458e8b07bdbb515a7668a5176ad45ad8c25e2757e3e73d6fbfade89a1e05a64c",
+    "sha256": "458e8b07bdbb515a7668a5176ad45ad8c25e2757e3e73d6fbfade89a1e05a64c",
+    "role": "unchanged numerical implementation",
+    "changed": false
+  },
+  {
+    "path": "experiments/kf49/mcp.json",
+    "source": "kf49_nonneg_mcp_allK_protocol_20261214_v01/biowulf_kf49_nonneg_mcp_allK_swarm128_py3915_20261214_v04/config_v01.json",
+    "source_sha256": "195c300788f455cbea9d073a063de9cd5e2222537538bc6677689430e46307d6",
+    "sha256": "195c300788f455cbea9d073a063de9cd5e2222537538bc6677689430e46307d6",
+    "role": "frozen baseline settings",
+    "changed": false
+  },
+  {
+    "path": "blumecapel/nonnegative_scad.py",
+    "source": "kf49_nonneg_scad_allK_protocol_20261215_v01/biowulf_kf49_nonneg_scad_allK_swarm128_py3915_20261215_v01/scad_mu_core_v01_snapshot.py",
+    "source_sha256": "0d38d0499f5615b4d1f6e0738d7ce7476a5dcf84d0c0666bc78c46e10526b71e",
+    "sha256": "0d38d0499f5615b4d1f6e0738d7ce7476a5dcf84d0c0666bc78c46e10526b71e",
+    "role": "unchanged numerical implementation",
+    "changed": false
+  },
+  {
+    "path": "experiments/kf49/scad.json",
+    "source": "kf49_nonneg_scad_allK_protocol_20261215_v01/biowulf_kf49_nonneg_scad_allK_swarm128_py3915_20261215_v01/config_v01.json",
+    "source_sha256": "1cb164c6eb4662dcb22ad976ea691e381c8ca0bd5e22f4e098b75e04021004fe",
+    "sha256": "1cb164c6eb4662dcb22ad976ea691e381c8ca0bd5e22f4e098b75e04021004fe",
+    "role": "frozen baseline settings",
+    "changed": false
+  },
+  {
+    "path": "docs/kf49_scad_protocol.txt",
+    "source": "kf49_nonneg_scad_allK_protocol_20261215_v01/biowulf_kf49_nonneg_scad_allK_swarm128_py3915_20261215_v01/PROTOCOL_AND_FAIRNESS.txt",
+    "source_sha256": "34e1c2900d98602864abfe1889091293770c1cd9221fadfb6ec4ae5b87b80148",
+    "sha256": "34e1c2900d98602864abfe1889091293770c1cd9221fadfb6ec4ae5b87b80148",
+    "role": "protocol",
+    "changed": false
+  },
+  {
+    "path": "experiments/kf49/fit_bc_vg.py",
+    "source": "Biowulfmirror/bc_biowulftasks/bc260923_task010_kf49_semisynthetic_positive/scripts/run_path.py",
+    "source_sha256": "726fc9fe3e59ffc31173db86c8153b7879853b60e0a87eb4a8b6663a08436232",
+    "sha256": "815d7362e500a33dd52809605a845c6f7dd28762dcf6011c7a713e3a3a963e9b",
+    "role": "source",
+    "changed": true
+  },
+  {
+    "path": "experiments/kf49/check_core.py",
+    "source": "Biowulfmirror/bc_biowulftasks/bc260923_task010_kf49_semisynthetic_positive/scripts/validate_core.py",
+    "source_sha256": "9683021a0b68b55872be32c48d8127036f1210e6899dd470e07b9c14fa883505",
+    "sha256": "c20aa830474218bc6dbc6e27e60062ae335f811b53b6070fd6451cda27da1815",
+    "role": "source",
+    "changed": true
+  },
+  {
+    "path": "experiments/kf49/prepare.py",
+    "source": "Biowulfmirror/bc_biowulftasks/bc260923_task010_kf49_semisynthetic_positive/scripts/prepare_semisynthetic.py",
+    "source_sha256": "b5b35b7b490136a0939a025004afd24871053c7b3d4724d29ccd51873b56f004",
+    "sha256": "6356251c5920451b2a07397e86401497388615302b84d2857bdfcb88cac7bb58",
+    "role": "source",
+    "changed": true
+  },
+  {
+    "path": "experiments/kf49/summarize.py",
+    "source": "Biowulfmirror/bc_biowulftasks/bc260923_task010_kf49_semisynthetic_positive/scripts/reanalyze_normalized_rmse.py",
+    "source_sha256": "3831b9b316ea8b6589526c5b595599c65991c0e9f5b6f662fa3f117272b5cd4b",
+    "sha256": "b246673f6f96a6043f7b6951e24948d642e985b46d929c015ca5512d75a1ffce",
+    "role": "source",
+    "changed": true
+  },
+  {
+    "path": "experiments/kf49/bc_production.json",
+    "source": "Biowulfmirror/bc_biowulftasks/bc260923_task010_kf49_semisynthetic_positive/config/production.json",
+    "source_sha256": "a6737d1edac464701a049d913947b119f1bdd84b62ae9d691a3c65f80027903b",
+    "sha256": "a6737d1edac464701a049d913947b119f1bdd84b62ae9d691a3c65f80027903b",
+    "role": "recorded experiment settings",
+    "changed": false
+  },
+  {
+    "path": "experiments/kf49/bc_pilot.json",
+    "source": "Biowulfmirror/bc_biowulftasks/bc260923_task010_kf49_semisynthetic_positive/config/pilot.json",
+    "source_sha256": "a537905a3948ee614662d25e27e900b07cc4d50b8bf52a2b756b7dc44ee9c296",
+    "sha256": "a537905a3948ee614662d25e27e900b07cc4d50b8bf52a2b756b7dc44ee9c296",
+    "role": "recorded experiment settings",
+    "changed": false
+  },
+  {
+    "path": "docs/environment/reproduction-environment.txt",
+    "source": "Biowulfmirror/biowulf_vg2bc_upload/software/reproduction-environment.txt",
+    "source_sha256": "619031a67ff6251eb7c72edb026ae2f337ed0e7e956ac3c88bf1988b959e67ff",
+    "sha256": "619031a67ff6251eb7c72edb026ae2f337ed0e7e956ac3c88bf1988b959e67ff",
+    "role": "historical environment evidence",
+    "changed": false
+  },
+  {
+    "path": "docs/environment/r-environment.txt",
+    "source": "Biowulfmirror/biowulf_vg2bc_upload/software/r-environment.txt",
+    "source_sha256": "84a00f1d489e36c9e4fc390f0c63658f441b88568656aa72385667b958631112",
+    "sha256": "84a00f1d489e36c9e4fc390f0c63658f441b88568656aa72385667b958631112",
+    "role": "historical environment evidence",
+    "changed": false
+  },
+  {
+    "path": "docs/environment/core-python-import-check.txt",
+    "source": "Biowulfmirror/biowulf_vg2bc_upload/software/core-python-import-check.txt",
+    "source_sha256": "856955663ed6f8bf713e27df48faa4cde502e3611b687492c88f5e1198762c47",
+    "sha256": "856955663ed6f8bf713e27df48faa4cde502e3611b687492c88f5e1198762c47",
+    "role": "historical environment evidence",
+    "changed": false
+  },
+  {
+    "path": "docs/environment/core-r-import-check.txt",
+    "source": "Biowulfmirror/biowulf_vg2bc_upload/software/core-r-import-check.txt",
+    "source_sha256": "f0c090e2d79c9a6c0a3196619108eae62a89af91ee0b5dc9c07cefc242ec2496",
+    "sha256": "f0c090e2d79c9a6c0a3196619108eae62a89af91ee0b5dc9c07cefc242ec2496",
+    "role": "historical environment evidence",
+    "changed": false
+  },
+  {
+    "path": "requirements-historical.txt",
+    "source": "Biowulfmirror/biowulf_vg2bc_upload/software/requirements.txt",
+    "source_sha256": "f569a5318cb1b7a405ea8af7d6fd83c557feec4a5982329d3ffc0c2d74571966",
+    "sha256": "f569a5318cb1b7a405ea8af7d6fd83c557feec4a5982329d3ffc0c2d74571966",
+    "role": "historical Python pins",
+    "changed": false
+  },
+  {
+    "path": "docs/RELEASE_STATUS.md",
+    "source": "github_release_20261218_v01/BlumeCapel_regression/docs/RELEASE_GAPS.md",
+    "source_sha256": "48425cba52f5065d86cc08c0eef7f8359405c751c206ed464904c5fc2d746d36",
+    "sha256": "c66df6a61a843df671b63322722f46db08f4038f1d63bfd96520c30aba4d7ece",
+    "role": "source",
+    "changed": true
+  },
+  {
+    "path": "docs/LICENSE_STATUS.md",
+    "source": "github_release_20261218_v01/BlumeCapel_regression/docs/LICENSE_STATUS.md",
+    "source_sha256": "7d635a3c45c26c72cfc8623e97cb8bca08119a60d97a419075c1f73261ba782e",
+    "sha256": "7d635a3c45c26c72cfc8623e97cb8bca08119a60d97a419075c1f73261ba782e",
+    "role": "source",
+    "changed": false
+  },
+  {
+    "path": "figures/main01.py",
+    "source": "PRE261214/PREfigures/figure01_A1_A2_correlated_blocks/code/plot_Figure01_K4_lower_legend_compact_v04.py",
+    "source_sha256": "94f39209ba4caadb965645f0f19963a8d560354652648087a1abbe55290408ba",
+    "sha256": "eb77a9f022cd0396accc6bde6adbc63536d296717d39b93bc6b5f90fa860ca7b",
+    "role": "portable final figure program",
+    "changed": true
+  },
+  {
+    "path": "data/figures/main02/gamma_matched_byM_coeff_spectrum_top80_mean_by_dataset_M.csv",
+    "source": "PRE261214/PREfigures/figure03_A2_activity_concentration/inputs/gamma_matched_byM_coeff_spectrum_top80_mean_by_dataset_M.csv",
+    "source_sha256": "841fd01f01278f343f26cad18b4cd846d21a79402e06dc645d27672c4161ffae",
+    "sha256": "841fd01f01278f343f26cad18b4cd846d21a79402e06dc645d27672c4161ffae",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main02/gamma_matched_byM_coeff_spectrum_summary_mean_by_dataset_M.csv",
+    "source": "PRE261214/PREfigures/figure03_A2_activity_concentration/inputs/gamma_matched_byM_coeff_spectrum_summary_mean_by_dataset_M.csv",
+    "source_sha256": "570dba5b588b3485baa37c2ca28b48d5d1823f5a3347429b0305f5d444059b19",
+    "sha256": "570dba5b588b3485baa37c2ca28b48d5d1823f5a3347429b0305f5d444059b19",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main02/A2_M30_six_fields_coordinates_v01.npz",
+    "source": "PRE261214/PREfigures/figure03_A2_activity_concentration/inputs/A2_M30_six_fields_coordinates_v01.npz",
+    "source_sha256": "b2303e4d2b6a211d5bc29dba7f37f1d79e9314af364442b96f512830ef281aee",
+    "sha256": "b2303e4d2b6a211d5bc29dba7f37f1d79e9314af364442b96f512830ef281aee",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main02/A2_M30_six_fields_coordinates_v01.json",
+    "source": "PRE261214/PREfigures/figure03_A2_activity_concentration/inputs/A2_M30_six_fields_coordinates_v01.json",
+    "source_sha256": "029e18ff7e80c0ceeaaadc59e9d26e7c806dd58e4dad8efe5647c132646e27b7",
+    "sha256": "029e18ff7e80c0ceeaaadc59e9d26e7c806dd58e4dad8efe5647c132646e27b7",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main02/Figure05_A2_activity_and_coefficient_concentration_larger_labels_v01.json",
+    "source": "PRE261214/PREfigures/figure03_A2_activity_concentration/provenance/Figure05_A2_activity_and_coefficient_concentration_larger_labels_v01.json",
+    "source_sha256": "c4f4727ed26cc8ef829d1e0f22ac4d6d98b0f17d8e292b817343f029d0810095",
+    "sha256": "c4f4727ed26cc8ef829d1e0f22ac4d6d98b0f17d8e292b817343f029d0810095",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main02/plot_provenance_v01.json",
+    "source": "PRE261214/PREfigures/figure01_A1_A2_correlated_blocks/replot_K4_markers_shaded_SEM_v03/plot_provenance_v01.json",
+    "source_sha256": "d9902b861a389b37b2e8bbaefa9db8ff6feb4297472c67aaab5de8155bc2d768",
+    "sha256": "d9902b861a389b37b2e8bbaefa9db8ff6feb4297472c67aaab5de8155bc2d768",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "figures/_helpers/coefficient_spectrum.py",
+    "source": "Biowulfmirror/bc_biowulftasks/bc260930_task021_a1a2_mechanism_diagnostics/scripts/aggregate_gamma_matched_coeff_spectrum_by_M.py",
+    "source_sha256": "4d926bd625d80f1e7066edbf398382edd9b41aade0c5c1343d6c3edfc264c537",
+    "sha256": "4d926bd625d80f1e7066edbf398382edd9b41aade0c5c1343d6c3edfc264c537",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main02/manifest_v01.json",
+    "source": "PRE261214/PREfigures/figure03_A2_activity_concentration/manifest_v01.json",
+    "source_sha256": "c99a6cbd2ec3f454b7441c3a3d71219e8120632a5e44bbb96b9c5788bd4f099f",
+    "sha256": "c99a6cbd2ec3f454b7441c3a3d71219e8120632a5e44bbb96b9c5788bd4f099f",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "figures/main02.py",
+    "source": "PRE261214/PREfigures/figure03_A2_activity_concentration/code/plot_Figure02_A2_activity_larger_points_v05.py",
+    "source_sha256": "fe2ee6a81206cf11cc1335baac4cc286fd58cfbc54e7170766600e98af207c1f",
+    "sha256": "3d53c7e948af08468eec2b223bf40431d50f8275ffb59c1b7bf8ba14a0fe0c61",
+    "role": "portable final figure program",
+    "changed": true
+  },
+  {
+    "path": "data/figures/main03/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01_summary.csv",
+    "source": "PRE261214/PREfigures/figure04_objective_ablations/inputs/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01_summary.csv",
+    "source_sha256": "6deb4b839470a4d04c0ee94910de23435eb4b96f94b6ae8808ffb5234af2be0e",
+    "sha256": "6deb4b839470a4d04c0ee94910de23435eb4b96f94b6ae8808ffb5234af2be0e",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main03/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01_selected_rows.csv",
+    "source": "PRE261214/PREfigures/figure04_objective_ablations/inputs/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01_selected_rows.csv",
+    "source_sha256": "08c31204b6f9d65b383332bffb38f934147e822708aba8855e13bfceacf46df5",
+    "sha256": "08c31204b6f9d65b383332bffb38f934147e822708aba8855e13bfceacf46df5",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main03/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01_provenance.json",
+    "source": "PRE261214/PREfigures/figure04_objective_ablations/provenance/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01_provenance.json",
+    "source_sha256": "249540ff1af15c1b2d791f84e6e8b74f0c0de28e62ad8e5543debf49b4c1c8c3",
+    "sha256": "249540ff1af15c1b2d791f84e6e8b74f0c0de28e62ad8e5543debf49b4c1c8c3",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main03/plot_provenance_v01.json",
+    "source": "PRE261214/PREfigures/figure01_A1_A2_correlated_blocks/replot_K4_markers_shaded_SEM_v03/plot_provenance_v01.json",
+    "source_sha256": "d9902b861a389b37b2e8bbaefa9db8ff6feb4297472c67aaab5de8155bc2d768",
+    "sha256": "d9902b861a389b37b2e8bbaefa9db8ff6feb4297472c67aaab5de8155bc2d768",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main03/manifest_v01.json",
+    "source": "PRE261214/PREfigures/figure04_objective_ablations/manifest_v01.json",
+    "source_sha256": "af19cd299441ae51b1c5fb265d7e681ac5da4ab35bd2d5bb47a396686abab9c5",
+    "sha256": "af19cd299441ae51b1c5fb265d7e681ac5da4ab35bd2d5bb47a396686abab9c5",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "figures/main03.py",
+    "source": "PRE261214/PREfigures/figure04_objective_ablations/code/plot_Figure03_ablations_PRE_v02.py",
+    "source_sha256": "e48f2f16885d8e1090614a168906ad49f51f48e7920347c80f1d52bc4f30c09e",
+    "sha256": "7d56e850b31d0dac9f2c3387c1922117b731b29c2a9a8245630a724ec9425279",
+    "role": "portable final figure program",
+    "changed": true
+  },
+  {
+    "path": "data/figures/main04/figure05_summary_codex-edited_v01.csv",
+    "source": "PRE261214/PREfigures/figure05_correlation_sweep/inputs/figure05_summary_codex-edited_v01.csv",
+    "source_sha256": "67e9aa9a8134d84e8108292a03e061f6609f47fd9c512decd230eb91d46055fc",
+    "sha256": "67e9aa9a8134d84e8108292a03e061f6609f47fd9c512decd230eb91d46055fc",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main04/figure05_paired_repeats_codex-edited_v01.csv",
+    "source": "PRE261214/PREfigures/figure05_correlation_sweep/inputs/figure05_paired_repeats_codex-edited_v01.csv",
+    "source_sha256": "05f6c0980a1feba16f5e36f09ddb2046934516c848ddce7302ca1968fb3a435f",
+    "sha256": "05f6c0980a1feba16f5e36f09ddb2046934516c848ddce7302ca1968fb3a435f",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main04/figure05_selected_records_codex-edited_v01.csv",
+    "source": "PRE261214/PREfigures/figure05_correlation_sweep/inputs/figure05_selected_records_codex-edited_v01.csv",
+    "source_sha256": "8f82ea7a7fefdcd9d0b83652bc75488a342dbf93b48027b3f7a7a698abd8d7ab",
+    "sha256": "8f82ea7a7fefdcd9d0b83652bc75488a342dbf93b48027b3f7a7a698abd8d7ab",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main04/figure05_coverage_codex-edited_v01.csv",
+    "source": "PRE261214/PREfigures/figure05_correlation_sweep/inputs/figure05_coverage_codex-edited_v01.csv",
+    "source_sha256": "566768be953765142fbba31ffca399b9ff7b27b985b9028eb30e2940cac93529",
+    "sha256": "566768be953765142fbba31ffca399b9ff7b27b985b9028eb30e2940cac93529",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main04/provenance_codex-edited_v01.json",
+    "source": "PRE261214/PREfigures/figure05_correlation_sweep/provenance/provenance_codex-edited_v01.json",
+    "source_sha256": "ac8fa1be2d41279e047974826b72181e5c6df9983942f78d6ea48ca15ab18ad4",
+    "sha256": "ac8fa1be2d41279e047974826b72181e5c6df9983942f78d6ea48ca15ab18ad4",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main04/plot_provenance_v01.json",
+    "source": "PRE261214/PREfigures/figure01_A1_A2_correlated_blocks/replot_K4_markers_shaded_SEM_v03/plot_provenance_v01.json",
+    "source_sha256": "d9902b861a389b37b2e8bbaefa9db8ff6feb4297472c67aaab5de8155bc2d768",
+    "sha256": "d9902b861a389b37b2e8bbaefa9db8ff6feb4297472c67aaab5de8155bc2d768",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main04/manifest_v01.json",
+    "source": "PRE261214/PREfigures/figure05_correlation_sweep/manifest_v01.json",
+    "source_sha256": "cfb11adff7684ca4e1428f74773e5261043c15664a3a1eb7c58f2acc3dd1d8be",
+    "sha256": "cfb11adff7684ca4e1428f74773e5261043c15664a3a1eb7c58f2acc3dd1d8be",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "figures/main04.py",
+    "source": "PRE261214/PREfigures/figure05_correlation_sweep/code/plot_Figure04_correlation_PRE_inside_legend_ymin085_v02.py",
+    "source_sha256": "413ca611713fc8911ba133a6d295f02ce2e8ed75e3e86c0c97542b65a5effbf9",
+    "sha256": "a83ee10d33b53e9e98cc99d3e9c428bc61a6b482feca55d6e50308098e0f044b",
+    "role": "portable final figure program",
+    "changed": true
+  },
+  {
+    "path": "data/figures/main05/plot_provenance_v01.json",
+    "source": "PRE261214/PREfigures/figure01_A1_A2_correlated_blocks/replot_K4_markers_shaded_SEM_v03/plot_provenance_v01.json",
+    "source_sha256": "d9902b861a389b37b2e8bbaefa9db8ff6feb4297472c67aaab5de8155bc2d768",
+    "sha256": "d9902b861a389b37b2e8bbaefa9db8ff6feb4297472c67aaab5de8155bc2d768",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main05/manifest_v01.json",
+    "source": "PRE261214/PREfigures/figure06_high_correlation_noise_sweep/manifest_v01.json",
+    "source_sha256": "5d75e9ddd53ff090b0d6343d93d3f56ba04b89417370b3ce595661eabefd0fe9",
+    "sha256": "5d75e9ddd53ff090b0d6343d93d3f56ba04b89417370b3ce595661eabefd0fe9",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main05/figure06_exactK4_coverage_codex-edited_v01.csv",
+    "source": "PRE261214/PREfigures/figure06_high_correlation_noise_sweep/inputs/figure06_exactK4_coverage_codex-edited_v01.csv",
+    "source_sha256": "9a308645d2f3a3557cee1bad10fa1421978764fe354931737233635f323312eb",
+    "sha256": "9a308645d2f3a3557cee1bad10fa1421978764fe354931737233635f323312eb",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main05/figure06_exactK4_paired_repeats_codex-edited_v01.csv",
+    "source": "PRE261214/PREfigures/figure06_high_correlation_noise_sweep/inputs/figure06_exactK4_paired_repeats_codex-edited_v01.csv",
+    "source_sha256": "1c82f047ad814a59781275273857829c6c2619d31a4daacf957e7f32297e420e",
+    "sha256": "1c82f047ad814a59781275273857829c6c2619d31a4daacf957e7f32297e420e",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main05/figure06_exactK4_selected_records_codex-edited_v01.csv",
+    "source": "PRE261214/PREfigures/figure06_high_correlation_noise_sweep/inputs/figure06_exactK4_selected_records_codex-edited_v01.csv",
+    "source_sha256": "fdf6884392b855010417c2b8f303f951d74cde545a964c37a644493125b2bc0e",
+    "sha256": "fdf6884392b855010417c2b8f303f951d74cde545a964c37a644493125b2bc0e",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main05/figure06_exactK4_summary_codex-edited_v01.csv",
+    "source": "PRE261214/PREfigures/figure06_high_correlation_noise_sweep/inputs/figure06_exactK4_summary_codex-edited_v01.csv",
+    "source_sha256": "764070ba81b805e2104c73f510e7fcef43e4b5cdd2829f07e48e5e04ccf0f8b2",
+    "sha256": "764070ba81b805e2104c73f510e7fcef43e4b5cdd2829f07e48e5e04ccf0f8b2",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main05/figure06_gamma_coverage_codex-edited_v01.csv",
+    "source": "PRE261214/PREfigures/figure06_high_correlation_noise_sweep/inputs/figure06_gamma_coverage_codex-edited_v01.csv",
+    "source_sha256": "69cf926826ddb3d05557d7d77eeb86b29df001beee2efff10411d98d1f7ed0be",
+    "sha256": "69cf926826ddb3d05557d7d77eeb86b29df001beee2efff10411d98d1f7ed0be",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main05/figure06_gamma_paired_repeats_codex-edited_v01.csv",
+    "source": "PRE261214/PREfigures/figure06_high_correlation_noise_sweep/inputs/figure06_gamma_paired_repeats_codex-edited_v01.csv",
+    "source_sha256": "a344571e4bc299040dbd157a2acc95b61b710c8094991041d637f6c5f366131f",
+    "sha256": "a344571e4bc299040dbd157a2acc95b61b710c8094991041d637f6c5f366131f",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main05/figure06_gamma_selected_records_codex-edited_v01.csv",
+    "source": "PRE261214/PREfigures/figure06_high_correlation_noise_sweep/inputs/figure06_gamma_selected_records_codex-edited_v01.csv",
+    "source_sha256": "360d6160f3f54c968289a166671477ce25067e481df826c7258fcadedd39a4f5",
+    "sha256": "360d6160f3f54c968289a166671477ce25067e481df826c7258fcadedd39a4f5",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main05/figure06_gamma_summary_codex-edited_v01.csv",
+    "source": "PRE261214/PREfigures/figure06_high_correlation_noise_sweep/inputs/figure06_gamma_summary_codex-edited_v01.csv",
+    "source_sha256": "88cfb7685489de645245828961458fd9949f302339a7849bcd2d15a3b389c49c",
+    "sha256": "88cfb7685489de645245828961458fd9949f302339a7849bcd2d15a3b389c49c",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main05/task024_highrho_noise_sweep_exactK4_M30_summary_v01.csv",
+    "source": "PRE261214/PREfigures/figure06_high_correlation_noise_sweep/inputs/task024_highrho_noise_sweep_exactK4_M30_summary_v01.csv",
+    "source_sha256": "e3bcddda8544bfbe456e0f2c1f4422edc519e62210833bd4269439f26e7ce515",
+    "sha256": "e3bcddda8544bfbe456e0f2c1f4422edc519e62210833bd4269439f26e7ce515",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main05/task024_highrho_noise_sweep_gamma_matched_M30_summary_v01.csv",
+    "source": "PRE261214/PREfigures/figure06_high_correlation_noise_sweep/inputs/task024_highrho_noise_sweep_gamma_matched_M30_summary_v01.csv",
+    "source_sha256": "f03780e350bf4960ff2b1e6c5b3e5e147d343db480b73049b6db4772cd5d040a",
+    "sha256": "f03780e350bf4960ff2b1e6c5b3e5e147d343db480b73049b6db4772cd5d040a",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main05/provenance_codex-edited_v01.json",
+    "source": "PRE261214/PREfigures/figure06_high_correlation_noise_sweep/provenance/provenance_codex-edited_v01.json",
+    "source_sha256": "ac8fa1be2d41279e047974826b72181e5c6df9983942f78d6ea48ca15ab18ad4",
+    "sha256": "ac8fa1be2d41279e047974826b72181e5c6df9983942f78d6ea48ca15ab18ad4",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main05/verification_codex-edited_v01.json",
+    "source": "PRE261214/PREfigures/figure06_high_correlation_noise_sweep/provenance/verification_codex-edited_v01.json",
+    "source_sha256": "d3ae47836388be7bc9184f2a049006dd57e02e9b595783ab3d1ba59d38f10bdf",
+    "sha256": "d3ae47836388be7bc9184f2a049006dd57e02e9b595783ab3d1ba59d38f10bdf",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "figures/main05.py",
+    "source": "PRE261214/PREfigures/figure06_high_correlation_noise_sweep/code/plot_Figure05_noise_sweep_three_sigma_v03.py",
+    "source_sha256": "4a7b987cc1526bb9a119b13857c9c9c7f7df8b30918c38651b945b9b44247f75",
+    "sha256": "f2c0be130f59abdb0edaa45074785a8d5e14864a9e0d7af754804805577ab046",
+    "role": "portable final figure program",
+    "changed": true
+  },
+  {
+    "path": "data/figures/main06/Figure07_display_values_v01.csv",
+    "source": "PRE261214/PREfigures/figure07_gasoline_riboflavin/inputs_vector_recovery_v01/Figure07_display_values_v01.csv",
+    "source_sha256": "35bb188d8d4640ff251f59b3f06a07a00f7a149df27ec9ea42d8f6e4f8dec900",
+    "sha256": "35bb188d8d4640ff251f59b3f06a07a00f7a149df27ec9ea42d8f6e4f8dec900",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main06/Figure07_vector_coordinates_v01.json",
+    "source": "PRE261214/PREfigures/figure07_gasoline_riboflavin/inputs_vector_recovery_v01/Figure07_vector_coordinates_v01.json",
+    "source_sha256": "0645e57adeab6b46bb82a86402f43d8a42198698c0c572cef461306f17ae1877",
+    "sha256": "0645e57adeab6b46bb82a86402f43d8a42198698c0c572cef461306f17ae1877",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "figures/main06.py",
+    "source": "PRE261214/PREfigures/figure07_gasoline_riboflavin/code/plot_Figure06_shaded_no_annotation_v02.py",
+    "source_sha256": "168c0e3d929e46c99bf3f8cafbf81b11ca70aa42229d8616ec9fa9e476163084",
+    "sha256": "006d6d91f00788a7daa27e92d6deb5b25bdadc782ad89eaeceef226c1e849515",
+    "role": "portable final figure program",
+    "changed": true
+  },
+  {
+    "path": "data/figures/main07/Figure08_display_values_v01.csv",
+    "source": "PRE261214/PREfigures/figure08_ames_concrete_bike/inputs_vector_recovery_v01/Figure08_display_values_v01.csv",
+    "source_sha256": "629d151f7f53221ee34d4bf282e864d9d66ee6fdd57785f8067367946344e33f",
+    "sha256": "629d151f7f53221ee34d4bf282e864d9d66ee6fdd57785f8067367946344e33f",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main07/Figure08_vector_coordinates_v01.json",
+    "source": "PRE261214/PREfigures/figure08_ames_concrete_bike/inputs_vector_recovery_v01/Figure08_vector_coordinates_v01.json",
+    "source_sha256": "70e395e4a5397d3ee17045734566a58a188abc357c756d3d8ab173b6e471df9d",
+    "sha256": "70e395e4a5397d3ee17045734566a58a188abc357c756d3d8ab173b6e471df9d",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main07/Figure07_shaded_v01.pdf",
+    "source": "PRE261214/PREfigures/Figure07_shaded_v01/Figure07_shaded_v01.pdf",
+    "source_sha256": "184d58b9489012f327b02e46cfe37e9956288bb97aefcb25055b82fa4dc2f3b4",
+    "sha256": "184d58b9489012f327b02e46cfe37e9956288bb97aefcb25055b82fa4dc2f3b4",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "figures/main07.py",
+    "source": "PRE261214/PREfigures/figure08_ames_concrete_bike/code/plot_Figure07_shaded_Concrete_M50_ymax053_v04.py",
+    "source_sha256": "021a9dc7e3b474a9ed9788b2422f583810bbdaf6bec2442c29afab0a7c055c89",
+    "sha256": "4766512a0793bc7a89b06e4389479f95ebaed5259b6bc23d71f1436d16217a30",
+    "role": "portable final figure program",
+    "changed": true
+  },
+  {
+    "path": "data/figures/main08/normalized_rmse_summary.csv",
+    "source": "PRE261214/PREfigures/figure09_KF49_sign_priors/inputs/normalized_rmse_summary.csv",
+    "source_sha256": "1c52d5010d255601b14b4bf7025d78f63b347218bff5395eced010f303724667",
+    "sha256": "1c52d5010d255601b14b4bf7025d78f63b347218bff5395eced010f303724667",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main08/selected_plot_columns_v01.csv",
+    "source": "PRE261214/PREfigures/figure09_KF49_sign_priors/inputs_repro_v01/selected_plot_columns_v01.csv",
+    "source_sha256": "d2b4fcce8752131d82007477886d7bf570a41a3179dea3e97b7009bf2705f7b0",
+    "sha256": "d2b4fcce8752131d82007477886d7bf570a41a3179dea3e97b7009bf2705f7b0",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main08/provenance_v01.json",
+    "source": "PRE261214/PREfigures/figure09_KF49_sign_priors/inputs_repro_v01/provenance_v01.json",
+    "source_sha256": "5471adbe225c35981f0adb0f31b2e3209cd595fc8d1de620c02d4bd552c70107",
+    "sha256": "5471adbe225c35981f0adb0f31b2e3209cd595fc8d1de620c02d4bd552c70107",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main08/manifest_v01.json",
+    "source": "PRE261214/PREfigures/figure09_KF49_sign_priors/manifest_v01.json",
+    "source_sha256": "3f1ea586e3f6ef96ef243769df06f06ea85fb0cd972530ad5779eea38e135b01",
+    "sha256": "3f1ea586e3f6ef96ef243769df06f06ea85fb0cd972530ad5779eea38e135b01",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main08/delivery_v01.json",
+    "source": "PRE261214/PREfigures/figure09_KF49_sign_priors/replot_PRE_style_v01/delivery_v01.json",
+    "source_sha256": "b510ce5dc1e70c4ece71ba7c79c7e6df729dcaa33b5792ba84666c5d631cda40",
+    "sha256": "b510ce5dc1e70c4ece71ba7c79c7e6df729dcaa33b5792ba84666c5d631cda40",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main08/layout_audit_v01.json",
+    "source": "PRE261214/PREfigures/figure09_KF49_sign_priors/replot_PRE_style_v01/layout_audit_v01.json",
+    "source_sha256": "d9f97deed3a3d22d521420a62fc258014ffe09178ffce2292a1804789d2a0460",
+    "sha256": "d9f97deed3a3d22d521420a62fc258014ffe09178ffce2292a1804789d2a0460",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main08/plot_provenance_v01.json",
+    "source": "PRE261214/PREfigures/figure09_KF49_sign_priors/replot_PRE_style_v01/plot_provenance_v01.json",
+    "source_sha256": "7d1df13a49ad1d677b3eee390ef6eee87f59deb7ab98ce66c194a934ea2b0b7a",
+    "sha256": "7d1df13a49ad1d677b3eee390ef6eee87f59deb7ab98ce66c194a934ea2b0b7a",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main08/plotted_arrays_v01.json",
+    "source": "PRE261214/PREfigures/figure09_KF49_sign_priors/replot_PRE_style_v01/plotted_arrays_v01.json",
+    "source_sha256": "352fbac230e74a7226f8033af522d6333e7f5ae669f8a279aca1f5b7cd2764c3",
+    "sha256": "352fbac230e74a7226f8033af522d6333e7f5ae669f8a279aca1f5b7cd2764c3",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/main08/verification_v01.json",
+    "source": "PRE261214/PREfigures/figure09_KF49_sign_priors/replot_PRE_style_v01/verification_v01.json",
+    "source_sha256": "89445e027a16e4ff5bbd3587b26ceb6bb0a71bebef037958767683d612b98fe5",
+    "sha256": "89445e027a16e4ff5bbd3587b26ceb6bb0a71bebef037958767683d612b98fe5",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "figures/main08.py",
+    "source": "PRE261214/PREfigures/figure09_KF49_sign_priors/code/plot_Figure08_KF49_explicit_prior_compact_v02.py",
+    "source_sha256": "329a988e8ea600d93e015be6c89a2a46bbe24f6a5212ee239382400b5e117338",
+    "sha256": "716957a35ffe0f391e2f5a1ccbe2827e7375007fbec338932a0f64867a12f49d",
+    "role": "portable final figure program",
+    "changed": true
+  },
+  {
+    "path": "data/figures/supp01/toy_current_prior_g0_pplus0p5.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS01_Two_feature_objective_landscapes/inputs/figure_audits/main3_current_prior_261116_v01/recomputed/grids/toy_current_prior_g0_pplus0p5.csv.gz",
+    "source_sha256": "c07fd59f398bf400ebd9ea7ecc8760e56c30b5bf4a3e3fe389f099c475dbd1b2",
+    "sha256": "c07fd59f398bf400ebd9ea7ecc8760e56c30b5bf4a3e3fe389f099c475dbd1b2",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp01/toy_current_prior_g10_pplus0p5.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS01_Two_feature_objective_landscapes/inputs/figure_audits/main3_current_prior_261116_v01/recomputed/grids/toy_current_prior_g10_pplus0p5.csv.gz",
+    "source_sha256": "2ad80fe07331c0d390b416bbee34bd81109afde0c214c6d11cce3b7d42da13db",
+    "sha256": "2ad80fe07331c0d390b416bbee34bd81109afde0c214c6d11cce3b7d42da13db",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp01/toy_current_prior_g5_pplus0p5.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS01_Two_feature_objective_landscapes/inputs/figure_audits/main3_current_prior_261116_v01/recomputed/grids/toy_current_prior_g5_pplus0p5.csv.gz",
+    "source_sha256": "7ad1e7927c169030fab301ab668ac50a45849065fd17b800681cee76a991708e",
+    "sha256": "7ad1e7927c169030fab301ab668ac50a45849065fd17b800681cee76a991708e",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp01/toy_current_prior_gm20_pplus0p5.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS01_Two_feature_objective_landscapes/inputs/figure_audits/main3_current_prior_261116_v01/recomputed/grids/toy_current_prior_gm20_pplus0p5.csv.gz",
+    "source_sha256": "22a2582e0a28e82edd61f0a05d1a0c0514cf12d8e59ca0044c067e937a81239d",
+    "sha256": "22a2582e0a28e82edd61f0a05d1a0c0514cf12d8e59ca0044c067e937a81239d",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp01/toy_current_prior_gm5_pplus0p5.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS01_Two_feature_objective_landscapes/inputs/figure_audits/main3_current_prior_261116_v01/recomputed/grids/toy_current_prior_gm5_pplus0p5.csv.gz",
+    "source_sha256": "d05d6d0978f5be944ef2fedc7c41e32b7968fe10756c1ac798161c1ac0948b31",
+    "sha256": "d05d6d0978f5be944ef2fedc7c41e32b7968fe10756c1ac798161c1ac0948b31",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp01/toy_current_prior_ln2_pplus0p5.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS01_Two_feature_objective_landscapes/inputs/figure_audits/main3_current_prior_261116_v01/recomputed/grids/toy_current_prior_ln2_pplus0p5.csv.gz",
+    "source_sha256": "fed582ba039cf8544a7f17112b260a400d43989ad667a5c9c2379f8788e059a8",
+    "sha256": "fed582ba039cf8544a7f17112b260a400d43989ad667a5c9c2379f8788e059a8",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp01/toy_current_prior_landscapes_manifest.json",
+    "source": "PRE261214/PREfigures_supp/figureS01_Two_feature_objective_landscapes/inputs/figure_audits/main3_current_prior_261116_v01/recomputed/toy_current_prior_landscapes_manifest.json",
+    "source_sha256": "54924674d018c187f41d442200da310855687d5d70ed1acf393b002fb606b94c",
+    "sha256": "54924674d018c187f41d442200da310855687d5d70ed1acf393b002fb606b94c",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp01/Figure01_Two_feature_objective_landscapes_fonts_matched_Figure11_v01_audit.json",
+    "source": "PRE261214/PREfigures_supp/figureS01_Two_feature_objective_landscapes/provenance/Figure01_Two_feature_objective_landscapes_fonts_matched_Figure11_v01_audit.json",
+    "source_sha256": "0180d0e473fb6df43f1fd2373625f1a359d90cfc5e519de1a98526707ee20779",
+    "sha256": "0180d0e473fb6df43f1fd2373625f1a359d90cfc5e519de1a98526707ee20779",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp01/manifest_v01.json",
+    "source": "PRE261214/PREfigures_supp/figureS01_Two_feature_objective_landscapes/manifest_v01.json",
+    "source_sha256": "31a5bb098983a5b4abd1bf77f694b5b3e4b83ce87875243eea021a87c2d88a5e",
+    "sha256": "613dceeeb634374724fdac246932cb4407dbd4430b969b728dd4d0de7564212b",
+    "role": "figure input or pure-function source",
+    "changed": true
+  },
+  {
+    "path": "data/figures/supp01/Two_feature_objective_landscapes_restored_codex_v01.pdf",
+    "source": "PRE261214/PREfigures_supp/figureS01_Two_feature_objective_landscapes/reference/Two_feature_objective_landscapes_restored_codex_v01.pdf",
+    "source_sha256": "106558ef8b475bc1165787b4ffcc187061148d2d0602fee44003fb5c2cf6f755",
+    "sha256": "106558ef8b475bc1165787b4ffcc187061148d2d0602fee44003fb5c2cf6f755",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "figures/supp01.py",
+    "source": "PRE261214/PREfigures_supp/figureS01_Two_feature_objective_landscapes/code/plot_FigureS01_PRE_style_lower_gamma_v05.py",
+    "source_sha256": "314b9a77050df16baa6ac55417c08b98e7d3b7b0a4074fd39e87250f01232f6f",
+    "sha256": "af7674339467e47e79a92d2f4d2d1873ff06d27a9a6a85f758a5e869542612aa",
+    "role": "portable final figure program",
+    "changed": true
+  },
+  {
+    "path": "data/figures/supp02/toy_kink_three_panel_beta4_currentgamma10_broad.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS02_Two_feature_branch_crossing/inputs/Biowulfmirror/biowulf_vg2bc_upload/results/toy_current_prior_kink_slice/toy_kink_three_panel_beta4_currentgamma10_broad.csv.gz",
+    "source_sha256": "11302fef7c201de2d9f1805a6a7c28de48917cfd3f88b0818b74094bbe8d5dea",
+    "sha256": "11302fef7c201de2d9f1805a6a7c28de48917cfd3f88b0818b74094bbe8d5dea",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp02/toy_kink_three_panel_beta4_currentgamma10_fine.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS02_Two_feature_branch_crossing/inputs/Biowulfmirror/biowulf_vg2bc_upload/results/toy_current_prior_kink_slice/toy_kink_three_panel_beta4_currentgamma10_fine.csv.gz",
+    "source_sha256": "05a6a099e3e59689bc681a273d1a77095ec4ae4adeabbda053054abec3f9e25d",
+    "sha256": "05a6a099e3e59689bc681a273d1a77095ec4ae4adeabbda053054abec3f9e25d",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "figures/_helpers/branch_crossing.py",
+    "source": "PRE261214/PREfigures_supp/figureS02_Two_feature_branch_crossing/code/plot_toy_kink_three_panel_currentgamma10.py",
+    "source_sha256": "871301fce93de58e6c3e601fc35a9f9999ded4fc00472109a393059ef57ea3fb",
+    "sha256": "871301fce93de58e6c3e601fc35a9f9999ded4fc00472109a393059ef57ea3fb",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp02/toy_kink_three_panel_beta4_currentgamma10_summary.json",
+    "source": "PRE261214/PREfigures_supp/figureS02_Two_feature_branch_crossing/provenance/toy_kink_three_panel_beta4_currentgamma10_summary.json",
+    "source_sha256": "b7e4666e5f3c1142e112eff1f6dddc72e7ab7ec4b5e0bd7c9e3133bceb1bc4af",
+    "sha256": "b7e4666e5f3c1142e112eff1f6dddc72e7ab7ec4b5e0bd7c9e3133bceb1bc4af",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp02/manifest_v01.json",
+    "source": "PRE261214/PREfigures_supp/figureS02_Two_feature_branch_crossing/manifest_v01.json",
+    "source_sha256": "3f2e24393d2bac9a00908ef9d0c7df3ee5f2b3032831846efbecb667b569f4f7",
+    "sha256": "1375f63d5c978cb031f8d914358a082d4065544f79db2ce84c8977cf575c9a96",
+    "role": "figure input or pure-function source",
+    "changed": true
+  },
+  {
+    "path": "figures/supp02.py",
+    "source": "PRE261214/PREfigures_supp/figureS02_Two_feature_branch_crossing/code/plot_FigureS02_inside_legend_v06.py",
+    "source_sha256": "b528f486c5971c88240289820b58ed97216b74d08004d19cb94e91e6e0f567c0",
+    "sha256": "a34bd7108f2ff871294a3b110109b8ad7da01b6465be40b3a4dcd1c410b4515d",
+    "role": "portable final figure program",
+    "changed": true
+  },
+  {
+    "path": "figures/_helpers/support_categories.py",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/code/plot_toy_current_prior_supplemental_mechanism.py",
+    "source_sha256": "d1dd13bcef6a23ef698cdac451fc32aa6b99ad99a74a4186ee5e60bcf7d30d60",
+    "sha256": "d1dd13bcef6a23ef698cdac451fc32aa6b99ad99a74a4186ee5e60bcf7d30d60",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_landscapes_manifest.json",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/figure_audits/supp_gamma_consistency_261123_v01/local_grid_manifest/toy_current_prior_landscapes_manifest.json",
+    "source_sha256": "b5de4ab876a68efe7dde3df83b582ff3bee88c4d93480a9bc82bee081c051a0c",
+    "sha256": "b5de4ab876a68efe7dde3df83b582ff3bee88c4d93480a9bc82bee081c051a0c",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_g0_pplus0p3.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p3.csv.gz",
+    "source_sha256": "0c39a1c870b62922ab6d4773ede536fc49b2b8c393bf7946969dd0c621f9f4e1",
+    "sha256": "0c39a1c870b62922ab6d4773ede536fc49b2b8c393bf7946969dd0c621f9f4e1",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_g0_pplus0p5.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p5.csv.gz",
+    "source_sha256": "c07fd59f398bf400ebd9ea7ecc8760e56c30b5bf4a3e3fe389f099c475dbd1b2",
+    "sha256": "c07fd59f398bf400ebd9ea7ecc8760e56c30b5bf4a3e3fe389f099c475dbd1b2",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_g0_pplus0p7.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p7.csv.gz",
+    "source_sha256": "944491bb6d1677abf301f36733bd5cd2ac0d5ad509c70840f95c1277fc9e1683",
+    "sha256": "944491bb6d1677abf301f36733bd5cd2ac0d5ad509c70840f95c1277fc9e1683",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_g0_pplus0p9.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p9.csv.gz",
+    "source_sha256": "125c2a1a69dd07a133df8bf9ba368cb36354cd19ec6706bd0f7035678a21baf1",
+    "sha256": "125c2a1a69dd07a133df8bf9ba368cb36354cd19ec6706bd0f7035678a21baf1",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_g0_pplus0p99.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p99.csv.gz",
+    "source_sha256": "c5e64955d06ffbb1d5512a4edd8fcd3c841288f73aab748f5a808d392db9cf3f",
+    "sha256": "c5e64955d06ffbb1d5512a4edd8fcd3c841288f73aab748f5a808d392db9cf3f",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_g10_pplus0p3.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p3.csv.gz",
+    "source_sha256": "2975ca88bd7a05a79d128325ff1ba53ef5e5768f9c4fd9c6bae44ff78b4bc344",
+    "sha256": "2975ca88bd7a05a79d128325ff1ba53ef5e5768f9c4fd9c6bae44ff78b4bc344",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_g10_pplus0p5.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p5.csv.gz",
+    "source_sha256": "2ad80fe07331c0d390b416bbee34bd81109afde0c214c6d11cce3b7d42da13db",
+    "sha256": "2ad80fe07331c0d390b416bbee34bd81109afde0c214c6d11cce3b7d42da13db",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_g10_pplus0p7.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p7.csv.gz",
+    "source_sha256": "199568d16a2705ba32f849882d8dc521a96152bd0b0d0afd2a34f7e9cf5fdab3",
+    "sha256": "199568d16a2705ba32f849882d8dc521a96152bd0b0d0afd2a34f7e9cf5fdab3",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_g10_pplus0p9.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p9.csv.gz",
+    "source_sha256": "9e95b9324d68aba49cd97766c3dd9f7662efa6fcb8775fd3ec0c23f70442074d",
+    "sha256": "9e95b9324d68aba49cd97766c3dd9f7662efa6fcb8775fd3ec0c23f70442074d",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_g10_pplus0p99.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p99.csv.gz",
+    "source_sha256": "bc0f9f89b5f3d8cb104657e43d288154ed54b2e2b9e1b3d826f439862072be38",
+    "sha256": "bc0f9f89b5f3d8cb104657e43d288154ed54b2e2b9e1b3d826f439862072be38",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_g5_pplus0p3.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p3.csv.gz",
+    "source_sha256": "3820c0aea299c632486fbec31fec744052b7a7e3a1cf7db1a0cacbe4f5a7eab6",
+    "sha256": "3820c0aea299c632486fbec31fec744052b7a7e3a1cf7db1a0cacbe4f5a7eab6",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_g5_pplus0p5.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p5.csv.gz",
+    "source_sha256": "7ad1e7927c169030fab301ab668ac50a45849065fd17b800681cee76a991708e",
+    "sha256": "7ad1e7927c169030fab301ab668ac50a45849065fd17b800681cee76a991708e",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_g5_pplus0p7.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p7.csv.gz",
+    "source_sha256": "84c04cb171305e904d9c8b8278d99acd1185423fdf28a63e8d7e2c2e80e8924d",
+    "sha256": "84c04cb171305e904d9c8b8278d99acd1185423fdf28a63e8d7e2c2e80e8924d",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_g5_pplus0p9.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p9.csv.gz",
+    "source_sha256": "8f0ccff8ec8261583008853669f3cc0e7efcc204e72d1c9187c9032cf50bf466",
+    "sha256": "8f0ccff8ec8261583008853669f3cc0e7efcc204e72d1c9187c9032cf50bf466",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_g5_pplus0p99.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p99.csv.gz",
+    "source_sha256": "d79a5116699e70972e43ec4052004ce31966ad3e469dfc2049516da76092adab",
+    "sha256": "d79a5116699e70972e43ec4052004ce31966ad3e469dfc2049516da76092adab",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_gm20_pplus0p3.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p3.csv.gz",
+    "source_sha256": "9bd2006ee6ed09854df7b80551f3318570914003307594a8d1f251169d24b1cb",
+    "sha256": "9bd2006ee6ed09854df7b80551f3318570914003307594a8d1f251169d24b1cb",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_gm20_pplus0p5.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p5.csv.gz",
+    "source_sha256": "22a2582e0a28e82edd61f0a05d1a0c0514cf12d8e59ca0044c067e937a81239d",
+    "sha256": "22a2582e0a28e82edd61f0a05d1a0c0514cf12d8e59ca0044c067e937a81239d",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_gm20_pplus0p7.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p7.csv.gz",
+    "source_sha256": "d914ee375a25ca2a33b3ba59a6961ead304f8da397aa5136450707aa450db00b",
+    "sha256": "d914ee375a25ca2a33b3ba59a6961ead304f8da397aa5136450707aa450db00b",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_gm20_pplus0p9.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p9.csv.gz",
+    "source_sha256": "9d4d191c5524af9951e1583d485c1f3137f987af0cac04d96b04ccdd47444e83",
+    "sha256": "9d4d191c5524af9951e1583d485c1f3137f987af0cac04d96b04ccdd47444e83",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_gm20_pplus0p99.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p99.csv.gz",
+    "source_sha256": "209d768d304d433d07a2345a143103ffa7e9178a1088e4155df5dc49b42256f2",
+    "sha256": "209d768d304d433d07a2345a143103ffa7e9178a1088e4155df5dc49b42256f2",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_gm5_pplus0p3.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p3.csv.gz",
+    "source_sha256": "af76a25e8ade10195b1bceefdfcb3cc4136f12a1516e6108eeb4f20db094866b",
+    "sha256": "af76a25e8ade10195b1bceefdfcb3cc4136f12a1516e6108eeb4f20db094866b",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_gm5_pplus0p5.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p5.csv.gz",
+    "source_sha256": "d05d6d0978f5be944ef2fedc7c41e32b7968fe10756c1ac798161c1ac0948b31",
+    "sha256": "d05d6d0978f5be944ef2fedc7c41e32b7968fe10756c1ac798161c1ac0948b31",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_gm5_pplus0p7.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p7.csv.gz",
+    "source_sha256": "7654e4ee894ca34d43324624babd87bd05b6b330132b5628da5c253168204b70",
+    "sha256": "7654e4ee894ca34d43324624babd87bd05b6b330132b5628da5c253168204b70",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_gm5_pplus0p9.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p9.csv.gz",
+    "source_sha256": "de4250be9259023dab17be1b7e42b04c33c114c135f2a51f718c4b03be5bd2ff",
+    "sha256": "de4250be9259023dab17be1b7e42b04c33c114c135f2a51f718c4b03be5bd2ff",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_gm5_pplus0p99.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p99.csv.gz",
+    "source_sha256": "e3743b5f134dc5d5a8b5220d202da5a43dbf5fde8453cdedd92b2d74599411c9",
+    "sha256": "e3743b5f134dc5d5a8b5220d202da5a43dbf5fde8453cdedd92b2d74599411c9",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_ln2_pplus0p3.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p3.csv.gz",
+    "source_sha256": "ed399581a0a75a33b1bc0d9930eb8ce466162cc4be8ca16625fc9462256766c0",
+    "sha256": "ed399581a0a75a33b1bc0d9930eb8ce466162cc4be8ca16625fc9462256766c0",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_ln2_pplus0p5.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p5.csv.gz",
+    "source_sha256": "fed582ba039cf8544a7f17112b260a400d43989ad667a5c9c2379f8788e059a8",
+    "sha256": "fed582ba039cf8544a7f17112b260a400d43989ad667a5c9c2379f8788e059a8",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_ln2_pplus0p7.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p7.csv.gz",
+    "source_sha256": "ca8a7dedc3c73219bd31926e739fc4b9ddf5ef7f14be1c3f2f308e538a89f3d2",
+    "sha256": "ca8a7dedc3c73219bd31926e739fc4b9ddf5ef7f14be1c3f2f308e538a89f3d2",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_ln2_pplus0p9.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p9.csv.gz",
+    "source_sha256": "dbdb170b57232be5300301b1425c2a1f3372ff065ca4006bab07559ed8e1e433",
+    "sha256": "dbdb170b57232be5300301b1425c2a1f3372ff065ca4006bab07559ed8e1e433",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_ln2_pplus0p99.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p99.csv.gz",
+    "source_sha256": "e81be7f7f20a775def1a3c0fd804d6d4fdb0f70bae80c3eff5a0265b0b9ec4b7",
+    "sha256": "e81be7f7f20a775def1a3c0fd804d6d4fdb0f70bae80c3eff5a0265b0b9ec4b7",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/manifest_v01.json",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/manifest_v01.json",
+    "source_sha256": "f8b62785667958e4684e40c92ea762eae47f79d2cc1a5df2145fd25357dbbb3b",
+    "sha256": "67c782d68071b8ecb75ad27858d80177babb80a2e2b73fff98a88a8cb92d1203",
+    "role": "figure input or pure-function source",
+    "changed": true
+  },
+  {
+    "path": "figures/supp03.py",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/code/plot_FigureS03_PRE_style_seamless_v02.py",
+    "source_sha256": "080fc549ca63799a888f4d817c38a2bfbd5982b27f3a7e2543563889d562a2cc",
+    "sha256": "5b2195eeed22183e9b8f1c6b81799be7435fadff4154150a0519c003ea14cc75",
+    "role": "portable final figure program",
+    "changed": true
+  },
+  {
+    "path": "figures/_helpers/objective_slices.py",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/code/plot_toy_current_prior_slice_overlay.py",
+    "source_sha256": "8cf13a4101ae049e079550f1aaaf0d05fb16e61334208707835b28c97c2702ed",
+    "sha256": "8cf13a4101ae049e079550f1aaaf0d05fb16e61334208707835b28c97c2702ed",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_landscapes_manifest.json",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/figure_audits/supp_gamma_consistency_261123_v01/local_grid_manifest/toy_current_prior_landscapes_manifest.json",
+    "source_sha256": "b5de4ab876a68efe7dde3df83b582ff3bee88c4d93480a9bc82bee081c051a0c",
+    "sha256": "b5de4ab876a68efe7dde3df83b582ff3bee88c4d93480a9bc82bee081c051a0c",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/fig_toy_current_prior_slice_overlay_gln2_w2_0p98_manifest.json",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/provenance/fig_toy_current_prior_slice_overlay_gln2_w2_0p98_manifest.json",
+    "source_sha256": "59aef35feaae5aae95f3e533f64ea9616119d11c3533a09564c1b565da034c30",
+    "sha256": "59aef35feaae5aae95f3e533f64ea9616119d11c3533a09564c1b565da034c30",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_g0_pplus0p3.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p3.csv.gz",
+    "source_sha256": "0c39a1c870b62922ab6d4773ede536fc49b2b8c393bf7946969dd0c621f9f4e1",
+    "sha256": "0c39a1c870b62922ab6d4773ede536fc49b2b8c393bf7946969dd0c621f9f4e1",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_g0_pplus0p5.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p5.csv.gz",
+    "source_sha256": "c07fd59f398bf400ebd9ea7ecc8760e56c30b5bf4a3e3fe389f099c475dbd1b2",
+    "sha256": "c07fd59f398bf400ebd9ea7ecc8760e56c30b5bf4a3e3fe389f099c475dbd1b2",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_g0_pplus0p7.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p7.csv.gz",
+    "source_sha256": "944491bb6d1677abf301f36733bd5cd2ac0d5ad509c70840f95c1277fc9e1683",
+    "sha256": "944491bb6d1677abf301f36733bd5cd2ac0d5ad509c70840f95c1277fc9e1683",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_g0_pplus0p9.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p9.csv.gz",
+    "source_sha256": "125c2a1a69dd07a133df8bf9ba368cb36354cd19ec6706bd0f7035678a21baf1",
+    "sha256": "125c2a1a69dd07a133df8bf9ba368cb36354cd19ec6706bd0f7035678a21baf1",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_g0_pplus0p99.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p99.csv.gz",
+    "source_sha256": "c5e64955d06ffbb1d5512a4edd8fcd3c841288f73aab748f5a808d392db9cf3f",
+    "sha256": "c5e64955d06ffbb1d5512a4edd8fcd3c841288f73aab748f5a808d392db9cf3f",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_g10_pplus0p3.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p3.csv.gz",
+    "source_sha256": "2975ca88bd7a05a79d128325ff1ba53ef5e5768f9c4fd9c6bae44ff78b4bc344",
+    "sha256": "2975ca88bd7a05a79d128325ff1ba53ef5e5768f9c4fd9c6bae44ff78b4bc344",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_g10_pplus0p5.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p5.csv.gz",
+    "source_sha256": "2ad80fe07331c0d390b416bbee34bd81109afde0c214c6d11cce3b7d42da13db",
+    "sha256": "2ad80fe07331c0d390b416bbee34bd81109afde0c214c6d11cce3b7d42da13db",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_g10_pplus0p7.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p7.csv.gz",
+    "source_sha256": "199568d16a2705ba32f849882d8dc521a96152bd0b0d0afd2a34f7e9cf5fdab3",
+    "sha256": "199568d16a2705ba32f849882d8dc521a96152bd0b0d0afd2a34f7e9cf5fdab3",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_g10_pplus0p9.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p9.csv.gz",
+    "source_sha256": "9e95b9324d68aba49cd97766c3dd9f7662efa6fcb8775fd3ec0c23f70442074d",
+    "sha256": "9e95b9324d68aba49cd97766c3dd9f7662efa6fcb8775fd3ec0c23f70442074d",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_g10_pplus0p99.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p99.csv.gz",
+    "source_sha256": "bc0f9f89b5f3d8cb104657e43d288154ed54b2e2b9e1b3d826f439862072be38",
+    "sha256": "bc0f9f89b5f3d8cb104657e43d288154ed54b2e2b9e1b3d826f439862072be38",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_g5_pplus0p3.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p3.csv.gz",
+    "source_sha256": "3820c0aea299c632486fbec31fec744052b7a7e3a1cf7db1a0cacbe4f5a7eab6",
+    "sha256": "3820c0aea299c632486fbec31fec744052b7a7e3a1cf7db1a0cacbe4f5a7eab6",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_g5_pplus0p5.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p5.csv.gz",
+    "source_sha256": "7ad1e7927c169030fab301ab668ac50a45849065fd17b800681cee76a991708e",
+    "sha256": "7ad1e7927c169030fab301ab668ac50a45849065fd17b800681cee76a991708e",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_g5_pplus0p7.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p7.csv.gz",
+    "source_sha256": "84c04cb171305e904d9c8b8278d99acd1185423fdf28a63e8d7e2c2e80e8924d",
+    "sha256": "84c04cb171305e904d9c8b8278d99acd1185423fdf28a63e8d7e2c2e80e8924d",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_g5_pplus0p9.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p9.csv.gz",
+    "source_sha256": "8f0ccff8ec8261583008853669f3cc0e7efcc204e72d1c9187c9032cf50bf466",
+    "sha256": "8f0ccff8ec8261583008853669f3cc0e7efcc204e72d1c9187c9032cf50bf466",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_g5_pplus0p99.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p99.csv.gz",
+    "source_sha256": "d79a5116699e70972e43ec4052004ce31966ad3e469dfc2049516da76092adab",
+    "sha256": "d79a5116699e70972e43ec4052004ce31966ad3e469dfc2049516da76092adab",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_gm20_pplus0p3.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p3.csv.gz",
+    "source_sha256": "9bd2006ee6ed09854df7b80551f3318570914003307594a8d1f251169d24b1cb",
+    "sha256": "9bd2006ee6ed09854df7b80551f3318570914003307594a8d1f251169d24b1cb",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_gm20_pplus0p5.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p5.csv.gz",
+    "source_sha256": "22a2582e0a28e82edd61f0a05d1a0c0514cf12d8e59ca0044c067e937a81239d",
+    "sha256": "22a2582e0a28e82edd61f0a05d1a0c0514cf12d8e59ca0044c067e937a81239d",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_gm20_pplus0p7.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p7.csv.gz",
+    "source_sha256": "d914ee375a25ca2a33b3ba59a6961ead304f8da397aa5136450707aa450db00b",
+    "sha256": "d914ee375a25ca2a33b3ba59a6961ead304f8da397aa5136450707aa450db00b",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_gm20_pplus0p9.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p9.csv.gz",
+    "source_sha256": "9d4d191c5524af9951e1583d485c1f3137f987af0cac04d96b04ccdd47444e83",
+    "sha256": "9d4d191c5524af9951e1583d485c1f3137f987af0cac04d96b04ccdd47444e83",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_gm20_pplus0p99.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p99.csv.gz",
+    "source_sha256": "209d768d304d433d07a2345a143103ffa7e9178a1088e4155df5dc49b42256f2",
+    "sha256": "209d768d304d433d07a2345a143103ffa7e9178a1088e4155df5dc49b42256f2",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_gm5_pplus0p3.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p3.csv.gz",
+    "source_sha256": "af76a25e8ade10195b1bceefdfcb3cc4136f12a1516e6108eeb4f20db094866b",
+    "sha256": "af76a25e8ade10195b1bceefdfcb3cc4136f12a1516e6108eeb4f20db094866b",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_gm5_pplus0p5.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p5.csv.gz",
+    "source_sha256": "d05d6d0978f5be944ef2fedc7c41e32b7968fe10756c1ac798161c1ac0948b31",
+    "sha256": "d05d6d0978f5be944ef2fedc7c41e32b7968fe10756c1ac798161c1ac0948b31",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_gm5_pplus0p7.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p7.csv.gz",
+    "source_sha256": "7654e4ee894ca34d43324624babd87bd05b6b330132b5628da5c253168204b70",
+    "sha256": "7654e4ee894ca34d43324624babd87bd05b6b330132b5628da5c253168204b70",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_gm5_pplus0p9.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p9.csv.gz",
+    "source_sha256": "de4250be9259023dab17be1b7e42b04c33c114c135f2a51f718c4b03be5bd2ff",
+    "sha256": "de4250be9259023dab17be1b7e42b04c33c114c135f2a51f718c4b03be5bd2ff",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_gm5_pplus0p99.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p99.csv.gz",
+    "source_sha256": "e3743b5f134dc5d5a8b5220d202da5a43dbf5fde8453cdedd92b2d74599411c9",
+    "sha256": "e3743b5f134dc5d5a8b5220d202da5a43dbf5fde8453cdedd92b2d74599411c9",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_ln2_pplus0p3.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p3.csv.gz",
+    "source_sha256": "ed399581a0a75a33b1bc0d9930eb8ce466162cc4be8ca16625fc9462256766c0",
+    "sha256": "ed399581a0a75a33b1bc0d9930eb8ce466162cc4be8ca16625fc9462256766c0",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_ln2_pplus0p5.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p5.csv.gz",
+    "source_sha256": "fed582ba039cf8544a7f17112b260a400d43989ad667a5c9c2379f8788e059a8",
+    "sha256": "fed582ba039cf8544a7f17112b260a400d43989ad667a5c9c2379f8788e059a8",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_ln2_pplus0p7.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p7.csv.gz",
+    "source_sha256": "ca8a7dedc3c73219bd31926e739fc4b9ddf5ef7f14be1c3f2f308e538a89f3d2",
+    "sha256": "ca8a7dedc3c73219bd31926e739fc4b9ddf5ef7f14be1c3f2f308e538a89f3d2",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_ln2_pplus0p9.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p9.csv.gz",
+    "source_sha256": "dbdb170b57232be5300301b1425c2a1f3372ff065ca4006bab07559ed8e1e433",
+    "sha256": "dbdb170b57232be5300301b1425c2a1f3372ff065ca4006bab07559ed8e1e433",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_ln2_pplus0p99.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p99.csv.gz",
+    "source_sha256": "e81be7f7f20a775def1a3c0fd804d6d4fdb0f70bae80c3eff5a0265b0b9ec4b7",
+    "sha256": "e81be7f7f20a775def1a3c0fd804d6d4fdb0f70bae80c3eff5a0265b0b9ec4b7",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_g0_pplus0p8.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g0_pplus0p8.csv.gz",
+    "source_sha256": "85e93caacd91869908f64361da54bfff4ceb8a019846d0320c380830806cfb55",
+    "sha256": "85e93caacd91869908f64361da54bfff4ceb8a019846d0320c380830806cfb55",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_g0_pplus0p95.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g0_pplus0p95.csv.gz",
+    "source_sha256": "8e9ce9453e9bcbc7dbcffcad89e197b3153f7a329b1a1eb07763e2cad9ebe723",
+    "sha256": "8e9ce9453e9bcbc7dbcffcad89e197b3153f7a329b1a1eb07763e2cad9ebe723",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_g10_pplus0p8.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g10_pplus0p8.csv.gz",
+    "source_sha256": "dfb6f2213443c061bbc5fd3c3b75d28f242df1e16d881e467fba99a5fef584e7",
+    "sha256": "dfb6f2213443c061bbc5fd3c3b75d28f242df1e16d881e467fba99a5fef584e7",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_g10_pplus0p95.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g10_pplus0p95.csv.gz",
+    "source_sha256": "499d0fd37bf8d4db167fc4704358417c55ebf8a03a93bc36bc121bea48e81c0c",
+    "sha256": "499d0fd37bf8d4db167fc4704358417c55ebf8a03a93bc36bc121bea48e81c0c",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_g5_pplus0p8.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g5_pplus0p8.csv.gz",
+    "source_sha256": "95b868b326577f6789e6376a3df384bddd49428f7a0dfd8d64ebb0c09d9feee2",
+    "sha256": "95b868b326577f6789e6376a3df384bddd49428f7a0dfd8d64ebb0c09d9feee2",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_g5_pplus0p95.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g5_pplus0p95.csv.gz",
+    "source_sha256": "8b00e8e4c8ec1e3fed33941ae62cc24943a52b51eca3711ded48e1b9789b2f94",
+    "sha256": "8b00e8e4c8ec1e3fed33941ae62cc24943a52b51eca3711ded48e1b9789b2f94",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_gm20_pplus0p8.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_gm20_pplus0p8.csv.gz",
+    "source_sha256": "53e15fe204f861644da53ac705af1aa2783108c9e617056f0f419e388b843be7",
+    "sha256": "53e15fe204f861644da53ac705af1aa2783108c9e617056f0f419e388b843be7",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_gm20_pplus0p95.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_gm20_pplus0p95.csv.gz",
+    "source_sha256": "fb795d3fcd63cca88596e6f34add848a475c09026ec9ad803e33e2ceaacb0937",
+    "sha256": "fb795d3fcd63cca88596e6f34add848a475c09026ec9ad803e33e2ceaacb0937",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_gm5_pplus0p8.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_gm5_pplus0p8.csv.gz",
+    "source_sha256": "3fe59f1607ce9ad67e6438905390446529adecfe87cdf39b6878184a266edeba",
+    "sha256": "3fe59f1607ce9ad67e6438905390446529adecfe87cdf39b6878184a266edeba",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_gm5_pplus0p95.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_gm5_pplus0p95.csv.gz",
+    "source_sha256": "172b3e47eb4baeb4c3d556d03b2176381f62ed29fecf4f5fb2104340040d6f1c",
+    "sha256": "172b3e47eb4baeb4c3d556d03b2176381f62ed29fecf4f5fb2104340040d6f1c",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_ln2_pplus0p8.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_ln2_pplus0p8.csv.gz",
+    "source_sha256": "4372eeb6a3ae186a20f3d8da8b6a5e0aaf87ed967bc227313d2d85793cda4a3d",
+    "sha256": "4372eeb6a3ae186a20f3d8da8b6a5e0aaf87ed967bc227313d2d85793cda4a3d",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/toy_current_prior_ln2_pplus0p95.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/inputs/bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_ln2_pplus0p95.csv.gz",
+    "source_sha256": "c1497ebbe37987b9739289b7d0be5347385c3f0d425185dda14393384a1d1a21",
+    "sha256": "c1497ebbe37987b9739289b7d0be5347385c3f0d425185dda14393384a1d1a21",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/manifest_v01.json",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/manifest_v01.json",
+    "source_sha256": "63c533d0d31699e53417a063cb06114cfd0226001c461ebdce1f123284e2a093",
+    "sha256": "d8db283e4d913ec6868091674070c03e882f92f929106f91350343a3ecc0de5f",
+    "role": "figure input or pure-function source",
+    "changed": true
+  },
+  {
+    "path": "figures/supp04.py",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/code/plot_FigureS04_PRE_style_boundary_ticks_v02.py",
+    "source_sha256": "f9adafb99241f92a27b21bc1f17c06f9a0abef7d269f5c2cdbf776e7851e57ab",
+    "sha256": "4af3855a730521a4876f77407949f1d8dec59d39a82af4150c363e00750aa03d",
+    "role": "portable final figure program",
+    "changed": true
+  },
+  {
+    "path": "data/figures/supp05/Six_design_correlation_heatmaps_restored_codex_v01.png",
+    "source": "PRE261214/PREfigures_supp/figureS05_Six_design_correlation_heatmaps/reference/Six_design_correlation_heatmaps_restored_codex_v01.png",
+    "source_sha256": "2715b2a4f4194e17c81a8ce9920c01c334693dd3c6f8959137a7235d293c009e",
+    "sha256": "2715b2a4f4194e17c81a8ce9920c01c334693dd3c6f8959137a7235d293c009e",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "figures/_helpers/correlation_heatmaps.py",
+    "source": "PRE261214/PREfigures_supp/figureS05_Six_design_correlation_heatmaps/code/plot_fig1_6_correlation_heatmaps_v3_Nlabels_Ames276_recovered_v01.py",
+    "source_sha256": "2f1ad1927489d21da2977b6ed5cb584d4c60a83919619aaf4f86c8a863b94aca",
+    "sha256": "2f1ad1927489d21da2977b6ed5cb584d4c60a83919619aaf4f86c8a863b94aca",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "figures/supp05.py",
+    "source": "PRE261214/PREfigures_supp/figureS05_Six_design_correlation_heatmaps/code/plot_FigureS05_archived_heatmaps_PRE_v02.py",
+    "source_sha256": "c3cbb6ff46d88ba1c91e1fd893a2bde169270c47586708323822fd2fae349e95",
+    "sha256": "d9cf1845e7cdeb3d0c3cb175b483ee0d31bbfba796847003e1252c2426015a86",
+    "role": "portable final figure program",
+    "changed": true
+  },
+  {
+    "path": "data/figures/supp06/A1A2_paired_forest_polished_Khard4_validation_selected_971pairs_v07_summary.csv",
+    "source": "PRE261214/PREfigures_supp/figureS06_BC_VG_paired_K4/inputs/A1A2_paired_forest_polished_Khard4_validation_selected_971pairs_v07_summary.csv",
+    "source_sha256": "8b263fea132adb49ef128acaf68a80be15aacd3ab044f6861583594df7a652fe",
+    "sha256": "8b263fea132adb49ef128acaf68a80be15aacd3ab044f6861583594df7a652fe",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp06/A1A2_paired_forest_polished_Khard4_validation_selected_971pairs_v07_provenance.json",
+    "source": "PRE261214/PREfigures_supp/figureS06_BC_VG_paired_K4/provenance/A1A2_paired_forest_polished_Khard4_validation_selected_971pairs_v07_provenance.json",
+    "source_sha256": "7799017b9bd7283f39430fb4f41e2cda2e07fd49ac2f83f506e4a18a4be0c1ca",
+    "sha256": "7799017b9bd7283f39430fb4f41e2cda2e07fd49ac2f83f506e4a18a4be0c1ca",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "figures/supp06.py",
+    "source": "PRE261214/PREfigures_supp/figureS06_BC_VG_paired_K4/code/plot_FigureS06_PRE_lowercase_v01.py",
+    "source_sha256": "c28ed74801b744b4eeb6d8fee1e7dd9fbb0e3857fa8265f1693774e632bfedc9",
+    "sha256": "b4cadb6e8e5b00531ccf292570810e760637a8f760b4ef6e55d9a0b6df1d82a3",
+    "role": "portable final figure program",
+    "changed": true
+  },
+  {
+    "path": "data/figures/supp08/historical_curve_audit_v01.json",
+    "source": "PRE261214/PREfigures_supp/figureS07_A1_activity_concentration/provenance/historical_curve_audit_v01.json",
+    "source_sha256": "9763104a038558ab8bdd709eacffc95f9324d752f40e76287382061f226f5e4d",
+    "sha256": "9763104a038558ab8bdd709eacffc95f9324d752f40e76287382061f226f5e4d",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "figures/supp08.py",
+    "source": "PRE261214/PREfigures_supp/figureS07_A1_activity_concentration/code/plot_FigureS07_labels_markers_v02.py",
+    "source_sha256": "7771813935a3e5aade9007e92c6c0596586383b35665d57ab9e47745ccc3ccf0",
+    "sha256": "dba7f55f36acdf2af7bb1898914744c7670297a7870b622cf79215aaaefdaeb3",
+    "role": "portable final figure program",
+    "changed": true
+  },
+  {
+    "path": "data/figures/supp09/historical_curve_band_audit_v01.json",
+    "source": "PRE261214/PREfigures_supp/figureS08_Soft_hard_gap_concentration/provenance/historical_curve_band_audit_v01.json",
+    "source_sha256": "e6ca2e3e7ea25ba3f30d7a1175d32127ed26675fcfb943ec68285fb571294862",
+    "sha256": "e6ca2e3e7ea25ba3f30d7a1175d32127ed26675fcfb943ec68285fb571294862",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "figures/supp09.py",
+    "source": "PRE261214/PREfigures_supp/figureS08_Soft_hard_gap_concentration/code/plot_FigureS08_PRE_style_v01.py",
+    "source_sha256": "e63e7c62a98254c294cab3e91635e39288df8f8da9c4ef327311d273463ff3f8",
+    "sha256": "d040dd6c589c06cfd3fa23d0433f2be86ce6d0c23e825387edb27df39e9816d3",
+    "role": "portable final figure program",
+    "changed": true
+  },
+  {
+    "path": "data/figures/supp10/validation_selected_coeff_spectrum_summary.csv",
+    "source": "PRE261214/PREfigures_supp/figureS09_Cumulative_coefficient_mass/inputs/Biowulfmirror/bc_biowulftasks/bc260930_task021_a1a2_mechanism_diagnostics/results/analysis_coeff_spectrum_production/validation_selected_coeff_spectrum_summary.csv",
+    "source_sha256": "7c9ef9968a13e05d6dd76dbf769496b6f7bf99b667bebfbfdd7f671cae07bb33",
+    "sha256": "7c9ef9968a13e05d6dd76dbf769496b6f7bf99b667bebfbfdd7f671cae07bb33",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp10/validation_selected_coeff_spectrum_top80.csv",
+    "source": "PRE261214/PREfigures_supp/figureS09_Cumulative_coefficient_mass/inputs/Biowulfmirror/bc_biowulftasks/bc260930_task021_a1a2_mechanism_diagnostics/results/analysis_coeff_spectrum_production/validation_selected_coeff_spectrum_top80.csv",
+    "source_sha256": "0c010142cd29d86dc9cbcf1c9419a68012c1cf1f33d2d3c9ceee0af14af2ede8",
+    "sha256": "0c010142cd29d86dc9cbcf1c9419a68012c1cf1f33d2d3c9ceee0af14af2ede8",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "figures/_helpers/soft_hard_concentration.py",
+    "source": "PRE261214/PREfigures_supp/figureS09_Cumulative_coefficient_mass/code/plot_task021_soft_hard_concentration_diagnostics.py",
+    "source_sha256": "d1bccc8ce5b3da0673e080d3517cd56510ecf1c8be1935578952069e1ed9bac9",
+    "sha256": "d1bccc8ce5b3da0673e080d3517cd56510ecf1c8be1935578952069e1ed9bac9",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "figures/supp10.py",
+    "source": "PRE261214/PREfigures_supp/figureS09_Cumulative_coefficient_mass/code/plot_FigureS10_ablation_label_corrected_v01.py",
+    "source_sha256": "87c3bd05b715a4eebcced9c57c2c31e7ae67508b044401b1ab972769c64b8425",
+    "sha256": "6675636a254608138ca94ec7aea6cab1903e352d88dabf14126d217d974af396",
+    "role": "portable final figure program",
+    "changed": true
+  },
+  {
+    "path": "data/figures/supp11/bc_selected_support_M30_original_rows_v01.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS10_BC_selected_support_distributions/inputs_selected_M30_v01/bc_selected_support_M30_original_rows_v01.csv.gz",
+    "source_sha256": "68cecf1c71e2a03cbfa13e76c0247e578f75bf1ff875dc57014c9fb8a8f6d05a",
+    "sha256": "68cecf1c71e2a03cbfa13e76c0247e578f75bf1ff875dc57014c9fb8a8f6d05a",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "figures/_helpers/support_distributions.py",
+    "source": "PRE261214/PREfigures_supp/figureS10_BC_selected_support_distributions/code/plot_task021_bc_mpq_distributions_Mtr30.py",
+    "source_sha256": "faa3bcc423926fe45bffd0f81a05ed6099c7db46c8195418e8b497fc0a036522",
+    "sha256": "faa3bcc423926fe45bffd0f81a05ed6099c7db46c8195418e8b497fc0a036522",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp11/task021_bc_selected_support_m_p_absq_distributions_Mtr30_summary.csv",
+    "source": "PRE261214/PREfigures_supp/figureS10_BC_selected_support_distributions/inputs/plotfigures/output/task021_bc_selected_support_m_p_absq_distributions_Mtr30_summary.csv",
+    "source_sha256": "ea302733764448945ffc9b9f45a9d53e5edcbedc62181bfd84d4938aa2a9e9d7",
+    "sha256": "ea302733764448945ffc9b9f45a9d53e5edcbedc62181bfd84d4938aa2a9e9d7",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "figures/supp11.py",
+    "source": "PRE261214/PREfigures_supp/figureS10_BC_selected_support_distributions/code/plot_FigureS10_PRE_style_path_pooling_v02.py",
+    "source_sha256": "5b29df48b36220fddd6388dea5cc4e6171774405ac88553d1d654c6e2312d76e",
+    "sha256": "4ad3297b33399587f4551080c46fc596c575ad24b06075c47608676d0aa880e4",
+    "role": "portable final figure program",
+    "changed": true
+  },
+  {
+    "path": "data/figures/supp16/FigureS15_display_values_v01.csv",
+    "source": "PRE261214/PREfigures_supp/figureS15_A2_amplitude_floor_sensitivity/inputs_vector_recovery_v01/FigureS15_display_values_v01.csv",
+    "source_sha256": "d26bb0c23a66179aa99aa0cc8b15b1ea839ed1c91e84a64326c05ee3436358c4",
+    "sha256": "d26bb0c23a66179aa99aa0cc8b15b1ea839ed1c91e84a64326c05ee3436358c4",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "figures/supp16.py",
+    "source": "PRE261214/PREfigures_supp/figureS15_A2_amplitude_floor_sensitivity/code/plot_FigureS15_PRE_style_v02.py",
+    "source_sha256": "58e9c24ac3f049ab00cb18fbb9e6cf9eae362caa94e79dcad548b2907a844e68",
+    "sha256": "fa9ab422412c4496aa4cf8237e8f0b4358d0354f24ead4d6d2b1db9d1525608e",
+    "role": "portable final figure program",
+    "changed": true
+  },
+  {
+    "path": "data/figures/supp17/manifest_v01.json",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/manifest_v01.json",
+    "source_sha256": "c89b2af321b72a3f7b9bcb86b992e0389c6fc4f07b2140a751bd489472a17641",
+    "sha256": "c89b2af321b72a3f7b9bcb86b992e0389c6fc4f07b2140a751bd489472a17641",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/ames_M10_BC_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M10/ames_M10_BC_seedbudget_summary_K1to25.csv",
+    "source_sha256": "cdf135a92fefba69ecdee82b864ed859bd50fa17100d261605ae943f18ffca4c",
+    "sha256": "cdf135a92fefba69ecdee82b864ed859bd50fa17100d261605ae943f18ffca4c",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/ames_M10_VG_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M10/ames_M10_VG_seedbudget_summary_K1to25.csv",
+    "source_sha256": "b647cbe3edf2ccbde6b9f8cd710467122e71a9a5179019dd8761080756199f1a",
+    "sha256": "b647cbe3edf2ccbde6b9f8cd710467122e71a9a5179019dd8761080756199f1a",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/ames_M20_BC_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M20/ames_M20_BC_seedbudget_summary_K1to25.csv",
+    "source_sha256": "705ae2517809c952422838ff27dcf77e6482587f05dbc8e75fc0abcc3f3c0504",
+    "sha256": "705ae2517809c952422838ff27dcf77e6482587f05dbc8e75fc0abcc3f3c0504",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/ames_M20_VG_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M20/ames_M20_VG_seedbudget_summary_K1to25.csv",
+    "source_sha256": "0c56aaace81ae986522a6d9076dc0be6baadab687dff28969b36b12b3d641a6d",
+    "sha256": "0c56aaace81ae986522a6d9076dc0be6baadab687dff28969b36b12b3d641a6d",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/ames_M30_BC_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M30/ames_M30_BC_seedbudget_summary_K1to25.csv",
+    "source_sha256": "199d0666b045a165510f27c580659d56958c70aa98cd96732dfa828394a51804",
+    "sha256": "199d0666b045a165510f27c580659d56958c70aa98cd96732dfa828394a51804",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/ames_M30_VG_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M30/ames_M30_VG_seedbudget_summary_K1to25.csv",
+    "source_sha256": "2920b67ebb0d8ab9e0a7768a4415e3108531d125828e16b52f215cd7cf822048",
+    "sha256": "2920b67ebb0d8ab9e0a7768a4415e3108531d125828e16b52f215cd7cf822048",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/ames_M40_BC_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M40/ames_M40_BC_seedbudget_summary_K1to25.csv",
+    "source_sha256": "01c3e629940a6c8e9eb0ce6194a54b0db06e4dba48a8fdfe9d113d35559f3bd6",
+    "sha256": "01c3e629940a6c8e9eb0ce6194a54b0db06e4dba48a8fdfe9d113d35559f3bd6",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/ames_M40_VG_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M40/ames_M40_VG_seedbudget_summary_K1to25.csv",
+    "source_sha256": "ce92e83103ea2869c3242bfb0ea9eb13ccbb6f4f0013aee300a690414c8e2be5",
+    "sha256": "ce92e83103ea2869c3242bfb0ea9eb13ccbb6f4f0013aee300a690414c8e2be5",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/ames_M50_BC_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M50/ames_M50_BC_seedbudget_summary_K1to25.csv",
+    "source_sha256": "02cf39b03a2c5b16944d93038c81e83cc872a27d73e7eefe936a37ee3f0431c4",
+    "sha256": "02cf39b03a2c5b16944d93038c81e83cc872a27d73e7eefe936a37ee3f0431c4",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/ames_M50_VG_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M50/ames_M50_VG_seedbudget_summary_K1to25.csv",
+    "source_sha256": "8c36f3a48acd782a38bde1f3b40169016deb61c3e85e321ec975be4baa1a10db",
+    "sha256": "8c36f3a48acd782a38bde1f3b40169016deb61c3e85e321ec975be4baa1a10db",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/bike_fullX_hourK1prod_poly2_M10_BC_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M10/bike_fullX_hourK1prod_poly2_M10_BC_seedbudget_summary_K1to25.csv",
+    "source_sha256": "9f60f4583a95c066b973a46673b976af28ad876d327067ea04b41d4cceac25b7",
+    "sha256": "9f60f4583a95c066b973a46673b976af28ad876d327067ea04b41d4cceac25b7",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/bike_fullX_hourK1prod_poly2_M10_VG_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M10/bike_fullX_hourK1prod_poly2_M10_VG_seedbudget_summary_K1to25.csv",
+    "source_sha256": "e962ec024c5cb41589a2613773bae9028d6dd57c05377d41045c5485143a9e74",
+    "sha256": "e962ec024c5cb41589a2613773bae9028d6dd57c05377d41045c5485143a9e74",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/bike_fullX_hourK1prod_poly2_M20_BC_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M20/bike_fullX_hourK1prod_poly2_M20_BC_seedbudget_summary_K1to25.csv",
+    "source_sha256": "dd2f4ea38ffd8eac204bd390320287f1219aa8d161b1590a4dba81782615e639",
+    "sha256": "dd2f4ea38ffd8eac204bd390320287f1219aa8d161b1590a4dba81782615e639",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/bike_fullX_hourK1prod_poly2_M20_VG_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M20/bike_fullX_hourK1prod_poly2_M20_VG_seedbudget_summary_K1to25.csv",
+    "source_sha256": "8c1e27c595dd06bbd68fe936bd1c276c21c8c5f5d3b484053ba90916198a37fd",
+    "sha256": "8c1e27c595dd06bbd68fe936bd1c276c21c8c5f5d3b484053ba90916198a37fd",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/bike_fullX_hourK1prod_poly2_M30_BC_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M30/bike_fullX_hourK1prod_poly2_M30_BC_seedbudget_summary_K1to25.csv",
+    "source_sha256": "f78d38edbf2725d304da192c026ec6c886c8d9f55b0ebf08ac2275ce296f892a",
+    "sha256": "f78d38edbf2725d304da192c026ec6c886c8d9f55b0ebf08ac2275ce296f892a",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/bike_fullX_hourK1prod_poly2_M30_VG_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M30/bike_fullX_hourK1prod_poly2_M30_VG_seedbudget_summary_K1to25.csv",
+    "source_sha256": "ba656cf045ce26c023e799cb22129e3d88fcf6df92035ff006b75eb0c40f13b9",
+    "sha256": "ba656cf045ce26c023e799cb22129e3d88fcf6df92035ff006b75eb0c40f13b9",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/bike_fullX_hourK1prod_poly2_M40_BC_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M40/bike_fullX_hourK1prod_poly2_M40_BC_seedbudget_summary_K1to25.csv",
+    "source_sha256": "0efdf9446a689d1a71c32a649448a73a0042d20436b3410c7fb3d8c7aed2a6c8",
+    "sha256": "0efdf9446a689d1a71c32a649448a73a0042d20436b3410c7fb3d8c7aed2a6c8",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/bike_fullX_hourK1prod_poly2_M40_VG_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M40/bike_fullX_hourK1prod_poly2_M40_VG_seedbudget_summary_K1to25.csv",
+    "source_sha256": "0e06e43e56e51ba2f5d8af8eae59d0bf1dc4c4d8e5d27663abb17fd5975d683a",
+    "sha256": "0e06e43e56e51ba2f5d8af8eae59d0bf1dc4c4d8e5d27663abb17fd5975d683a",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/bike_fullX_hourK1prod_poly2_M50_BC_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M50/bike_fullX_hourK1prod_poly2_M50_BC_seedbudget_summary_K1to25.csv",
+    "source_sha256": "a45c84c596a81adb2611b5ec01ca3279897757bd0b7b9f497a71b3150fa46497",
+    "sha256": "a45c84c596a81adb2611b5ec01ca3279897757bd0b7b9f497a71b3150fa46497",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/bike_fullX_hourK1prod_poly2_M50_VG_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M50/bike_fullX_hourK1prod_poly2_M50_VG_seedbudget_summary_K1to25.csv",
+    "source_sha256": "c95deba5d3b70d0e13533701d9f43f9b9f0cad1cd6a0ff038f8634cbae3a4efa",
+    "sha256": "c95deba5d3b70d0e13533701d9f43f9b9f0cad1cd6a0ff038f8634cbae3a4efa",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/concrete_cleanphys53_M10_BC_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M10/concrete_cleanphys53_M10_BC_seedbudget_summary_K1to25.csv",
+    "source_sha256": "6c989b947bf518642524571bc22e0a0415d69e6df8889791b34625820b466e82",
+    "sha256": "6c989b947bf518642524571bc22e0a0415d69e6df8889791b34625820b466e82",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/concrete_cleanphys53_M10_VG_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M10/concrete_cleanphys53_M10_VG_seedbudget_summary_K1to25.csv",
+    "source_sha256": "5e1b50f2036d088cb6b05b5c967d0865ff10f9c9d19d2d66a3b8b223a6cc4025",
+    "sha256": "5e1b50f2036d088cb6b05b5c967d0865ff10f9c9d19d2d66a3b8b223a6cc4025",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/concrete_cleanphys53_M20_BC_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M20/concrete_cleanphys53_M20_BC_seedbudget_summary_K1to25.csv",
+    "source_sha256": "3d059c256f013028d35d611b58d39b767edddb2ad17b068d5194feff1b8e1121",
+    "sha256": "3d059c256f013028d35d611b58d39b767edddb2ad17b068d5194feff1b8e1121",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/concrete_cleanphys53_M20_VG_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M20/concrete_cleanphys53_M20_VG_seedbudget_summary_K1to25.csv",
+    "source_sha256": "7c7fe53d96d46810e1993440138517d70da1ece8e002b3aff30f252e05b353d1",
+    "sha256": "7c7fe53d96d46810e1993440138517d70da1ece8e002b3aff30f252e05b353d1",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/concrete_cleanphys53_M30_BC_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M30/concrete_cleanphys53_M30_BC_seedbudget_summary_K1to25.csv",
+    "source_sha256": "b516fc4937383b79e3533b8c0ee33359ec5faee271addc161cca6c8229142415",
+    "sha256": "b516fc4937383b79e3533b8c0ee33359ec5faee271addc161cca6c8229142415",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/concrete_cleanphys53_M30_VG_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M30/concrete_cleanphys53_M30_VG_seedbudget_summary_K1to25.csv",
+    "source_sha256": "18d04fb2f7d07aeff6f80da3dd428fa5ae043b02cecaf78fb86fd98e01353956",
+    "sha256": "18d04fb2f7d07aeff6f80da3dd428fa5ae043b02cecaf78fb86fd98e01353956",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/concrete_cleanphys53_M40_BC_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M40/concrete_cleanphys53_M40_BC_seedbudget_summary_K1to25.csv",
+    "source_sha256": "8cd0c8ee6c8778738efe7798cafda85e3474cfd92b9bfa720fc123a1b4d76e08",
+    "sha256": "8cd0c8ee6c8778738efe7798cafda85e3474cfd92b9bfa720fc123a1b4d76e08",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/concrete_cleanphys53_M40_VG_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M40/concrete_cleanphys53_M40_VG_seedbudget_summary_K1to25.csv",
+    "source_sha256": "a1892599822da9629a5cca61edd186ee9a9c76430b05e7e876ef231958ac154e",
+    "sha256": "a1892599822da9629a5cca61edd186ee9a9c76430b05e7e876ef231958ac154e",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/concrete_cleanphys53_M50_BC_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M50/concrete_cleanphys53_M50_BC_seedbudget_summary_K1to25.csv",
+    "source_sha256": "34387cbdb5303a22577313b7476d92d2886545afe168674c408613578c27d46a",
+    "sha256": "34387cbdb5303a22577313b7476d92d2886545afe168674c408613578c27d46a",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp17/concrete_cleanphys53_M50_VG_seedbudget_summary_K1to25.csv",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M50/concrete_cleanphys53_M50_VG_seedbudget_summary_K1to25.csv",
+    "source_sha256": "724ed0819d59845988c31a7399db51ad6d53dfd0ea2c51a4f10e41edfa86b9ce",
+    "sha256": "724ed0819d59845988c31a7399db51ad6d53dfd0ea2c51a4f10e41edfa86b9ce",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "figures/supp17.py",
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/code/plot_FigureS16_PRE_style_v01.py",
+    "source_sha256": "f6906885514ea7ed09da067eebed1887d54035beb8bc797c929cb619eeaccdac",
+    "sha256": "1da947708d1476d8740330a2c8e21a9c4158eb747237f7e7e0b5757ffb843799",
+    "role": "portable final figure program",
+    "changed": true
+  },
+  {
+    "path": "figures/_main01_style.py",
+    "source": "PRE261214/PREfigures/figure01_A1_A2_correlated_blocks/code/plot_Figure01_K1to9_solid_bright_colors_v04.py",
+    "source_sha256": "6b3b5a9db52b99e03f2f44cd4a53ee507a7dc3f1954ccb62234d4efe73976c17",
+    "sha256": "3a71b18e11cb769bc2c23d5ebe3d3646e92e6ff071dd6f98d1067ef0e0fd9213",
+    "role": "extracted unchanged style constants",
+    "changed": true
+  },
+  {
+    "path": "data/figures/main01/A1A2_combined_8x5_Khard_validation_selected_v01_summary.csv",
+    "source": "PRE261214/PREfigures/figure01_A1_A2_correlated_blocks/inputs/A1A2_combined_8x5_Khard_validation_selected_v01_summary.csv",
+    "source_sha256": "f90c9a2ac1d857bda677b0bb5474e6bd29b50700ac7740f7b3b97408cc1ff2e9",
+    "sha256": "f90c9a2ac1d857bda677b0bb5474e6bd29b50700ac7740f7b3b97408cc1ff2e9",
+    "role": "figure input",
+    "changed": false
+  },
+  {
+    "path": "figures/pre_plot_tools_v01.py",
+    "source": "PRE261214/PREfigures_supp/code/pre_plot_tools_v01.py",
+    "source_sha256": "0572679571d7b627401a74e5cdd06dd17145307223d715e063b41fa577fa83ff",
+    "sha256": "31f92043316ba36a7af46b2ca8e48c7ec3fdc155002b74aea0dbcd8086395b66",
+    "role": "shared plotting utilities",
+    "changed": true
+  },
+  {
+    "path": "data/figures/supp_compute/equal_compute_gap_BC_vs_interpolated_VG.csv",
+    "source": "PRE261214/PREfigures/figure10_compute_matched_comparison/inputs/equal_compute_gap_BC_vs_interpolated_VG.csv",
+    "source_sha256": "4fd9bf4fa135a039a0e1749f63a7a6cecec5a0c4f59270c6fb9899e3db91b335",
+    "sha256": "4fd9bf4fa135a039a0e1749f63a7a6cecec5a0c4f59270c6fb9899e3db91b335",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp_compute/timing_BC_over_VG_ratio_median.csv",
+    "source": "PRE261214/PREfigures/figure10_compute_matched_comparison/inputs/timing_BC_over_VG_ratio_median.csv",
+    "source_sha256": "e750ba5d77a988c988f16d153601b0c24ef65792b200789ec7f2f6a87a8e3ca9",
+    "sha256": "e750ba5d77a988c988f16d153601b0c24ef65792b200789ec7f2f6a87a8e3ca9",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp_compute/manifest_v01.json",
+    "source": "PRE261214/PREfigures/figure10_compute_matched_comparison/manifest_v01.json",
+    "source_sha256": "a98dd49fb44f9d47dc20993e0e920d214b331126635591aad8daac8dad9f48de",
+    "sha256": "a98dd49fb44f9d47dc20993e0e920d214b331126635591aad8daac8dad9f48de",
+    "role": "figure input or pure-function source",
+    "changed": false
+  },
+  {
+    "path": "figures/supp_compute.py",
+    "source": "PRE261214/PREfigures/figure10_compute_matched_comparison/code/plot_Figure09_compute_clear_xlabel_v04.py",
+    "source_sha256": "4f415c8c83e0d9b756032e9518f6568d387faf973a9a0ce2f443dd38de2571c8",
+    "sha256": "bddd0e4f07ba23378c2c5227d6b254970f08bbaf052f97163949fcc62ef6e749",
+    "role": "portable final figure program",
+    "changed": true
+  },
+  {
+    "path": "data/figures/main01/A1A2_combined_8x5_Khard_validation_selected_v01_provenance.json",
+    "source": "PRE261214/PREfigures/figure01_A1_A2_correlated_blocks/provenance/A1A2_combined_8x5_Khard_validation_selected_v01_provenance.json",
+    "source_sha256": "b4e5c14c7b4f812f9716d095276353575b0260147e8d32c99841405c425b1da7",
+    "sha256": "b4e5c14c7b4f812f9716d095276353575b0260147e8d32c99841405c425b1da7",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "figures/_helpers/supp01_replot_figures01_11_13_labels.py",
+    "source": "PRE261214/PREfigures_supp/figureS01_Two_feature_objective_landscapes/code/replot_figures01_11_13_labels.py",
+    "source_sha256": "3c242aabdf8f50ff174cae1cc638bc49c3a409fae7f40d7c92a00ebab7ca245e",
+    "sha256": "3c242aabdf8f50ff174cae1cc638bc49c3a409fae7f40d7c92a00ebab7ca245e",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "figures/_helpers/supp01_replot_larger_labels.py",
+    "source": "PRE261214/PREfigures_supp/figureS01_Two_feature_objective_landscapes/code/replot_larger_labels.py",
+    "source_sha256": "11a9e9d1c02cbe8d58f2fdf0019b150cd78706883703ef48f7653fad398559a9",
+    "sha256": "11a9e9d1c02cbe8d58f2fdf0019b150cd78706883703ef48f7653fad398559a9",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "figures/_helpers/supp01_plot_toy_current_prior_delta_sweep_landscapes.py",
+    "source": "PRE261214/PREfigures_supp/figureS01_Two_feature_objective_landscapes/code/plot_toy_current_prior_delta_sweep_landscapes.py",
+    "source_sha256": "a555e307a23a9f5b06cb69ff35705b95e1d5ecd0d328a0453a446ea601fbd907",
+    "sha256": "a555e307a23a9f5b06cb69ff35705b95e1d5ecd0d328a0453a446ea601fbd907",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "figures/_helpers/supp01_compute_toy_current_prior_landscapes.py",
+    "source": "PRE261214/PREfigures_supp/figureS01_Two_feature_objective_landscapes/code/compute_toy_current_prior_landscapes.py",
+    "source_sha256": "6946eb74191903f5e80d5dac59255ba2fa813b15e66b72625117da8351d6a9d1",
+    "sha256": "6946eb74191903f5e80d5dac59255ba2fa813b15e66b72625117da8351d6a9d1",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp02/Two_feature_branch_crossing_restored_codex_v01.pdf",
+    "source": "PRE261214/PREfigures_supp/figureS02_Two_feature_branch_crossing/reference/Two_feature_branch_crossing_restored_codex_v01.pdf",
+    "source_sha256": "e56ad6f20eb6e82a17025ac12bd64019e46a64791247b1d923291f4fad0920a0",
+    "sha256": "e56ad6f20eb6e82a17025ac12bd64019e46a64791247b1d923291f4fad0920a0",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "figures/_helpers/supp02_compute_toy_current_prior_landscapes.py",
+    "source": "PRE261214/PREfigures_supp/figureS02_Two_feature_branch_crossing/code/compute_toy_current_prior_landscapes.py",
+    "source_sha256": "6946eb74191903f5e80d5dac59255ba2fa813b15e66b72625117da8351d6a9d1",
+    "sha256": "6946eb74191903f5e80d5dac59255ba2fa813b15e66b72625117da8351d6a9d1",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_g0_pplus0p8.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g0_pplus0p8.csv.gz",
+    "source_sha256": "85e93caacd91869908f64361da54bfff4ceb8a019846d0320c380830806cfb55",
+    "sha256": "85e93caacd91869908f64361da54bfff4ceb8a019846d0320c380830806cfb55",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_g0_pplus0p95.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g0_pplus0p95.csv.gz",
+    "source_sha256": "8e9ce9453e9bcbc7dbcffcad89e197b3153f7a329b1a1eb07763e2cad9ebe723",
+    "sha256": "8e9ce9453e9bcbc7dbcffcad89e197b3153f7a329b1a1eb07763e2cad9ebe723",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_g10_pplus0p8.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g10_pplus0p8.csv.gz",
+    "source_sha256": "dfb6f2213443c061bbc5fd3c3b75d28f242df1e16d881e467fba99a5fef584e7",
+    "sha256": "dfb6f2213443c061bbc5fd3c3b75d28f242df1e16d881e467fba99a5fef584e7",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_g10_pplus0p95.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g10_pplus0p95.csv.gz",
+    "source_sha256": "499d0fd37bf8d4db167fc4704358417c55ebf8a03a93bc36bc121bea48e81c0c",
+    "sha256": "499d0fd37bf8d4db167fc4704358417c55ebf8a03a93bc36bc121bea48e81c0c",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_g5_pplus0p8.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g5_pplus0p8.csv.gz",
+    "source_sha256": "95b868b326577f6789e6376a3df384bddd49428f7a0dfd8d64ebb0c09d9feee2",
+    "sha256": "95b868b326577f6789e6376a3df384bddd49428f7a0dfd8d64ebb0c09d9feee2",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_g5_pplus0p95.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g5_pplus0p95.csv.gz",
+    "source_sha256": "8b00e8e4c8ec1e3fed33941ae62cc24943a52b51eca3711ded48e1b9789b2f94",
+    "sha256": "8b00e8e4c8ec1e3fed33941ae62cc24943a52b51eca3711ded48e1b9789b2f94",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_gm20_pplus0p8.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_gm20_pplus0p8.csv.gz",
+    "source_sha256": "53e15fe204f861644da53ac705af1aa2783108c9e617056f0f419e388b843be7",
+    "sha256": "53e15fe204f861644da53ac705af1aa2783108c9e617056f0f419e388b843be7",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_gm20_pplus0p95.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_gm20_pplus0p95.csv.gz",
+    "source_sha256": "fb795d3fcd63cca88596e6f34add848a475c09026ec9ad803e33e2ceaacb0937",
+    "sha256": "fb795d3fcd63cca88596e6f34add848a475c09026ec9ad803e33e2ceaacb0937",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_gm5_pplus0p8.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_gm5_pplus0p8.csv.gz",
+    "source_sha256": "3fe59f1607ce9ad67e6438905390446529adecfe87cdf39b6878184a266edeba",
+    "sha256": "3fe59f1607ce9ad67e6438905390446529adecfe87cdf39b6878184a266edeba",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_gm5_pplus0p95.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_gm5_pplus0p95.csv.gz",
+    "source_sha256": "172b3e47eb4baeb4c3d556d03b2176381f62ed29fecf4f5fb2104340040d6f1c",
+    "sha256": "172b3e47eb4baeb4c3d556d03b2176381f62ed29fecf4f5fb2104340040d6f1c",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_ln2_pplus0p8.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_ln2_pplus0p8.csv.gz",
+    "source_sha256": "4372eeb6a3ae186a20f3d8da8b6a5e0aaf87ed967bc227313d2d85793cda4a3d",
+    "sha256": "4372eeb6a3ae186a20f3d8da8b6a5e0aaf87ed967bc227313d2d85793cda4a3d",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/toy_current_prior_ln2_pplus0p95.csv.gz",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/inputs/bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_ln2_pplus0p95.csv.gz",
+    "source_sha256": "c1497ebbe37987b9739289b7d0be5347385c3f0d425185dda14393384a1d1a21",
+    "sha256": "c1497ebbe37987b9739289b7d0be5347385c3f0d425185dda14393384a1d1a21",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/FigureS01_Two_feature_selected_support_maps_restored_codex_v01.pdf",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/reference/FigureS01_Two_feature_selected_support_maps_restored_codex_v01.pdf",
+    "source_sha256": "71ad2478dcd3784ed3def723062e19392063896dbe508dba443d0d5e804d3480",
+    "sha256": "71ad2478dcd3784ed3def723062e19392063896dbe508dba443d0d5e804d3480",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "figures/_helpers/supp03_compute_toy_current_prior_landscapes.py",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/code/compute_toy_current_prior_landscapes.py",
+    "source_sha256": "6946eb74191903f5e80d5dac59255ba2fa813b15e66b72625117da8351d6a9d1",
+    "sha256": "6946eb74191903f5e80d5dac59255ba2fa813b15e66b72625117da8351d6a9d1",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "figures/_helpers/supp03_audit.py",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/code/audit.py",
+    "source_sha256": "0ea55447852fb065839b20e10897f9644ab1ed275f23498ceb2b9e90adaedeb7",
+    "sha256": "0ea55447852fb065839b20e10897f9644ab1ed275f23498ceb2b9e90adaedeb7",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/audit_report.json",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/provenance/audit_report.json",
+    "source_sha256": "c5f03e4f706ff8114b876421dad6653d5c362631b8337f778946b2545b42a1cf",
+    "sha256": "c5f03e4f706ff8114b876421dad6653d5c362631b8337f778946b2545b42a1cf",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp03/fig_toy_current_prior_supplemental_mechanism_manifest.json",
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/provenance/fig_toy_current_prior_supplemental_mechanism_manifest.json",
+    "source_sha256": "fbc05215caccb443106afee7e56ca24244c2a0ff9c4a14b323b4202c260161a9",
+    "sha256": "fbc05215caccb443106afee7e56ca24244c2a0ff9c4a14b323b4202c260161a9",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/FigureS02_Objective_slices_across_sign_priors_restored_codex_v01.pdf",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/reference/FigureS02_Objective_slices_across_sign_priors_restored_codex_v01.pdf",
+    "source_sha256": "f9647ed67447d4a8d32be12c61793ae13992615452571e4b49d1121031b89290",
+    "sha256": "f9647ed67447d4a8d32be12c61793ae13992615452571e4b49d1121031b89290",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "figures/_helpers/supp04_audit.py",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/code/audit.py",
+    "source_sha256": "0ea55447852fb065839b20e10897f9644ab1ed275f23498ceb2b9e90adaedeb7",
+    "sha256": "0ea55447852fb065839b20e10897f9644ab1ed275f23498ceb2b9e90adaedeb7",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "figures/_helpers/supp04_compute_toy_current_prior_landscapes.py",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/code/compute_toy_current_prior_landscapes.py",
+    "source_sha256": "6946eb74191903f5e80d5dac59255ba2fa813b15e66b72625117da8351d6a9d1",
+    "sha256": "6946eb74191903f5e80d5dac59255ba2fa813b15e66b72625117da8351d6a9d1",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp04/audit_report.json",
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/provenance/audit_report.json",
+    "source_sha256": "c5f03e4f706ff8114b876421dad6653d5c362631b8337f778946b2545b42a1cf",
+    "sha256": "c5f03e4f706ff8114b876421dad6653d5c362631b8337f778946b2545b42a1cf",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "data/figures/supp16/FigureS15_vector_recovery_v01.json",
+    "source": "PRE261214/PREfigures_supp/figureS15_A2_amplitude_floor_sensitivity/inputs_vector_recovery_v01/FigureS15_vector_recovery_v01.json",
+    "source_sha256": "22b257d3838432ecd9c91188b91d71ec20eccda485392790c5349a47deb0f5b0",
+    "sha256": "22b257d3838432ecd9c91188b91d71ec20eccda485392790c5349a47deb0f5b0",
+    "role": "figure audit input",
+    "changed": false
+  },
+  {
+    "path": "experiments/synthetic/prepare_a2.py",
+    "source": "Biowulfmirror/biowulf_vg2bc_upload/results/A2_synthetic_Mgrid_R100_total1000_UNEQUALbeta_noise0p45_260616/code/make_A2_from_A1_sameX_sameSplit_noise0p45.py",
+    "source_sha256": "507609707f7849140e83f432575caef4889b63b9cd1ba19725c99a78badeb232",
+    "sha256": "b8457aa557b8cabeeddd1c2fab977330bc318b7149d5a551ceb6c0d99e30e1c5",
+    "role": "portable experiment entry point",
+    "changed": true
+  },
+  {
+    "path": "experiments/synthetic/fit_vg.py",
+    "source": "claude_only/recovered_code/step01_vg_fwdbwd_extval_worker_v2_patched_260618.py",
+    "source_sha256": "f53ac5ae1ecda00f81a0774bbe3dbebe6128083ac521e0d39992e9e9a339bc24",
+    "sha256": "3c701ca9f3487b4182be37e6de2e7f0f351f4915121c0a9271f2b3f02a853934",
+    "role": "portable experiment entry point",
+    "changed": true
+  },
+  {
+    "path": "experiments/real_data/prepare.py",
+    "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/scripts/data/step01_make_fixed_50_25_25_nestedM_data.py",
+    "source_sha256": "436abbecae83b2592d24e56d7fe6f839bf7fc0b6e70009e34ab0f783c1032f55",
+    "sha256": "034df2f92b4ded90f9825810755eaa3fba137fd8de605d33e99151d88f0f5c38",
+    "role": "portable experiment entry point",
+    "changed": true
+  },
+  {
+    "path": "experiments/kf49/_lasso_case.py",
+    "source": "kf49_nonneg_lasso_wu2014_20261215_v01/biowulf_kf49_nonneg_lasso_wu2014_allK_swarm128_py3915_20261215_v03/run_allK_swarm_v01.py",
+    "source_sha256": "e95f3dadcd72e9e31fa65abd0da57c68e928ef977e73e2e3c42776f4b1ef5862",
+    "sha256": "f232b59a7b226524f42ee7a20b1a2486ae11b6d370c7470285f55824d03c02d2",
+    "role": "portable experiment entry point",
+    "changed": true
+  },
+  {
+    "path": "experiments/kf49/_mcp_case.py",
+    "source": "kf49_nonneg_mcp_allK_protocol_20261214_v01/biowulf_kf49_nonneg_mcp_allK_swarm128_py3915_20261214_v04/run_allK_swarm_v03.py",
+    "source_sha256": "db5adf7cf74a848dda1bbdff40265ab3653df9e96e6e439069755dddaca52ca6",
+    "sha256": "1c17a4f1e9c578c00510aef833d3fe76ec44f67838a37fa92118e07b8667dc6b",
+    "role": "portable experiment entry point",
+    "changed": true
+  },
+  {
+    "path": "experiments/kf49/_scad_case.py",
+    "source": "kf49_nonneg_scad_allK_protocol_20261215_v01/biowulf_kf49_nonneg_scad_allK_swarm128_py3915_20261215_v01/run_allK_swarm_v01.py",
+    "source_sha256": "88ddd878e6a5e154b93ab1691b5880dc83762bb9fbf83afde3b7a2657c48208c",
+    "sha256": "f4187dbe0ee155ee90ec6f765f8b99c76415b186976ae6a2971328dd8b3807c3",
+    "role": "portable experiment entry point",
+    "changed": true
+  },
+  {
+    "path": "experiments/synthetic/a1_recorded_settings.csv",
+    "source": "Biowulfmirror/biowulf_vg2bc_upload/results/A1b_synthetic_Mgrid_R100_total1000_UNEQUALbeta_260616/tables/A1b_Mgrid_R100_total1000_metadata.csv",
+    "source_sha256": "863480c094a464b2efad2001e1ef6f30a67e6d7f27ec202fbd7b380c458edd9c",
+    "role": "recorded generator settings",
+    "sha256": "863480c094a464b2efad2001e1ef6f30a67e6d7f27ec202fbd7b380c458edd9c",
+    "changed": false
+  }
+]

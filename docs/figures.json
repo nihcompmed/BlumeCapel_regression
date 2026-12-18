@@ -1,0 +1,254 @@
+[
+  {
+    "id": "main01",
+    "title": "Support recovery",
+    "script": "figures/main01.py",
+    "args": [
+      "--version",
+      "1"
+    ],
+    "source": "PRE261214/PREfigures/figure01_A1_A2_correlated_blocks/code/plot_Figure01_K4_lower_legend_compact_v04.py",
+    "status": "executed successfully in reader environment",
+    "input_scope": "Archived numerical summaries or grids"
+  },
+  {
+    "id": "main02",
+    "title": "Activity and coefficient concentration",
+    "script": "figures/main02.py",
+    "args": [
+      "--version",
+      "1"
+    ],
+    "source": "PRE261214/PREfigures/figure03_A2_activity_concentration/code/plot_Figure02_A2_activity_larger_points_v05.py",
+    "status": "executed successfully in reader environment",
+    "input_scope": "Archived numerical summaries or grids"
+  },
+  {
+    "id": "main03",
+    "title": "Objective ablations",
+    "script": "figures/main03.py",
+    "args": [
+      "--version",
+      "1"
+    ],
+    "source": "PRE261214/PREfigures/figure04_objective_ablations/code/plot_Figure03_ablations_PRE_v02.py",
+    "status": "executed successfully in reader environment",
+    "input_scope": "Archived numerical summaries or grids"
+  },
+  {
+    "id": "main04",
+    "title": "Correlation sweep",
+    "script": "figures/main04.py",
+    "args": [
+      "--version",
+      "1"
+    ],
+    "source": "PRE261214/PREfigures/figure05_correlation_sweep/code/plot_Figure04_correlation_PRE_inside_legend_ymin085_v02.py",
+    "status": "executed successfully in reader environment",
+    "input_scope": "Archived numerical summaries or grids"
+  },
+  {
+    "id": "main05",
+    "title": "Noise sweep",
+    "script": "figures/main05.py",
+    "args": [
+      "--version",
+      "1"
+    ],
+    "source": "PRE261214/PREfigures/figure06_high_correlation_noise_sweep/code/plot_Figure05_noise_sweep_three_sigma_v03.py",
+    "status": "executed successfully in reader environment",
+    "input_scope": "Archived numerical summaries or grids"
+  },
+  {
+    "id": "main06",
+    "title": "Gasoline and Riboflavin display reconstruction",
+    "script": "figures/main06.py",
+    "args": [
+      "--output",
+      "{output}"
+    ],
+    "source": "PRE261214/PREfigures/figure07_gasoline_riboflavin/code/plot_Figure06_shaded_no_annotation_v02.py",
+    "status": "executed successfully in reader environment",
+    "input_scope": "Display values recovered from archived vector artwork"
+  },
+  {
+    "id": "main07",
+    "title": "Engineered real-data display reconstruction",
+    "script": "figures/main07.py",
+    "args": [
+      "--output",
+      "{output}"
+    ],
+    "source": "PRE261214/PREfigures/figure08_ames_concrete_bike/code/plot_Figure07_shaded_Concrete_M50_ymax053_v04.py",
+    "status": "executed successfully in reader environment",
+    "input_scope": "Display values recovered from archived vector artwork"
+  },
+  {
+    "id": "main08",
+    "title": "KF49 sign priors",
+    "script": "figures/main08.py",
+    "args": [
+      "--version",
+      "1"
+    ],
+    "source": "PRE261214/PREfigures/figure09_KF49_sign_priors/code/plot_Figure08_KF49_explicit_prior_compact_v02.py",
+    "status": "executed successfully in reader environment",
+    "input_scope": "Archived numerical summaries or grids"
+  },
+  {
+    "id": "supp01",
+    "title": "Two-feature landscapes",
+    "script": "figures/supp01.py",
+    "args": [
+      "--version",
+      "1"
+    ],
+    "source": "PRE261214/PREfigures_supp/figureS01_Two_feature_objective_landscapes/code/plot_FigureS01_PRE_style_lower_gamma_v05.py",
+    "status": "executed successfully in reader environment",
+    "input_scope": "Archived numerical summaries or grids"
+  },
+  {
+    "id": "supp02",
+    "title": "Branch crossing",
+    "script": "figures/supp02.py",
+    "args": [
+      "--version",
+      "1"
+    ],
+    "source": "PRE261214/PREfigures_supp/figureS02_Two_feature_branch_crossing/code/plot_FigureS02_inside_legend_v06.py",
+    "status": "executed successfully in reader environment",
+    "input_scope": "Archived numerical summaries or grids"
+  },
+  {
+    "id": "supp03",
+    "title": "Selected-support maps",
+    "script": "figures/supp03.py",
+    "args": [
+      "--version",
+      "1"
+    ],
+    "source": "PRE261214/PREfigures_supp/figureS03_Two_feature_selected_support_maps/code/plot_FigureS03_PRE_style_seamless_v02.py",
+    "status": "executed successfully in reader environment",
+    "input_scope": "Archived numerical summaries or grids"
+  },
+  {
+    "id": "supp04",
+    "title": "Objective slices",
+    "script": "figures/supp04.py",
+    "args": [
+      "--version",
+      "1"
+    ],
+    "source": "PRE261214/PREfigures_supp/figureS04_Objective_slices_across_sign_priors/code/plot_FigureS04_PRE_style_boundary_ticks_v02.py",
+    "status": "executed successfully in reader environment",
+    "input_scope": "Archived numerical summaries or grids"
+  },
+  {
+    "id": "supp05",
+    "title": "Archived correlation heatmap pixels",
+    "script": "figures/supp05.py",
+    "args": [
+      "--version",
+      "1"
+    ],
+    "source": "PRE261214/PREfigures_supp/figureS05_Six_design_correlation_heatmaps/code/plot_FigureS05_archived_heatmaps_PRE_v02.py",
+    "status": "executed successfully in reader environment",
+    "input_scope": "Archived raster heatmap pixels; numerical matrices unavailable"
+  },
+  {
+    "id": "supp06",
+    "title": "Paired BC versus VG",
+    "script": "figures/supp06.py",
+    "args": [
+      "--version",
+      "1"
+    ],
+    "source": "PRE261214/PREfigures_supp/figureS06_BC_VG_paired_K4/code/plot_FigureS06_PRE_lowercase_v01.py",
+    "status": "executed successfully in reader environment",
+    "input_scope": "Archived numerical summaries or grids"
+  },
+  {
+    "id": "supp08",
+    "title": "A1 activity concentration",
+    "script": "figures/supp08.py",
+    "args": [
+      "--version",
+      "1"
+    ],
+    "source": "PRE261214/PREfigures_supp/figureS07_A1_activity_concentration/code/plot_FigureS07_labels_markers_v02.py",
+    "status": "executed successfully in reader environment",
+    "input_scope": "Archived numerical summaries or grids"
+  },
+  {
+    "id": "supp09",
+    "title": "Soft-hard gap",
+    "script": "figures/supp09.py",
+    "args": [
+      "--version",
+      "1"
+    ],
+    "source": "PRE261214/PREfigures_supp/figureS08_Soft_hard_gap_concentration/code/plot_FigureS08_PRE_style_v01.py",
+    "status": "executed successfully in reader environment",
+    "input_scope": "Archived numerical summaries or grids"
+  },
+  {
+    "id": "supp10",
+    "title": "Cumulative coefficient mass",
+    "script": "figures/supp10.py",
+    "args": [
+      "--version",
+      "1"
+    ],
+    "source": "PRE261214/PREfigures_supp/figureS09_Cumulative_coefficient_mass/code/plot_FigureS10_ablation_label_corrected_v01.py",
+    "status": "executed successfully in reader environment",
+    "input_scope": "Archived numerical summaries or grids"
+  },
+  {
+    "id": "supp11",
+    "title": "Selected support distributions",
+    "script": "figures/supp11.py",
+    "args": [
+      "--version",
+      "1"
+    ],
+    "source": "PRE261214/PREfigures_supp/figureS10_BC_selected_support_distributions/code/plot_FigureS10_PRE_style_path_pooling_v02.py",
+    "status": "executed successfully in reader environment",
+    "input_scope": "Archived numerical summaries or grids"
+  },
+  {
+    "id": "supp16",
+    "title": "Amplitude-floor display reconstruction",
+    "script": "figures/supp16.py",
+    "args": [
+      "--version",
+      "1"
+    ],
+    "source": "PRE261214/PREfigures_supp/figureS15_A2_amplitude_floor_sensitivity/code/plot_FigureS15_PRE_style_v02.py",
+    "status": "executed successfully in reader environment",
+    "input_scope": "Display values recovered from archived vector artwork"
+  },
+  {
+    "id": "supp17",
+    "title": "Initialization budget",
+    "script": "figures/supp17.py",
+    "args": [
+      "--version",
+      "1"
+    ],
+    "source": "PRE261214/PREfigures_supp/figureS16_Seed_budget_stability/code/plot_FigureS16_PRE_style_v01.py",
+    "status": "executed successfully in reader environment",
+    "input_scope": "Archived numerical summaries or grids"
+  },
+  {
+    "id": "supp_compute",
+    "title": "Compute comparison",
+    "script": "figures/supp_compute.py",
+    "args": [
+      "--version",
+      "1"
+    ],
+    "source": "PRE261214/PREfigures/figure10_compute_matched_comparison/code/plot_Figure09_compute_clear_xlabel_v04.py",
+    "status": "executed successfully in reader environment",
+    "input_scope": "Archived numerical summaries or grids"
+  }
+]

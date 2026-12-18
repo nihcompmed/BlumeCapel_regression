@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-18",
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 11:23:37) [Clang 14.0.6 ]",
+  "platform": "macOS-15.8.3-arm64-arm-64bit-Mach-O",
+  "environment": {
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0",
+    "torch": "2.8.0",
+    "scikit-learn": "1.6.1",
+    "numba": "0.61.0",
+    "threadpoolctl": "3.5.0",
+    "pillow": "11.1.0"
+  },
+  "relocated_checkout": true,
+  "figures": [
+    {
+      "id": "main01",
+      "returncode": 0,
+      "seconds": 2.153414726257324
+    },
+    {
+      "id": "main02",
+      "returncode": 0,
+      "seconds": 3.47088885307312
+    },
+    {
+      "id": "main03",
+      "returncode": 0,
+      "seconds": 1.635498046875
+    },
+    {
+      "id": "main04",
+      "returncode": 0,
+      "seconds": 1.3228099346160889
+    },
+    {
+      "id": "main05",
+      "returncode": 0,
+      "seconds": 1.6403231620788574
+    },
+    {
+      "id": "main06",
+      "returncode": 0,
+      "seconds": 1.5842831134796143
+    },
+    {
+      "id": "main07",
+      "returncode": 0,
+      "seconds": 1.7279751300811768
+    },
+    {
+      "id": "main08",
+      "returncode": 0,
+      "seconds": 1.434464931488037
+    },
+    {
+      "id": "supp01",
+      "returncode": 0,
+      "seconds": 1.9507322311401367
+    },
+    {
+      "id": "supp02",
+      "returncode": 0,
+      "seconds": 0.9819800853729248
+    },
+    {
+      "id": "supp03",
+      "returncode": 0,
+      "seconds": 1.6281099319458008
+    },
+    {
+      "id": "supp04",
+      "returncode": 0,
+      "seconds": 1.0138611793518066
+    },
+    {
+      "id": "supp05",
+      "returncode": 0,
+      "seconds": 1.9467928409576416
+    },
+    {
+      "id": "supp06",
+      "returncode": 0,
+      "seconds": 1.1261959075927734
+    },
+    {
+      "id": "supp08",
+      "returncode": 0,
+      "seconds": 1.032912254333496
+    },
+    {
+      "id": "supp09",
+      "returncode": 0,
+      "seconds": 1.1688368320465088
+    },
+    {
+      "id": "supp10",
+      "returncode": 0,
+      "seconds": 1.1241960525512695
+    },
+    {
+      "id": "supp11",
+      "returncode": 0,
+      "seconds": 1.83754301071167
+    },
+    {
+      "id": "supp16",
+      "returncode": 0,
+      "seconds": 1.6200098991394043
+    },
+    {
+      "id": "supp17",
+      "returncode": 0,
+      "seconds": 1.5719354152679443
+    },
+    {
+      "id": "supp_compute",
+      "returncode": 0,
+      "seconds": 1.464264154434204
+    }
+  ],
+  "entrypoints": [
+    {
+      "name": "toy.run_sign_grid_chunk",
+      "returncode": 0
+    },
+    {
+      "name": "toy.merge_and_analyze",
+      "returncode": 0
+    },
+    {
+      "name": "toy.run_sign_prior",
+      "returncode": 0
+    },
+    {
+      "name": "toy.current_prior",
+      "returncode": 0
+    },
+    {
+      "name": "toy.run_scan_worker",
+      "returncode": 0
+    },
+    {
+      "name": "toy.run_fine_slice_chunk",
+      "returncode": 0
+    },
+    {
+      "name": "real_data.run_paths",
+      "returncode": 0
+    },
+    {
+      "name": "real_data.fit_vg",
+      "returncode": 0
+    },
+    {
+      "name": "real_data.prepare",
+      "returncode": 0
+    },
+    {
+      "name": "diagnostics.run_path",
+      "returncode": 0
+    },
+    {
+      "name": "diagnostics.coefficient_spectrum",
+      "returncode": 0
+    },
+    {
+      "name": "diagnostics.prepare_correlation",
+      "returncode": 0
+    },
+    {
+      "name": "diagnostics.summarize",
+      "returncode": 0
+    },
+    {
+      "name": "diagnostics.demo",
+      "returncode": 0
+    },
+    {
+      "name": "diagnostics.prepare_noise",
+      "returncode": 0
+    },
+    {
+      "name": "diagnostics.sign_activity",
+      "returncode": 0
+    },
+    {
+      "name": "diagnostics.select_exact_k",
+      "returncode": 0
+    },
+    {
+      "name": "synthetic.fit_ncvreg_a1",
+      "returncode": 0
+    },
+    {
+      "name": "synthetic.prepare_a2",
+      "returncode": 0
+    },
+    {
+      "name": "synthetic.fit_lasso_a2",
+      "returncode": 0
+    },
+    {
+      "name": "synthetic.fit_bc_a1",
+      "returncode": 0
+    },
+    {
+      "name": "synthetic.fit_lasso_a1",
+      "returncode": 0
+    },
+    {
+      "name": "synthetic.fit_bc_a2",
+      "returncode": 0
+    },
+    {
+      "name": "synthetic.prepare_a1",
+      "returncode": 0
+    },
+    {
+      "name": "synthetic.fit_vg",
+      "returncode": 0
+    },
+    {
+      "name": "synthetic.fit_ncvreg_a2",
+      "returncode": 0
+    },
+    {
+      "name": "kf49.fit_nonnegative",
+      "returncode": 0
+    },
+    {
+      "name": "kf49.fit_bc_vg",
+      "returncode": 0
+    },
+    {
+      "name": "kf49.summarize",
+      "returncode": 0
+    },
+    {
+      "name": "kf49.prepare",
+      "returncode": 0
+    }
+  ],
+  "numerical": {
+    "source_integrity_files": 305,
+    "toy_algebra": {
+      "M": 30,
+      "bc_gradient_max_abs_error": 1.2898817658424377e-07,
+      "bc_projected_grad_inf": 0.0,
+      "bc_representative_variational_gap": 5.659020658299596e-06,
+      "bc_test_value": 774.5706476230877,
+      "beta": 4.0,
+      "endpoint_reduction_abs_error": 5.072492967883591e-07,
+      "gamma_bc": 10.0,
+      "gamma_vg_matched": 10.693147180559945,
+      "realized_x_correlation": 0.9948476222994324,
+      "status": "validation_passed",
+      "vg_alignment_constant": 4.539838395185217e-05,
+      "vg_gradient_max_abs_error": 3.116963398497319e-08,
+      "vg_projected_grad_inf": 0.0,
+      "vg_representative_variational_gap": 1.1438942379982109e-06,
+      "vg_test_value": 461.95358413959946
+    },
+    "kf49_algebra": {
+      "objective_decomposition_max_abs_diff": 0.0,
+      "p1_matched_eff_max_abs_diff": 0.0,
+      "p1_matched_loss_max_abs_diff": 0.0,
+      "prior_centered_initial_p_means": {
+        "0.3": 0.3004313111305237,
+        "0.5": 0.49910470843315125,
+        "0.8": 0.7997962236404419,
+        "0.95": 0.9496116042137146,
+        "0.99": 0.9899483919143677
+      },
+      "status": "passed"
+    },
+    "nonnegative_closed_forms": {
+      "lasso": {
+        "max_abs_error": 0.0,
+        "status": 0
+      },
+      "mcp": {
+        "max_abs_error": 0.0,
+        "status": 0
+      },
+      "scad": {
+        "max_abs_error": 1.1102230246251565e-16,
+        "status": 0
+      }
+    },
+    "archived_worker_regression": {
+      "bc_full": {
+        "compared_arrays": 42,
+        "status": "passed"
+      },
+      "bc_no_sign_entropy": {
+        "compared_arrays": 42,
+        "status": "passed"
+      },
+      "bc_vg_variance": {
+        "compared_arrays": 42,
+        "status": "passed"
+      },
+      "vg": {
+        "compared_arrays": 41,
+        "status": "passed"
+      }
+    },
+    "scope": "Package and small numerical checks; not a rerun of the manuscript experiment grids."
+  },
+  "synthetic_generators": {
+    "A1": {
+      "scope": "First repeat, M10, all three splits compared with archived arrays",
+      "maximum_absolute_differences": {
+        "X": 0.0,
+        "y": 0.0,
+        "Xvalid": 0.0,
+        "yvalid": 0.0,
+        "Xtest": 0.0,
+        "ytest": 0.0,
+        "train_indices": 0.0,
+        "valid_indices": 0.0,
+        "test_indices": 0.0
+      }
+    },
+    "A2": {
+      "scope": "First repeat, M10, all three splits compared with archived arrays",
+      "maximum_absolute_differences": {
+        "X": 0.0,
+        "y": 0.0,
+        "Xvalid": 0.0,
+        "yvalid": 0.0,
+        "Xtest": 0.0,
+        "ytest": 0.0,
+        "train_indices": 0.0,
+        "valid_indices": 0.0,
+        "test_indices": 0.0
+      }
+    }
+  },
+  "source_copy_records": 305,
+  "scope": "Packaging checks and small numerical tests, not a rerun of full manuscript experiments"
+}

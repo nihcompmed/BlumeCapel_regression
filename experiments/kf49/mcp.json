@@ -1,0 +1,184 @@
+{
+  "status": "prepared_for_Biowulf_not_submitted",
+  "method": "our implementation of Li-Yang nonnegative MCP multiplicative updates",
+  "scope": "all exact support sizes K=1,...,10 on the frozen KF49 semi-synthetic dataset",
+  "reference_precedence": [
+    "Explicit current user instructions, including the dense all-K search and common KF49 evaluation",
+    "Li-Yang published update equations and example shape grid",
+    "Compatible numerical settings from the earlier KF49 nonnegative MCP coordinate-descent experiment",
+    "Explicitly disclosed, authorized compatibility exceptions"
+  ],
+  "references": {
+    "paper_doi": "10.1007/s00362-019-01107-w",
+    "paper_pdf": "Not bundled. Retrieve through DOI; source path preserved in original configuration.",
+    "earlier_configuration": "provenance/earlier_CD_config.json",
+    "earlier_protocol": "provenance/earlier_CD_PROTOCOL.txt",
+    "published_update_core": "mcp_mu_core_v04_snapshot.py",
+    "existing_core_validation": "provenance/core_validation_report.json",
+    "data": "inputs/kf49_semisynthetic_pilot.npz",
+    "data_sha256": "c677e13048c53b4ccb400aecab2941f7f4aed5ab23dc63780717195eee24a65b"
+  },
+  "objective": "||y-X beta||^2/(2 n) + sum_j MCP(beta_j; lambda,a), beta>=0",
+  "algorithm": {
+    "update": "Li-Yang Section 3, Eq. (9), simultaneous multiplicative update",
+    "shape_grid": [
+      1.4,
+      1.7,
+      2.0,
+      2.4,
+      2.7,
+      3.0,
+      5.0
+    ],
+    "shape_grid_source": "Li-Yang Sections 4.2 and 5",
+    "indicator_schedule": "Recompute the coefficient-dependent region indicator before each update",
+    "indicator_schedule_provenance": "Previously documented interpretation; the paper gives no explicit schedule. This remains an implementation caveat, not an author-confirmed setting.",
+    "initialization": {
+      "policy": "independent equal strictly positive initialization at every (a,lambda)",
+      "primary_value": "1/p = 1/49",
+      "warm_start": false,
+      "source": "Explicit user-authorized compatibility exception, not a Li-Yang recommendation",
+      "reason": "The earlier zero initialization and zero-containing warm starts can lock coordinates at zero under multiplicative updates. No floor or coefficient revival is introduced during fitting."
+    }
+  },
+  "search": {
+    "K_targets": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "penalty_grid_source": "earlier KF49 coordinate-descent configuration, restored by explicit user instruction",
+    "linear_fraction_segment": {
+      "start": 1.0,
+      "stop": 0.8,
+      "points": 201
+    },
+    "geometric_fraction_segment": {
+      "start": 0.8,
+      "stop": 1e-05,
+      "points": 401
+    },
+    "remove_duplicate_fractions": true,
+    "fraction_order": "descending",
+    "fractions_per_shape": 601,
+    "candidates_per_case_primary": 4207,
+    "upper_penalty": "max_j(max(c_j,0), max(c_j,0)/sqrt(a*G_jj))*(1+1e-10), G=X_train.T X_train/n, c=X_train.T y_train/n",
+    "upper_penalty_scope": "inherited coordinatewise zero-solution bound; not a global-optimum certificate",
+    "first_exact_K_stopping": false,
+    "bisection": false,
+    "selection": "For each K separately, minimize validation RMSE over all numerically converged grid candidates with exactly K coefficients above support tolerance",
+    "tie_rule": "first candidate in the fixed shape order and descending penalty order",
+    "missing_K": "report unavailable; do not fill by taking the nearest K or forcing a larger support to K"
+  },
+  "numerical_controls": {
+    "support_tolerance": 1e-08,
+    "coefficient_tolerance": 1e-09,
+    "kkt_tolerance": 1e-10,
+    "nominal_iteration_cap": 20000,
+    "cap_source": "Earlier run's numerical cap restored; 20000 MU iterations are not the same computational workload as 20000 coordinate sweeps",
+    "automatic_cap_extension": false,
+    "convergence_checks": "Retain the audited MU core's coefficient-change, threshold-aware nonnegative KKT, and complementarity checks. Do not claim these are identical numerical boundary tests to the old coordinate-descent core.",
+    "unconverged_candidates": "ineligible for selection; preserve diagnostics and report coverage",
+    "global_optimality_claim": false
+  },
+  "evaluation": {
+    "response_replicates": 8,
+    "target_R2": [
+      0.7,
+      0.9
+    ],
+    "train_months": [
+      24,
+      36
+    ],
+    "validation_months": 12,
+    "test_months": 12,
+    "rolling_windows_per_condition_and_replicate": 46,
+    "primary_cases": 1472,
+    "total_primary_grid_fits": 6192704,
+    "preprocessing": "same frozen raw uncentered and unstandardized data, no intercept",
+    "validation_prediction": "zero beta<=1e-8 and use only the retained coefficients",
+    "test_prediction": "same retained coefficients as validation",
+    "post_selection_refit": false,
+    "NRMSE": "||y_test-X_test beta_retained||/||y_test||",
+    "F1": "2*TP/(K+5), based on exact planted feature identities",
+    "paired_comparison": "same case keys for BC and MCP at each K; report each method's availability separately",
+    "uncertainty": "average matched windows within each of the eight response realizations, then equal-weight realization means and sample SD/sqrt(8)",
+    "test_based_tuning": false,
+    "paper_adaptations": "Common KF49 raw-data preprocessing and validation selection are retained for the BC comparison; these differ from the paper's centering convention and its financial example's training-error selection."
+  },
+  "initialization_sensitivity": {
+    "status": "completed_local_pilot_and_passed_independent_audit",
+    "primary_start_fixed": true,
+    "multipliers_of_primary": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "source": "Predeclared sensitivity choices; not paper defaults",
+    "response_replicate": 0,
+    "folds": [
+      0,
+      23,
+      45
+    ],
+    "train_months": [
+      24,
+      36
+    ],
+    "target_R2": [
+      0.7,
+      0.9
+    ],
+    "case_selection_source": "Earlier coordinate-descent pilot configuration",
+    "diagnostics": [
+      "convergence",
+      "exact-K availability",
+      "training objective",
+      "validation error",
+      "selected support and coefficients"
+    ],
+    "restriction": "Do not choose an initialization using test prediction or planted-support F1. Keep 1/49 primary and report material sensitivity. A pilot sensitivity check does not establish robustness on all cases.",
+    "report": "provenance/initialization_sensitivity_audit_v01/report.json",
+    "finding": "Material sensitivity. For starts 0.1/49 and 10/49, support changed in 94/97 and 50/98 matched case-K comparisons, respectively. Primary remains 1/49 as predeclared; no robustness claim."
+  },
+  "execution_status": {
+    "new_fits_run": false,
+    "new_results_available": false,
+    "required_before_performance_claims": [
+      "An all-K runner applying this configuration and the recorded source hashes",
+      "Correctness checks for exact-K filtering and validation selection after coefficient thresholding",
+      "Initialization-sensitivity and runtime pilot",
+      "Complete primary execution with raw coefficients, diagnostics, environment, commands and timings",
+      "Independent reconstruction and convergence audit"
+    ],
+    "preserve_old_outputs": true
+  },
+  "execution": {
+    "scheduler": "Biowulf swarm",
+    "array_tasks": 128,
+    "cases_per_task": [
+      11,
+      12
+    ],
+    "workers_per_task": 1,
+    "shard_plan": "shard_plan_v01.json",
+    "maximum_simultaneous_tasks": 128,
+    "memory_per_task": "2g",
+    "walltime_limit_per_task": "01:00:00",
+    "hyperthreading": false,
+    "changes": "Only work partition and scheduling; same data, objective, grid, starts, tolerances, selection and evaluation.",
+    "environment": "Historical /usr/local/bin/python launcher, Python 3.9.15; exact numerical package versions verified before submission and each fit job. No module load. PYTHON_BIN may override the executable, but not the required versions.",
+    "historical_runtime": "historical_runtime_v01.json",
+    "remote_environment_verified": false,
+    "environment_policy": "User-site packages enabled consistently before Python starts, matching the v03 successful login check and historical launcher behavior. Exact Python and package versions remain required.",
+    "compute_node_preflight": "One compute-node job checks exact runtime, 100 literal-update cases, 12 independent convex references, zero locking and a complete 4207-fit KF49 case plus independent audit. Full swarm depends on afterok."
+  }
+}

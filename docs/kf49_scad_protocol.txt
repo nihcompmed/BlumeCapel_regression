@@ -1,0 +1,113 @@
+Nonnegative SCAD for the frozen KF49 benchmark
+Prepared December 15, 2026. Full primary run not yet executed.
+
+Attribution
+Xia, Yang and Yang (2023), High-dimensional sparse portfolio selection
+with nonnegative constraint, Applied Mathematics and Computation 443,127766.
+DOI https://doi.org/10.1016/j.amc.2022.127766
+Our implementation of their nonnegative SCAD model using an
+objective-consistent multiplicative update. Not author-released software
+and not a literal reproduction of Algorithm 1 or the portfolio experiment.
+
+Paper choices retained
+1. Squared error divided by 2n plus the standard SCAD penalty, beta>=0.
+2. Simultaneous multiplicative-update functional form.
+3. Fixed shape a=3.7 from Section 4.
+4. Initial beta=abs(X_train.T@y_train)/n from Algorithm 1.
+   This is not normalized to sum to one. No budget constraint is imposed.
+
+Implementation choices that are not verbatim instructions from the paper
+1. Normalization. Printed A,b imply half the stated penalty relative to
+   the loss. We instead derive A=G-D_middle/(a-1) and
+   b=lambda*I_first+a*lambda*I_middle/(a-1)-c from the stated objective.
+   The prior scalar and gradient checks are preserved in provenance.
+   We do not claim the authors confirmed a typo or used our convention.
+2. Regions are recomputed at every simultaneous update. Algorithm 1 does
+   not explicitly repeat the region recomputation within its loop.
+3. A rationalized but algebraically equivalent numerator avoids numerical
+   cancellation when b>=0. Exact zeros remain zero. No revival or floor.
+4. Undefined and nonfinite updates are recorded, not silently replaced
+   by coordinate descent or another optimizer. A prior converged state may
+   be accepted only if the saved change and current KKT/complementarity
+   checks already pass. Otherwise it is ineligible.
+5. We restart independently from the paper's initial vector for each
+   lambda. This avoids an unreported zero-containing warm-start policy.
+
+Common benchmark choices, not SCAD-paper defaults
+The frozen KF49 design is 685 by 49 with eight response realizations,
+target R2=0.7 and 0.9, 24/36 training months, 12 validation months and
+12 test months in 46 rolling windows. Total 1472 training cases.
+Same seeds, raw uncentered/unstandardized data and no intercept as BC/MCP.
+This differs from centering in the SCAD paper's examples. Rescaling would
+change the penalty problem and is not introduced for SCAD alone.
+
+For each case, use 601 unique descending penalty fractions formed from
+linspace(1,.8,201) and geomspace(.8,1e-5,401). The SCAD-specific upper
+penalty is max_j(c_j+,c_j+/sqrt((a+1)*G_jj))*(1+1e-10).
+This is an inherited coordinatewise zero bound, not proof that zero is
+the joint global minimizer. Equal fractions do not mean equal absolute
+lambda values for MCP and SCAD.
+
+For every K=1,...,10 choose the minimum validation RMSE among all
+converged candidates with exactly K coefficients above 1e-8.
+Break ties by the fixed descending-lambda order. Missing K stays missing.
+This replaces the paper's bisection-like fixed-cardinality example.
+No nearest-K substitution, forced top-K pruning, hidden retry or refit.
+For both validation and test prediction set coefficients<=1e-8 to zero.
+Test metrics and planted support do not determine tuning or eligibility.
+NRMSE=norm(y_test-X_test beta_retained)/norm(y_test).
+F1=2TP/(K+5), using exact planted feature identities.
+
+Use 20000 iterations and require relative coefficient change<=1e-9,
+threshold-aware nonnegative KKT residual<=1e-10, and complementarity<=1e-10.
+Check every 10 iterations. This is the same numerical rule as completed
+nonnegative MCP, replacing the SCAD paper's L1-change<1e-4 rule.
+Record all statuses, raw coefficients, selected supports, objective values,
+sampled objective increases, timings and active-subspace curvature.
+Curvature and sampled increases are diagnostics, not post-hoc selection
+filters. Numerical stationarity is not global optimality.
+
+What is matched, and what is deliberately method-specific
+Data, splits, fixed-K evaluation, validation-only tuning, retained-vector
+prediction, no refit, metric definitions and paired analysis are matched.
+SCAD retains paper a=3.7 and abs(X.T@y)/n initialization. MCP retains its
+paper's seven shape values and authorized independent positive 1/49 start.
+SCAD has 601 fits per case and 884672 total. MCP had 4207 fits per case
+and 6192704 total. These are not equal tuning budgets.
+BC retains its historical multiple starts, paths and checkpoint selection.
+BC obtains hard support by rounding K_soft then keeping largest absolute
+effective coefficients. MCP/SCAD count nonzeros above tolerance. All
+three are evaluated using the actual retained K and without refitting.
+BC's finite nonzero delta is a soft sign preference; MCP/SCAD impose a
+hard nonnegative constraint. BC checkpoint selection does not have the
+same KKT convergence requirement as these penalty methods.
+Neither the same optimizer nor identical starts/iteration counts would
+make these different estimators an equal-compute experiment.
+
+Analysis after completion
+Report coverage for each method. For a three-method table use the shared
+BC/MCP/SCAD case intersection at each K and recompute all absolute values
+and pairwise differences there. Pairwise-only comparisons may be saved
+separately with their own matched counts. Average windows within each
+response realization, then equally average the available realization means.
+SE is sample SD/sqrt(n). Report n and missing realizations, not automatic n=8.
+Missing cases may be informative. Do not impute outcomes or extend results
+to the complete attempted population. No initializer or grid will be
+retuned using the completed test scores or F1.
+
+Execution
+Python 3.9.15 and exact numerical package versions as the successful MCP
+v04 run. User-site packages enabled consistently before interpreter startup.
+128 disjoint shards of 11 or 12 cases, one CPU and 2GB per task, one-hour
+limit. Submission creates a compute-node numerical/runtime preflight,
+then a dependent swarm, then a dependent collector. The collector requires
+all 128 direct-data audits and all 1472 cases. No previous outputs replaced.
+Local tests are not represented as historical-runtime checks. Remote gate
+must pass before the full swarm is eligible to run.
+
+Evidence boundary
+The old source audit documents an unresolved printed normalization
+discrepancy. The user subsequently authorized our own objective-consistent
+implementation. That does not establish author confirmation. Cite the
+paper for its model and describe this implementation and benchmark choices.
+Preserved old audit statements do not supersede this current protocol.

@@ -1,0 +1,92 @@
+Status: implementation and validation in progress. No new KF49 performance claim yet.
+
+Source and code provenance
+Wu, L., Yang, Y. and Liu, H. (2014), Nonnegative-lasso and application in
+index tracking, Computational Statistics & Data Analysis 70, 116-126.
+DOI https://doi.org/10.1016/j.csda.2013.08.012
+Full publisher HTML was read through the user's institutional browser access
+on 2026-12-15, including Section 2 equations (3)-(7), Sections 4 and 5, and
+the appendix. No software or supplemental-code link was present in the
+article's full outline, article body, footnotes or end matter.
+Searches of the exact title with code/software/supplement/GitHub/Matlab,
+author names, and the official author pages below did not locate a public
+author-released implementation of this paper. This does not establish that
+no such code exists. No authors were contacted.
+https://www.sciencedirect.com/science/article/pii/S0167947313003095
+https://nafst.cufe.edu.cn/info/1118/2291.htm
+https://www.stat.tsinghua.edu.cn/en/info/1023/1050.htm
+https://math-en.pku.edu.cn/Faculty/Facuity/ALL/old_site_Faculty_ALL_2_14.htm
+Related books with R programs were found but no verified downloadable
+implementation attributable to this particular 2014 paper was located.
+The user authorized an explicitly labeled implementation of the published
+algorithm if actual author-released code could not be located.
+
+What follows the paper
+The nonnegative L1-penalized least-squares objective and simultaneous
+multiplicative update from Section 2, Eqs. (4)-(7). The paper's unnormalized
+objective is ||y-X beta||^2+lambda_n*sum(beta). Our normalized objective is
+||y-X beta||^2/(2n)+alpha*sum(beta), with lambda_n=2n*alpha exactly.
+Set G=X.T@X/n and c=X.T@y/n, A=G and b=alpha*1-c. Write A=Aplus-Aminus
+elementwise. With u=Aplus*beta and v=Aminus*beta, update beta_i by
+beta_i*(-b_i+sqrt(b_i^2+4*u_i*v_i))/(2*u_i), simultaneously for all i.
+The rationalized positive-b branch is algebraically identical and avoids
+subtraction cancellation. No alternative solver supplies benchmark fits.
+
+Disclosed benchmark choices
+The paper does not specify a numerical initial vector or a concrete stopping
+tolerance in Section 2. Use independent positive beta_i=1/49 at every grid
+point, matching the accepted MCP start. No warm starts, adaptive starts, or
+best-of-initialization selection. Check starting-magnitude sensitivity on
+training/validation-only pilot cases without selecting a favored start.
+Use the established 601 distinct descending fractions consisting of 201
+linear values from 1 to .8 and 401 geometric values from .8 to 1e-5, removing
+the repeated .8. alpha_max=max(0,max(X.T@y/n)), the exact zero-solution
+threshold for this convex objective. This is the same alpha grid as the old
+sklearn nonnegative-LASSO baseline, after accounting for normalization.
+The paper's portfolio example instead suggests a bisection-like search for
+a desired number of stocks. We retain the common all-K grid, do not stop at
+the first exact-K model, and do not use the test set or planted support for
+parameter selection.
+Select the minimum validation RMSE over all converged candidates at each
+realized K=1,...,10. Support means beta>1e-8. Set beta<=1e-8 to zero for both
+validation and test prediction, matching the completed MU-MCP and MU-SCAD
+protocol. No forced top-K model, nearest-K substitution, sum-to-one constraint,
+or post-selection refit. Missing exact K is reported as unavailable.
+The paper also evaluates a separate nonnegative least-squares second stage
+in its portfolio application. We benchmark its one-stage nonnegative LASSO
+estimator, which is explicitly studied in the same paper, to preserve the
+common no-refit comparison. We do not claim to reproduce the entire CSI300
+application or its two-stage estimator.
+Numerical controls inherited from completed MU-MCP/SCAD: 20000 iterations,
+relative coefficient change<=1e-9, threshold-aware KKT<=1e-10 and
+complementarity<=1e-10, checked every 10 iterations. No automatic cap extension.
+Unconverged and undefined fits are recorded and excluded, never replaced.
+
+Validation and limitations
+The paper introduces the QP update with a strictly positive definite A.
+KF49 uses n=24 or 36 and p=49, hence G is singular positive semidefinite.
+No ridge is added. Validate against analytical diagonal problems, independent
+enumeration of supports on small convex QPs, and direct residual KKT checks.
+For every converged grid candidate compute a feasible-dual objective gap for
+the actual convex regression problem. This verifies objective accuracy on the
+tested singular problems without claiming the paper's strict-PD premise holds.
+The dual is max_theta y.T theta-n*||theta||^2/2 subject to X.T theta<=alpha.
+A feasible theta is residual/n scaled down if its largest column correlation
+exceeds alpha. The primal minus dual objective bounds suboptimality, subject
+to recorded floating-point feasibility error. It does not certify identical
+support at nearly degenerate knots or uniqueness of coefficients.
+Keep the old sklearn baseline as an independently converged same-objective
+reference, not as the solver used for this new benchmark.
+
+Frozen inputs and execution
+Same KF49 NPZ SHA256 c677e13048c53b4ccb400aecab2941f7f4aed5ab23dc63780717195eee24a65b.
+All 1472 cases, two R2 values, two training lengths, eight response realizations,
+46 windows each. Same raw uncentered/unstandardized X and y, no intercept.
+Preserve every old result. Production runs use the successful MCP/SCAD
+Biowulf Python 3.9.15 environment with exact package pins and user-site policy.
+Local numerical tests and timing pilots record their different environment.
+Final comparisons must use matched available case keys and recompute all
+method means on that intersection. Average windows within each realization,
+then report the equally weighted realization means and sample SD/sqrt(n).
+NRMSE=||y_test-X_test beta_retained||/||y_test||; F1=2*TP/(K+5).
+No equal-compute or statistical-significance claim follows from this run.

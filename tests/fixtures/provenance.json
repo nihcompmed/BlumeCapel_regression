@@ -1,0 +1,17 @@
+{
+  "scope": "Short deterministic regression against original archived worker, not manuscript evidence",
+  "data_seed": 20261218,
+  "base_seed": 26093021,
+  "steps_per_gamma": 20,
+  "gamma_grid": "-2,0,2",
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 11:23:37) [Clang 14.0.6 ]",
+  "numpy": "2.1.3",
+  "original_source": "Biowulfmirror/bc_biowulftasks/bc260930_task021_a1a2_mechanism_diagnostics/scripts/run_path.py",
+  "original_sha256": "78231e3fac6825453ca06914b25c26c64aeac6f3fe8f198afd866e5d59e44379",
+  "files": {
+    "bc_full.npz": "295e88759cb1d251b1ad301ca0d3190d2a2a6ef51c0deb7b194774a03fdd8b05",
+    "bc_no_sign_entropy.npz": "1ca758e5a172b905f475b8d5e5573112c76e8a1d19ee96fb224c1f371dc62a9e",
+    "bc_vg_variance.npz": "c4e1237425bff44aeecfe3bc62dca61fa862e8ca64b85bf2f326e9504ea4c137",
+    "vg.npz": "05d28406c300f13ccfab6f822d732df1668edcd3c20ecb371acd140e79451480"
+  }
+}
