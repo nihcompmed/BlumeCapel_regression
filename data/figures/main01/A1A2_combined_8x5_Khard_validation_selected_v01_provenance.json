@@ -1,0 +1,121 @@
+{
+  "selection": "Minimum validation error among available saved candidates at each actual K, separately within dataset/method/M/repeat",
+  "duplicates": "Repeated nominal-target copies of the same fitted state collapsed before selection",
+  "test_metrics_used_for_selection": false,
+  "resampling_unit": "One selected fitted model per data repeat, method, M, and K",
+  "error_bars": "Mean +/- one sample standard error across eligible repeats; SEM undefined for n=1",
+  "pairing": "Each method uses all its own eligible repeats; the forest uses common BC/VG repeats",
+  "support_verification": "Selected support length, exact recall/precision, and block F1 checked against support indices and actual data-file block metadata",
+  "BC_VG_count_verification": "Actual K agrees with rounding of stored native n_eff clamped to [1,N], and with the length of saved support_idx",
+  "candidate_pools": {
+    "BC": "Archived per-path winners across nominal target labels",
+    "VG_Lasso_MCP_SCAD": "Archived per-repeat candidates across nominal target labels from the original plot inputs"
+  },
+  "limitations": [
+    "Full original VG and dense-MCP path archives are unavailable locally",
+    "BC raw table stores path winners rather than every optimization checkpoint",
+    "Eligibility can vary by method and K; no nearest-K imputation or additional pruning"
+  ],
+  "display_filter": "Preserve original M=10 MCP/SCAD exclusion at K>=10; coverage table retains these counts",
+  "K4_forest_check": {
+    "selected_K4_BC": 975,
+    "selected_K4_VG": 996,
+    "paired_K4_repeats": 971,
+    "matches_forest_v07_selected_states": true
+  },
+  "original_y_limits": {
+    "A1b": {
+      "exact_recall": [
+        0.0,
+        1.02
+      ],
+      "exact_precision": [
+        0.0,
+        0.9
+      ],
+      "block_f1": [
+        0.35,
+        1.02
+      ],
+      "test_err": [
+        0.12,
+        1.02
+      ]
+    },
+    "A2": {
+      "exact_recall": [
+        0.0,
+        0.72
+      ],
+      "exact_precision": [
+        0.0,
+        0.5
+      ],
+      "block_f1": [
+        0.35,
+        1.02
+      ],
+      "test_err": [
+        0.35,
+        1.02
+      ]
+    }
+  },
+  "new_y_limits": {
+    "A1b": {
+      "exact_recall": [
+        -0.02040000000000001,
+        1.02
+      ],
+      "exact_precision": [
+        0.0,
+        0.9259764720044277
+      ],
+      "block_f1": [
+        0.18660000000000004,
+        1.02
+      ],
+      "test_err": [
+        0.09767574318302552,
+        1.02
+      ]
+    },
+    "A2": {
+      "exact_recall": [
+        0.0,
+        0.72
+      ],
+      "exact_precision": [
+        0.0,
+        0.5
+      ],
+      "block_f1": [
+        0.19854317435795396,
+        1.02
+      ],
+      "test_err": [
+        0.35,
+        1.02
+      ]
+    }
+  },
+  "source_sha256": {
+    "Biowulfmirror/biowulf_vg2bc_upload/results/A1b_UNEQUALbeta_noise0p15_BC_Lasso_MCP_SCAD_R100_Mgrid_260616/tables/A1b_BC_raw_all_candidates.csv.gz": "35dc81224266d19c32cfdccbae8cc42b2409493cab917ee3d7637990bea1c32d",
+    "Biowulfmirror/biowulf_vg2bc_upload/results/A1b_synthetic_Mgrid_R100_total1000_UNEQUALbeta_260616/data_inputs/syntheticA1b_FIXEDSUPPORT_FIXEDBETA_STRONGwithin_R100_total1000_trainpool500_valid250_test250_M10_p600_K4_260616.npz": "f7141f13752c43301c0542ed1ec79a1756f0f51eab184dd15b615804451e68c9",
+    "Biowulfmirror/biowulf_vg2bc_upload/results/A1b_synthetic_Mgrid_R100_total1000_UNEQUALbeta_260616/data_inputs/syntheticA1b_FIXEDSUPPORT_FIXEDBETA_STRONGwithin_R100_total1000_trainpool500_valid250_test250_M20_p600_K4_260616.npz": "8d27efea0259f995c1f4380bedc2de54d03d88bef1f48e400b833f01f2478c87",
+    "Biowulfmirror/biowulf_vg2bc_upload/results/A1b_synthetic_Mgrid_R100_total1000_UNEQUALbeta_260616/data_inputs/syntheticA1b_FIXEDSUPPORT_FIXEDBETA_STRONGwithin_R100_total1000_trainpool500_valid250_test250_M30_p600_K4_260616.npz": "66d80b8add4cc9769e1c996838d1c9130fe0558fd517a4d6fd238c0132c9bea5",
+    "Biowulfmirror/biowulf_vg2bc_upload/results/A1b_synthetic_Mgrid_R100_total1000_UNEQUALbeta_260616/data_inputs/syntheticA1b_FIXEDSUPPORT_FIXEDBETA_STRONGwithin_R100_total1000_trainpool500_valid250_test250_M40_p600_K4_260616.npz": "d310b4769e47e60cd040606cc5a4789124bd6396568829e9b45d302d7b0d094e",
+    "Biowulfmirror/biowulf_vg2bc_upload/results/A1b_synthetic_Mgrid_R100_total1000_UNEQUALbeta_260616/data_inputs/syntheticA1b_FIXEDSUPPORT_FIXEDBETA_STRONGwithin_R100_total1000_trainpool500_valid250_test250_M50_p600_K4_260616.npz": "67adb104c2397e1705c5bff6c6afccd1bd0c07afec20a6a27f0eb4498e089c73",
+    "Biowulfmirror/biowulf_vg2bc_upload/results/A2_UNEQUALbeta_noise0p45_BC_Lasso_MCP_SCAD_R100_Mgrid_260616/tables/A2_BC_raw_all_candidates.csv.gz": "600357eae849b4f58362c6e1518022bb3d5df3715de83f903a399891d1f937b8",
+    "Biowulfmirror/biowulf_vg2bc_upload/results/A2_synthetic_Mgrid_R100_total1000_UNEQUALbeta_noise0p45_260616/data_inputs/syntheticA2_SAMEXSPLIT_UNEQUALbeta_noise0p45_R100_total1000_trainpool500_valid250_test250_M10_p600_K4_260616.npz": "63b900e214ffa42015f11622b9a8de46a55d4aa7343af2acf3879da821d70bf0",
+    "Biowulfmirror/biowulf_vg2bc_upload/results/A2_synthetic_Mgrid_R100_total1000_UNEQUALbeta_noise0p45_260616/data_inputs/syntheticA2_SAMEXSPLIT_UNEQUALbeta_noise0p45_R100_total1000_trainpool500_valid250_test250_M20_p600_K4_260616.npz": "2628bcc8dc604315a115fbaf5fc246f24c98697076b88cb8ad805651e773ba7d",
+    "Biowulfmirror/biowulf_vg2bc_upload/results/A2_synthetic_Mgrid_R100_total1000_UNEQUALbeta_noise0p45_260616/data_inputs/syntheticA2_SAMEXSPLIT_UNEQUALbeta_noise0p45_R100_total1000_trainpool500_valid250_test250_M30_p600_K4_260616.npz": "89386236cf090774c1fcec9ba7cf8fab2247a9cfb5a40c14aefbd060380161a0",
+    "Biowulfmirror/biowulf_vg2bc_upload/results/A2_synthetic_Mgrid_R100_total1000_UNEQUALbeta_noise0p45_260616/data_inputs/syntheticA2_SAMEXSPLIT_UNEQUALbeta_noise0p45_R100_total1000_trainpool500_valid250_test250_M40_p600_K4_260616.npz": "52b5529214944138ee26f209daa4a4d6a8cc3c1022fa2f6a0f7e20d2470dec4f",
+    "Biowulfmirror/biowulf_vg2bc_upload/results/A2_synthetic_Mgrid_R100_total1000_UNEQUALbeta_noise0p45_260616/data_inputs/syntheticA2_SAMEXSPLIT_UNEQUALbeta_noise0p45_R100_total1000_trainpool500_valid250_test250_M50_p600_K4_260616.npz": "c5bc6500434cf2218013ac52f7677e78159caad30eca38aba20064ad37a2effa",
+    "Biowulfmirror/biowulf_vg2bc_upload/results/replot_A1b_A2_mainfig_polish_denseMCP_withVG_260620/tables/A1b_A2_summary_for_mainfig_polished.csv.gz": "78094fe7409bc78721d7ec3ab17bbbb293664c4e3efc9cf8ea257da08adc90c6",
+    "Biowulfmirror/biowulf_vg2bc_upload/results/replot_A1b_A2_recall_precision_blockF1_testerr_260617_denseMCP_withVG/tables/A1b_old_BC_Lasso_SCAD_plus_VG_plus_DENSEMCP_per_repeat_rows.csv.gz": "4fd4f84e8c02482a5dda04661e8901c4841f2241354ae44cc8792674517d86fd",
+    "Biowulfmirror/biowulf_vg2bc_upload/results/replot_A1b_A2_recall_precision_blockF1_testerr_260617_denseMCP_withVG/tables/A2_old_BC_Lasso_SCAD_plus_VG_plus_DENSEMCP_per_repeat_rows.csv.gz": "d193d8183e8963c76ce5cc6cb828edd4f7baf5827f693148c4f93e964a66e786",
+    "plotfigures/output/A1A2_paired_forest_polished_Khard4_validation_selected_971pairs_v07_selected_rows.csv": "40a57993ec7918b85aa8f96ae21e54acfde7e2c7c68ad0de196e82dd73c27bf0"
+  },
+  "script_sha256": "958ae06c607e73d7d271ca4ea99099d0cf7feba4cd6be731478830ca14257fe7"
+}

@@ -1,0 +1,197 @@
+{
+  "number": 5,
+  "folder": "figure05_correlation_sweep",
+  "title": "Correlation-sweep regime control",
+  "manuscript_path": "plot/Figure05_correlation_sweep_newest.pdf",
+  "label": "fig:synthetic_rho_sweep_performance",
+  "how_plotted": "The shared sweep script selects one validation-best candidate per method and data repeat at each condition, without fixing K. Figure05 is drawn from its repeat-level summary. Pointwise paired percentile bootstrap intervals use 20,000 resamples and seed 2026120805. This PRE version uses the original corrected v01 figure including its footer.",
+  "historical_invocation": "python figure_replots/Figures05_06_repeat_selected_codex-edited_v01/replot_figures05_06_repeat_selected_codex-edited_v01.py --version NEW_INTEGER",
+  "limitations": "The entry script creates both correlation and noise figures. Later no-footer Figure05 variants are not the asset referenced here. Raw verification tables remain external when larger than 25 MB.",
+  "copies": [
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/replot_figures05_06_repeat_selected_codex-edited_v01.py",
+      "copy": "figure05_correlation_sweep/code/replot_figures05_06_repeat_selected_codex-edited_v01.py",
+      "role": "plotting source or dependency",
+      "bytes": 32279,
+      "sha256": "cd374137e8aae7d7a75d7e1c3502add335c61a31c71b5dffec77d396e14f8c91"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/verify_replot_independently_codex-edited_v01.py",
+      "copy": "figure05_correlation_sweep/code/verify_replot_independently_codex-edited_v01.py",
+      "role": "plotting source or dependency",
+      "bytes": 5934,
+      "sha256": "9ef43851d814346a183a26ec6b16e20a0d550a85295ec43dd5d1818c3c2baea5"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/provenance_codex-edited_v01.json",
+      "copy": "figure05_correlation_sweep/provenance/provenance_codex-edited_v01.json",
+      "role": "historical provenance",
+      "bytes": 11963,
+      "sha256": "ac8fa1be2d41279e047974826b72181e5c6df9983942f78d6ea48ca15ab18ad4"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/verification_codex-edited_v01.json",
+      "copy": "figure05_correlation_sweep/provenance/verification_codex-edited_v01.json",
+      "role": "historical provenance",
+      "bytes": 1852,
+      "sha256": "d3ae47836388be7bc9184f2a049006dd57e02e9b595783ab3d1ba59d38f10bdf"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/README_codex-edited_v01.txt",
+      "copy": "figure05_correlation_sweep/provenance/README_codex-edited_v01.txt",
+      "role": "historical provenance",
+      "bytes": 8149,
+      "sha256": "b8138597a63d823333d3f9f78adb1f555c1f4a8709f97d45acff3fe7682edb60"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/requirements_codex-edited_v01.txt",
+      "copy": "figure05_correlation_sweep/provenance/requirements_codex-edited_v01.txt",
+      "role": "historical provenance",
+      "bytes": 46,
+      "sha256": "abfb0cf9d6d906aeef196da361bf35246bbe7f31f2c61b06e627f65ead0951ad"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/output_manifest_codex-edited_v01.json",
+      "copy": "figure05_correlation_sweep/provenance/output_manifest_codex-edited_v01.json",
+      "role": "historical provenance",
+      "bytes": 4563,
+      "sha256": "f69e038aecc135911d9e89f2c0fe218ffc80fcf82a208e61e96159b78e2c8d2b"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/Figure05_correlation_sweep_repeat_selected_codex-edited_v01.pdf",
+      "copy": "figure05_correlation_sweep/reference/Figure05_correlation_sweep_repeat_selected_codex-edited_v01.pdf",
+      "role": "local plot asset matched by packaging audit",
+      "bytes": 26051,
+      "sha256": "ad4ae6b1cc663f3eedc65342a5ad79c293cd3a657abb23c4de4dbc5dafcc1048"
+    },
+    {
+      "source": "Biowulfmirror/bc_biowulftasks/bc261002_task022_rho_sweep_a1a2_mechanism/results/analysis_production_M40/task022_validation_selected_summary_by_rho.csv",
+      "copy": "figure05_correlation_sweep/inputs/task022_validation_selected_summary_by_rho.csv",
+      "role": "upstream selection input",
+      "bytes": 9790,
+      "sha256": "3a5e0c615d3463067f7330ee5989d43d8244b23074f54c350b163ffc571caf2e"
+    },
+    {
+      "source": "Biowulfmirror/bc_biowulftasks/bc261002_task022_rho_sweep_a1a2_mechanism/results/analysis_production_M40/path_best.csv",
+      "copy": "figure05_correlation_sweep/inputs/path_best.csv",
+      "role": "upstream selection input",
+      "bytes": 6053540,
+      "sha256": "82db5f01e46036a2790caa6d16191ed59201f9286f71f2ee7b7bf0705d4791b1"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/figure05_coverage_codex-edited_v01.csv",
+      "copy": "figure05_correlation_sweep/inputs/figure05_coverage_codex-edited_v01.csv",
+      "role": "plotting input",
+      "bytes": 905,
+      "sha256": "566768be953765142fbba31ffca399b9ff7b27b985b9028eb30e2940cac93529"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/figure05_paired_repeats_codex-edited_v01.csv",
+      "copy": "figure05_correlation_sweep/inputs/figure05_paired_repeats_codex-edited_v01.csv",
+      "role": "plotting input",
+      "bytes": 79930,
+      "sha256": "05f6c0980a1feba16f5e36f09ddb2046934516c848ddce7302ca1968fb3a435f"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/figure05_selected_records_codex-edited_v01.csv",
+      "copy": "figure05_correlation_sweep/inputs/figure05_selected_records_codex-edited_v01.csv",
+      "role": "plotting input",
+      "bytes": 621743,
+      "sha256": "8f82ea7a7fefdcd9d0b83652bc75488a342dbf93b48027b3f7a7a698abd8d7ab"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/figure05_summary_codex-edited_v01.csv",
+      "copy": "figure05_correlation_sweep/inputs/figure05_summary_codex-edited_v01.csv",
+      "role": "plotting input",
+      "bytes": 18995,
+      "sha256": "67e9aa9a8134d84e8108292a03e061f6609f47fd9c512decd230eb91d46055fc"
+    }
+  ],
+  "inputs": [
+    {
+      "source": "Biowulfmirror/bc_biowulftasks/bc261002_task022_rho_sweep_a1a2_mechanism/results/analysis_production_M40/gamma_best.csv",
+      "stage": "upstream selection",
+      "exists": true,
+      "historical_sha256": "1b24e44f95412a608b9547e5235519f5d85976c6a982ff24e8df2cce881914f0",
+      "bytes": 169725707,
+      "sha256": "1b24e44f95412a608b9547e5235519f5d85976c6a982ff24e8df2cce881914f0",
+      "historical_hash_matches": true,
+      "copy_status": "External existing input, over 25 MB."
+    },
+    {
+      "source": "Biowulfmirror/bc_biowulftasks/bc261002_task022_rho_sweep_a1a2_mechanism/results/analysis_production_M40/task022_validation_selected_summary_by_rho.csv",
+      "stage": "upstream selection",
+      "exists": true,
+      "historical_sha256": "3a5e0c615d3463067f7330ee5989d43d8244b23074f54c350b163ffc571caf2e",
+      "bytes": 9790,
+      "sha256": "3a5e0c615d3463067f7330ee5989d43d8244b23074f54c350b163ffc571caf2e",
+      "historical_hash_matches": true,
+      "copy": "figure05_correlation_sweep/inputs/task022_validation_selected_summary_by_rho.csv"
+    },
+    {
+      "source": "Biowulfmirror/bc_biowulftasks/bc261002_task022_rho_sweep_a1a2_mechanism/results/analysis_production_M40/path_best.csv",
+      "stage": "upstream selection",
+      "exists": true,
+      "historical_sha256": "82db5f01e46036a2790caa6d16191ed59201f9286f71f2ee7b7bf0705d4791b1",
+      "bytes": 6053540,
+      "sha256": "82db5f01e46036a2790caa6d16191ed59201f9286f71f2ee7b7bf0705d4791b1",
+      "historical_hash_matches": true,
+      "copy": "figure05_correlation_sweep/inputs/path_best.csv"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/figure05_coverage_codex-edited_v01.csv",
+      "stage": "plotting",
+      "exists": true,
+      "bytes": 905,
+      "sha256": "566768be953765142fbba31ffca399b9ff7b27b985b9028eb30e2940cac93529",
+      "copy": "figure05_correlation_sweep/inputs/figure05_coverage_codex-edited_v01.csv"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/figure05_paired_repeats_codex-edited_v01.csv",
+      "stage": "plotting",
+      "exists": true,
+      "bytes": 79930,
+      "sha256": "05f6c0980a1feba16f5e36f09ddb2046934516c848ddce7302ca1968fb3a435f",
+      "copy": "figure05_correlation_sweep/inputs/figure05_paired_repeats_codex-edited_v01.csv"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/figure05_selected_records_codex-edited_v01.csv",
+      "stage": "plotting",
+      "exists": true,
+      "bytes": 621743,
+      "sha256": "8f82ea7a7fefdcd9d0b83652bc75488a342dbf93b48027b3f7a7a698abd8d7ab",
+      "copy": "figure05_correlation_sweep/inputs/figure05_selected_records_codex-edited_v01.csv"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/figure05_summary_codex-edited_v01.csv",
+      "stage": "plotting",
+      "exists": true,
+      "bytes": 18995,
+      "sha256": "67e9aa9a8134d84e8108292a03e061f6609f47fd9c512decd230eb91d46055fc",
+      "copy": "figure05_correlation_sweep/inputs/figure05_summary_codex-edited_v01.csv"
+    }
+  ],
+  "code": [
+    "figure05_correlation_sweep/code/replot_figures05_06_repeat_selected_codex-edited_v01.py",
+    "figure05_correlation_sweep/code/verify_replot_independently_codex-edited_v01.py"
+  ],
+  "syntax_checks": [
+    {
+      "file": "figure05_correlation_sweep/code/replot_figures05_06_repeat_selected_codex-edited_v01.py",
+      "valid": true
+    },
+    {
+      "file": "figure05_correlation_sweep/code/verify_replot_independently_codex-edited_v01.py",
+      "valid": true
+    }
+  ],
+  "source_status": "Standalone source scripts copied byte for byte.",
+  "figure_identity": {
+    "manuscript_path": "plot/Figure05_correlation_sweep_newest.pdf",
+    "local_source": "/Users/duanx3/Documents/VarGarrote/figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/Figure05_correlation_sweep_repeat_selected_codex-edited_v01.pdf",
+    "source_sha256": "ad4ae6b1cc663f3eedc65342a5ad79c293cd3a657abb23c4de4dbc5dafcc1048",
+    "comparison_pdf": "/Users/duanx3/Documents/VarGarrote/NewestManuscript ForJoCS/JoCSmaintext.pdf",
+    "verification": "Exact PDF content stream match; bounding boxes agree within 0.0001 pt (PDF embedding rounding); exact rendered RGB pixel match at 72 dpi, including embedded resources.",
+    "copied_sha256": "ad4ae6b1cc663f3eedc65342a5ad79c293cd3a657abb23c4de4dbc5dafcc1048"
+  }
+}

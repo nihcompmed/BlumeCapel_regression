@@ -1,0 +1,109 @@
+{
+  "number": 3,
+  "folder": "figure03_A2_activity_concentration",
+  "title": "A2 activity and coefficient concentration",
+  "manuscript_path": "plot/Figure05_A2_activity_and_coefficient_concentration_larger.pdf",
+  "label": "fig:synthetic_A2_latent_anatomy",
+  "how_plotted": "The base script reads Task021 coefficient-spectrum means and saved coordinate activity/sign probabilities for A2 at training size 30. The wrapper calls its coordinate-row layout, enlarges text by 1.6, adjusts spacing, and checks that the scientific artist geometry is unchanged. Historical Figure05 is current PRE Figure 3.",
+  "historical_invocation": "python figure_replots/main_text_larger_labels_261124_v01/replot_larger_labels.py --figures 5 --font-factor 1.6 --output-dir NEW_OUTPUT_DIRECTORY --baseline-dir NEW_BASELINE_DIRECTORY",
+  "limitations": "The 181.9 MB compressed coordinate table is referenced externally rather than duplicated. The wrapper also reads the earlier PNG for baseline comparison.",
+  "copies": [
+    {
+      "source": "figure_replots/main_text_larger_labels_261124_v01/replot_larger_labels.py",
+      "copy": "figure03_A2_activity_concentration/code/replot_larger_labels.py",
+      "role": "plotting source or dependency",
+      "bytes": 12369,
+      "sha256": "11a9e9d1c02cbe8d58f2fdf0019b150cd78706883703ef48f7653fad398559a9"
+    },
+    {
+      "source": "plotfigures/plot_task021_A2_Mtr30_gamma_matched_activity_coeff_anatomy_compact5.py",
+      "copy": "figure03_A2_activity_concentration/code/plot_task021_A2_Mtr30_gamma_matched_activity_coeff_anatomy_compact5.py",
+      "role": "plotting source or dependency",
+      "bytes": 14795,
+      "sha256": "b53ab18c3ee07e7e3b8e4a00c905317fd2448a7f96e3e52d0e1af0c64dfe3ea5"
+    },
+    {
+      "source": "figure_replots/main_text_larger_labels_261124_v01/Figure05_A2_activity_and_coefficient_concentration_larger_labels_v01.json",
+      "copy": "figure03_A2_activity_concentration/provenance/Figure05_A2_activity_and_coefficient_concentration_larger_labels_v01.json",
+      "role": "historical provenance",
+      "bytes": 36057,
+      "sha256": "c4f4727ed26cc8ef829d1e0f22ac4d6d98b0f17d8e292b817343f029d0810095"
+    },
+    {
+      "source": "newest manuscript/main_text_figures_larger_labels_261124_v01/Figure05_A2_activity_and_coefficient_concentration_larger_labels_v01.pdf",
+      "copy": "figure03_A2_activity_concentration/reference/Figure05_A2_activity_and_coefficient_concentration_larger_labels_v01.pdf",
+      "role": "local plot asset matched by packaging audit",
+      "bytes": 246182,
+      "sha256": "757b0adb8ca3501b814e62aa928eb3a56c0c48e774b58bebf7e782299e2c02f1"
+    },
+    {
+      "source": "Biowulfmirror/bc_biowulftasks/bc260930_task021_a1a2_mechanism_diagnostics/results/analysis_gamma_matched_coeff_spectrum_byM_production/gamma_matched_byM_coeff_spectrum_top80_mean_by_dataset_M.csv",
+      "copy": "figure03_A2_activity_concentration/inputs/gamma_matched_byM_coeff_spectrum_top80_mean_by_dataset_M.csv",
+      "role": "plotting input",
+      "bytes": 7258742,
+      "sha256": "841fd01f01278f343f26cad18b4cd846d21a79402e06dc645d27672c4161ffae"
+    },
+    {
+      "source": "Biowulfmirror/bc_biowulftasks/bc260930_task021_a1a2_mechanism_diagnostics/results/analysis_gamma_matched_coeff_spectrum_byM_production/gamma_matched_byM_coeff_spectrum_summary_mean_by_dataset_M.csv",
+      "copy": "figure03_A2_activity_concentration/inputs/gamma_matched_byM_coeff_spectrum_summary_mean_by_dataset_M.csv",
+      "role": "plotting input",
+      "bytes": 211891,
+      "sha256": "570dba5b588b3485baa37c2ca28b48d5d1823f5a3347429b0305f5d444059b19"
+    }
+  ],
+  "inputs": [
+    {
+      "source": "Biowulfmirror/bc_biowulftasks/bc260930_task021_a1a2_mechanism_diagnostics/results/analysis_gamma_matched_coeff_spectrum_byM_production/gamma_matched_byM_coeff_spectrum_top80_mean_by_dataset_M.csv",
+      "stage": "plotting",
+      "exists": true,
+      "historical_sha256": "841fd01f01278f343f26cad18b4cd846d21a79402e06dc645d27672c4161ffae",
+      "bytes": 7258742,
+      "sha256": "841fd01f01278f343f26cad18b4cd846d21a79402e06dc645d27672c4161ffae",
+      "historical_hash_matches": true,
+      "copy": "figure03_A2_activity_concentration/inputs/gamma_matched_byM_coeff_spectrum_top80_mean_by_dataset_M.csv"
+    },
+    {
+      "source": "Biowulfmirror/bc_biowulftasks/bc260930_task021_a1a2_mechanism_diagnostics/results/analysis_gamma_matched_coeff_spectrum_byM_production/gamma_matched_byM_coeff_spectrum_summary_mean_by_dataset_M.csv",
+      "stage": "plotting",
+      "exists": true,
+      "historical_sha256": "570dba5b588b3485baa37c2ca28b48d5d1823f5a3347429b0305f5d444059b19",
+      "bytes": 211891,
+      "sha256": "570dba5b588b3485baa37c2ca28b48d5d1823f5a3347429b0305f5d444059b19",
+      "historical_hash_matches": true,
+      "copy": "figure03_A2_activity_concentration/inputs/gamma_matched_byM_coeff_spectrum_summary_mean_by_dataset_M.csv"
+    },
+    {
+      "source": "Biowulfmirror/bc_biowulftasks/bc260930_task021_a1a2_mechanism_diagnostics/results/analysis_all_coordinate_mpq_A2_M30_allgamma/A2_M30_bc_full_allgamma_all_coordinate_mpq.csv.gz",
+      "stage": "plotting",
+      "exists": true,
+      "historical_sha256": "ef2c9cd00120b3db2810458e8ceae4e55c96ede687d4ca4ee7ca91f4077e5f21",
+      "bytes": 181913673,
+      "sha256": "ef2c9cd00120b3db2810458e8ceae4e55c96ede687d4ca4ee7ca91f4077e5f21",
+      "historical_hash_matches": true,
+      "copy_status": "External existing input, over 25 MB."
+    }
+  ],
+  "code": [
+    "figure03_A2_activity_concentration/code/replot_larger_labels.py",
+    "figure03_A2_activity_concentration/code/plot_task021_A2_Mtr30_gamma_matched_activity_coeff_anatomy_compact5.py"
+  ],
+  "syntax_checks": [
+    {
+      "file": "figure03_A2_activity_concentration/code/replot_larger_labels.py",
+      "valid": true
+    },
+    {
+      "file": "figure03_A2_activity_concentration/code/plot_task021_A2_Mtr30_gamma_matched_activity_coeff_anatomy_compact5.py",
+      "valid": true
+    }
+  ],
+  "source_status": "Standalone source scripts copied byte for byte.",
+  "figure_identity": {
+    "manuscript_path": "plot/Figure05_A2_activity_and_coefficient_concentration_larger.pdf",
+    "local_source": "/Users/duanx3/Documents/VarGarrote/newest manuscript/main_text_figures_larger_labels_261124_v01/Figure05_A2_activity_and_coefficient_concentration_larger_labels_v01.pdf",
+    "source_sha256": "757b0adb8ca3501b814e62aa928eb3a56c0c48e774b58bebf7e782299e2c02f1",
+    "comparison_pdf": "/Users/duanx3/Documents/VarGarrote/NewestManuscript ForJoCS/JoCSmaintext.pdf",
+    "verification": "Exact PDF content stream match; bounding boxes agree within 0.0001 pt (PDF embedding rounding); exact rendered RGB pixel match at 72 dpi, including embedded resources.",
+    "copied_sha256": "757b0adb8ca3501b814e62aa928eb3a56c0c48e774b58bebf7e782299e2c02f1"
+  }
+}

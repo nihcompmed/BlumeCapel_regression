@@ -1,0 +1,30 @@
+{
+  "source": "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/bc_biowulftasks/bc260923_task010_kf49_semisynthetic_positive/results/pilot_analysis_normalized_rmse/selected_fold_results_normalized_rmse.csv",
+  "source_sha256": "75ff3ad04d9c6ae04623cd2713a847857a52c90c82470fb360b502f747a2f303",
+  "output": "/Users/duanx3/Documents/VarGarrote/PRE261214/PREfigures/figure09_KF49_sign_priors/inputs_repro_v01/selected_plot_columns_v01.csv",
+  "output_sha256": "d2b4fcce8752131d82007477886d7bf570a41a3179dea3e97b7009bf2705f7b0",
+  "rows": 64280,
+  "columns": [
+    "analysis_label",
+    "target_r2",
+    "train_months",
+    "K",
+    "response_replicate",
+    "fold",
+    "test_start_index",
+    "test_nrmse"
+  ],
+  "methods": [
+    "bc_delta_pplus0p5",
+    "bc_delta_pplus0p7",
+    "bc_delta_pplus0p9",
+    "bc_delta_pplus0p99",
+    "vg_signed"
+  ],
+  "scope": "Exact string-preserving column projection and method filter. No numerical changes or new selection.",
+  "command": [
+    "/opt/anaconda3/bin/python3",
+    "/Users/duanx3/Documents/VarGarrote/PRE261214/PREfigures/figure09_KF49_sign_priors/code/prepare_KF49_plot_inputs_v01.py"
+  ],
+  "script_sha256": "91b2b6ef8d4addcb96ee4560fb682405b70ac9f6c88dfa60cf65e04ea8d4e521"
+}

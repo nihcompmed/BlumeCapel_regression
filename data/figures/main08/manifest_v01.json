@@ -1,0 +1,76 @@
+{
+  "number": 9,
+  "folder": "figure09_KF49_sign_priors",
+  "title": "KF49 semi-synthetic sign-prior comparison",
+  "manuscript_path": "plot/Figure12_KF49_semisynthetic_sign_prior_comparison.pdf",
+  "label": "fig:nonnegative_semisynthetic_signprior",
+  "how_plotted": "The v10 restyling script reads archived normalized-RMSE means and selected folds, verifies the two-stage aggregation and standard errors, then draws four panels with filled circles, one-SE bands, five curves and BC-only K=4..6 insets. Errors are first averaged within each response realization and then across eight realization means.",
+  "historical_invocation": "python figure_replots/kf49_semisynthetic_hardK_bands_Mtr_261124_v10/replot_kf49_hardK_filledcircles_bands_Mtr.py --style bands",
+  "limitations": "This is the existing VG/sign-prior figure, not the newer nonnegative LASSO/MCP/SCAD table experiment. The script requires Arial for its historical appearance and additionally hashes its earlier source PDF.",
+  "copies": [
+    {
+      "source": "figure_replots/kf49_semisynthetic_hardK_bands_Mtr_261124_v10/replot_kf49_hardK_filledcircles_bands_Mtr.py",
+      "copy": "figure09_KF49_sign_priors/code/replot_kf49_hardK_filledcircles_bands_Mtr.py",
+      "role": "plotting source or dependency",
+      "bytes": 12950,
+      "sha256": "953bce3bb4b2a8b3dddb1024e39f78ac48e1cba9a25308344d87943561783292"
+    },
+    {
+      "source": "output/pdf/kf49_semisynthetic_hardK_bands_Mtr_261124_v10/task010_kf49_semisynthetic_hardK_sweep_vg_bc_pactive_filledcircles_bands_1se_zoomK4to6_Mtr_261124_v10.json",
+      "copy": "figure09_KF49_sign_priors/provenance/task010_kf49_semisynthetic_hardK_sweep_vg_bc_pactive_filledcircles_bands_1se_zoomK4to6_Mtr_261124_v10.json",
+      "role": "historical provenance",
+      "bytes": 135528,
+      "sha256": "5bbc38e6eccc164f8fd214951accbb2146fa5587375c0364617a610ea0613c37"
+    },
+    {
+      "source": "newest manuscript/main_text_figures_renamed_261124_v01/Figure12_KF49_semisynthetic_sign_prior_comparison.pdf",
+      "copy": "figure09_KF49_sign_priors/reference/Figure12_KF49_semisynthetic_sign_prior_comparison.pdf",
+      "role": "local plot asset matched by packaging audit",
+      "bytes": 62296,
+      "sha256": "442af0a604c12e36375ef662d071960f05bbb152e67b0328d5ce4c341e238bc0"
+    },
+    {
+      "source": "Biowulfmirror/bc_biowulftasks/bc260923_task010_kf49_semisynthetic_positive/results/pilot_analysis_normalized_rmse/normalized_rmse_summary.csv",
+      "copy": "figure09_KF49_sign_priors/inputs/normalized_rmse_summary.csv",
+      "role": "plotting input",
+      "bytes": 95746,
+      "sha256": "1c52d5010d255601b14b4bf7025d78f63b347218bff5395eced010f303724667"
+    }
+  ],
+  "inputs": [
+    {
+      "source": "Biowulfmirror/bc_biowulftasks/bc260923_task010_kf49_semisynthetic_positive/results/pilot_analysis_normalized_rmse/normalized_rmse_summary.csv",
+      "stage": "plotting",
+      "exists": true,
+      "bytes": 95746,
+      "sha256": "1c52d5010d255601b14b4bf7025d78f63b347218bff5395eced010f303724667",
+      "copy": "figure09_KF49_sign_priors/inputs/normalized_rmse_summary.csv"
+    },
+    {
+      "source": "Biowulfmirror/bc_biowulftasks/bc260923_task010_kf49_semisynthetic_positive/results/pilot_analysis_normalized_rmse/selected_fold_results_normalized_rmse.csv",
+      "stage": "plotting",
+      "exists": true,
+      "bytes": 97775661,
+      "sha256": "75ff3ad04d9c6ae04623cd2713a847857a52c90c82470fb360b502f747a2f303",
+      "copy_status": "External existing input, over 25 MB."
+    }
+  ],
+  "code": [
+    "figure09_KF49_sign_priors/code/replot_kf49_hardK_filledcircles_bands_Mtr.py"
+  ],
+  "syntax_checks": [
+    {
+      "file": "figure09_KF49_sign_priors/code/replot_kf49_hardK_filledcircles_bands_Mtr.py",
+      "valid": true
+    }
+  ],
+  "source_status": "Standalone source scripts copied byte for byte.",
+  "figure_identity": {
+    "manuscript_path": "plot/Figure12_KF49_semisynthetic_sign_prior_comparison.pdf",
+    "local_source": "/Users/duanx3/Documents/VarGarrote/newest manuscript/main_text_figures_renamed_261124_v01/Figure12_KF49_semisynthetic_sign_prior_comparison.pdf",
+    "source_sha256": "442af0a604c12e36375ef662d071960f05bbb152e67b0328d5ce4c341e238bc0",
+    "comparison_pdf": "/Users/duanx3/Documents/VarGarrote/NewestManuscript ForJoCS/JoCSmaintext.pdf",
+    "verification": "Exact PDF content stream match; bounding boxes agree within 0.0001 pt (PDF embedding rounding); exact rendered RGB pixel match at 72 dpi, including embedded resources.",
+    "copied_sha256": "442af0a604c12e36375ef662d071960f05bbb152e67b0328d5ce4c341e238bc0"
+  }
+}

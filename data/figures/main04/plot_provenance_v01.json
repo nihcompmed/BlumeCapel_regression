@@ -1,0 +1,1086 @@
+{
+  "scope": "New six-panel revision at fixed realized K=4. Original Figure01, K4 v01, marker/error-bar v02 and manuscript unchanged.",
+  "command": [
+    "/opt/anaconda3/bin/python3",
+    "/Users/duanx3/Documents/VarGarrote/PRE261214/PREfigures/figure01_A1_A2_correlated_blocks/code/plot_Figure01_K4_markers_shaded_SEM_v03.py",
+    "--version",
+    "3"
+  ],
+  "script_sha256": "3e1633eac5790c4d4c649d4b6b31f19d4deb416e2d0b414f51ce7f60d4b09226",
+  "versioned_style_dependency": {
+    "path": "/Users/duanx3/Documents/VarGarrote/PRE261214/PREfigures/figure01_A1_A2_correlated_blocks/code/plot_Figure01_K1to9_solid_bright_colors_v04.py",
+    "sha256": "6b3b5a9db52b99e03f2f44cd4a53ee507a7dc3f1954ccb62234d4efe73976c17"
+  },
+  "inputs": [
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/PRE261214/PREfigures/figure01_A1_A2_correlated_blocks/inputs/A1A2_combined_8x5_Khard_validation_selected_v01_summary.csv",
+      "sha256": "f90c9a2ac1d857bda677b0bb5474e6bd29b50700ac7740f7b3b97408cc1ff2e9"
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/PRE261214/PREfigures/figure01_A1_A2_correlated_blocks/provenance/A1A2_combined_8x5_Khard_validation_selected_v01_provenance.json",
+      "sha256": "b4e5c14c7b4f812f9716d095276353575b0260147e8d32c99841405c425b1da7"
+    }
+  ],
+  "environment": {
+    "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 11:23:37) [Clang 14.0.6 ]",
+    "platform": "macOS-15.8.3-arm64-arm-64bit-Mach-O",
+    "matplotlib": "3.10.0",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3"
+  },
+  "fixed_realized_K": 4,
+  "training_sizes": [
+    10,
+    20,
+    30,
+    40,
+    50
+  ],
+  "axes_count": 6,
+  "curve_count": 30,
+  "size_inches": [
+    7.0,
+    5.0
+  ],
+  "size_mm": [
+    177.8,
+    127.0
+  ],
+  "png_dpi": 600,
+  "fonts_pt": {
+    "ticks": 9.0,
+    "axis_labels": 9.5,
+    "columns": 10.0,
+    "legend": 10.0,
+    "dataset": 11.0
+  },
+  "font_file": "/opt/anaconda3/lib/python3.13/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSans.ttf",
+  "font_file_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22",
+  "minimum_capital_or_numeral_height_mm": 2.3147734374999995,
+  "colors": {
+    "BC": "#1f77b4",
+    "VG": "#9467bd",
+    "Lasso": "#ff7f0e",
+    "MCP": "#2ca02c",
+    "SCAD": "#d62728"
+  },
+  "method_linestyle": "solid",
+  "markers": {
+    "BC": "o",
+    "VG": "s",
+    "Lasso": "^",
+    "MCP": "D",
+    "SCAD": "v"
+  },
+  "marker_size_pt": 3.6,
+  "marker_edge_width_pt": 0.35,
+  "marker_edge_color": "white",
+  "curve_linewidth_pt": 1.1,
+  "uncertainty_style": "shaded SEM bands",
+  "band_alpha": 0.18,
+  "band_edge": "none",
+  "band_interpolation": "piecewise linear",
+  "axis_limits": {
+    "A1b": {
+      "exact_recall": [
+        -0.02,
+        1.03
+      ],
+      "block_f1": [
+        0.45,
+        1.03
+      ],
+      "test_err": [
+        0.1,
+        1.03
+      ]
+    },
+    "A2": {
+      "exact_recall": [
+        -0.02,
+        0.5
+      ],
+      "block_f1": [
+        0.45,
+        1.03
+      ],
+      "test_err": [
+        0.4,
+        1.03
+      ]
+    }
+  },
+  "panels": [
+    {
+      "dataset": "A1b",
+      "metric": "exact_recall",
+      "label": "a",
+      "title": "Exact-support F1",
+      "ylim": [
+        -0.02,
+        1.03
+      ],
+      "xlim": [
+        8.0,
+        52.0
+      ],
+      "bounds_figure": [
+        0.085,
+        0.535,
+        0.2440217391304348,
+        0.255
+      ]
+    },
+    {
+      "dataset": "A1b",
+      "metric": "block_f1",
+      "label": "b",
+      "title": "Block-level F1",
+      "ylim": [
+        0.45,
+        1.03
+      ],
+      "xlim": [
+        8.0,
+        52.0
+      ],
+      "bounds_figure": [
+        0.41198913043478264,
+        0.535,
+        0.24402173913043473,
+        0.255
+      ]
+    },
+    {
+      "dataset": "A1b",
+      "metric": "test_err",
+      "label": "c",
+      "title": "Normalized RMSE",
+      "ylim": [
+        0.1,
+        1.03
+      ],
+      "xlim": [
+        8.0,
+        52.0
+      ],
+      "bounds_figure": [
+        0.7389782608695652,
+        0.535,
+        0.2440217391304348,
+        0.255
+      ]
+    },
+    {
+      "dataset": "A2",
+      "metric": "exact_recall",
+      "label": "d",
+      "title": "Exact-support F1",
+      "ylim": [
+        -0.02,
+        0.5
+      ],
+      "xlim": [
+        8.0,
+        52.0
+      ],
+      "bounds_figure": [
+        0.085,
+        0.09999999999999998,
+        0.2440217391304348,
+        0.255
+      ]
+    },
+    {
+      "dataset": "A2",
+      "metric": "block_f1",
+      "label": "e",
+      "title": "Block-level F1",
+      "ylim": [
+        0.45,
+        1.03
+      ],
+      "xlim": [
+        8.0,
+        52.0
+      ],
+      "bounds_figure": [
+        0.41198913043478264,
+        0.09999999999999998,
+        0.24402173913043473,
+        0.255
+      ]
+    },
+    {
+      "dataset": "A2",
+      "metric": "test_err",
+      "label": "f",
+      "title": "Normalized RMSE",
+      "ylim": [
+        0.4,
+        1.03
+      ],
+      "xlim": [
+        8.0,
+        52.0
+      ],
+      "bounds_figure": [
+        0.7389782608695652,
+        0.09999999999999998,
+        0.2440217391304348,
+        0.255
+      ]
+    }
+  ],
+  "main_text_items": [
+    {
+      "text": "10",
+      "size_pt": 9.0,
+      "bounds_px": [
+        89.02149209486166,
+        373.9166666666667,
+        112.77149209486166,
+        392.9166666666667
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "20",
+      "size_pt": 9.0,
+      "bounds_px": [
+        147.25395256916997,
+        373.9166666666667,
+        171.00395256916997,
+        392.9166666666667
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "30",
+      "size_pt": 9.0,
+      "bounds_px": [
+        205.48641304347828,
+        373.9166666666667,
+        229.23641304347828,
+        392.9166666666667
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "40",
+      "size_pt": 9.0,
+      "bounds_px": [
+        263.7188735177866,
+        373.9166666666667,
+        287.4688735177866,
+        392.9166666666667
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "50",
+      "size_pt": 9.0,
+      "bounds_px": [
+        321.95133399209493,
+        373.9166666666667,
+        345.70133399209493,
+        392.9166666666667
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "0.00",
+      "size_pt": 9.0,
+      "bounds_px": [
+        39.41666666666667,
+        393.39285714285717,
+        80.91666666666667,
+        412.39285714285717
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "0.25",
+      "size_pt": 9.0,
+      "bounds_px": [
+        39.41666666666667,
+        438.92857142857144,
+        80.91666666666667,
+        457.92857142857144
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "0.50",
+      "size_pt": 9.0,
+      "bounds_px": [
+        39.41666666666667,
+        484.4642857142857,
+        80.91666666666667,
+        503.4642857142857
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "0.75",
+      "size_pt": 9.0,
+      "bounds_px": [
+        39.41666666666667,
+        530.0,
+        80.91666666666667,
+        549.0
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "1.00",
+      "size_pt": 9.0,
+      "bounds_px": [
+        39.41666666666667,
+        575.5357142857143,
+        80.91666666666667,
+        594.5357142857143
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "Exact-support F1",
+      "size_pt": 10.0,
+      "bounds_px": [
+        128.79891304347828,
+        605.1666666666667,
+        305.92391304347825,
+        625.1666666666667
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "10",
+      "size_pt": 9.0,
+      "bounds_px": [
+        432.3600790513834,
+        373.9166666666667,
+        456.1100790513834,
+        392.9166666666667
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "20",
+      "size_pt": 9.0,
+      "bounds_px": [
+        490.59253952569173,
+        373.9166666666667,
+        514.3425395256918,
+        392.9166666666667
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "30",
+      "size_pt": 9.0,
+      "bounds_px": [
+        548.825,
+        373.9166666666667,
+        572.575,
+        392.9166666666667
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "40",
+      "size_pt": 9.0,
+      "bounds_px": [
+        607.0574604743083,
+        373.9166666666667,
+        630.8074604743083,
+        392.9166666666667
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "50",
+      "size_pt": 9.0,
+      "bounds_px": [
+        665.2899209486166,
+        373.9166666666667,
+        689.0399209486166,
+        392.9166666666667
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "0.50",
+      "size_pt": 9.0,
+      "bounds_px": [
+        382.7552536231885,
+        406.2370689655172,
+        424.2552536231885,
+        425.2370689655172
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "0.75",
+      "size_pt": 9.0,
+      "bounds_px": [
+        382.7552536231885,
+        488.67241379310343,
+        424.2552536231885,
+        507.67241379310343
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "1.00",
+      "size_pt": 9.0,
+      "bounds_px": [
+        382.7552536231885,
+        571.1077586206897,
+        424.2552536231885,
+        590.1077586206897
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "Block-level F1",
+      "size_pt": 10.0,
+      "bounds_px": [
+        488.07500000000005,
+        605.1666666666667,
+        633.325,
+        625.1666666666667
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "10",
+      "size_pt": 9.0,
+      "bounds_px": [
+        775.6986660079052,
+        373.9166666666667,
+        799.4486660079052,
+        392.9166666666667
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "20",
+      "size_pt": 9.0,
+      "bounds_px": [
+        833.9311264822135,
+        373.9166666666667,
+        857.6811264822135,
+        392.9166666666667
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "30",
+      "size_pt": 9.0,
+      "bounds_px": [
+        892.1635869565218,
+        373.9166666666667,
+        915.9135869565218,
+        392.9166666666667
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "40",
+      "size_pt": 9.0,
+      "bounds_px": [
+        950.3960474308301,
+        373.9166666666667,
+        974.1460474308301,
+        392.9166666666667
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "50",
+      "size_pt": 9.0,
+      "bounds_px": [
+        1008.6285079051385,
+        373.9166666666667,
+        1032.3785079051386,
+        392.9166666666667
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "0.2",
+      "size_pt": 9.0,
+      "bounds_px": [
+        737.9688405797101,
+        410.31451612903226,
+        767.5938405797101,
+        429.31451612903226
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "0.4",
+      "size_pt": 9.0,
+      "bounds_px": [
+        737.9688405797101,
+        451.44354838709677,
+        767.5938405797101,
+        470.44354838709677
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "0.6",
+      "size_pt": 9.0,
+      "bounds_px": [
+        737.9688405797101,
+        492.5725806451613,
+        767.5938405797101,
+        511.5725806451613
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "0.8",
+      "size_pt": 9.0,
+      "bounds_px": [
+        737.9688405797101,
+        533.7016129032259,
+        767.5938405797101,
+        552.7016129032259
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "1.0",
+      "size_pt": 9.0,
+      "bounds_px": [
+        737.9688405797101,
+        574.8306451612902,
+        767.5938405797101,
+        593.8306451612902
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "Normalized RMSE",
+      "size_pt": 10.0,
+      "bounds_px": [
+        812.4760869565218,
+        605.1666666666667,
+        995.6010869565218,
+        625.1666666666667
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "10",
+      "size_pt": 9.0,
+      "bounds_px": [
+        89.02149209486166,
+        47.66666666666666,
+        112.77149209486166,
+        66.66666666666666
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "20",
+      "size_pt": 9.0,
+      "bounds_px": [
+        147.25395256916997,
+        47.66666666666666,
+        171.00395256916997,
+        66.66666666666666
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "30",
+      "size_pt": 9.0,
+      "bounds_px": [
+        205.48641304347828,
+        47.66666666666666,
+        229.23641304347828,
+        66.66666666666666
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "40",
+      "size_pt": 9.0,
+      "bounds_px": [
+        263.7188735177866,
+        47.66666666666666,
+        287.4688735177866,
+        66.66666666666666
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "50",
+      "size_pt": 9.0,
+      "bounds_px": [
+        321.95133399209493,
+        47.66666666666666,
+        345.70133399209493,
+        66.66666666666666
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "0.00",
+      "size_pt": 9.0,
+      "bounds_px": [
+        39.41666666666667,
+        70.85576923076921,
+        80.91666666666667,
+        89.85576923076921
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "0.10",
+      "size_pt": 9.0,
+      "bounds_px": [
+        39.41666666666667,
+        107.63461538461536,
+        80.91666666666667,
+        126.63461538461536
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "0.20",
+      "size_pt": 9.0,
+      "bounds_px": [
+        39.41666666666667,
+        144.41346153846152,
+        80.91666666666667,
+        163.41346153846152
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "0.30",
+      "size_pt": 9.0,
+      "bounds_px": [
+        39.41666666666667,
+        181.19230769230765,
+        80.91666666666667,
+        200.19230769230765
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "0.40",
+      "size_pt": 9.0,
+      "bounds_px": [
+        39.41666666666667,
+        217.9711538461538,
+        80.91666666666667,
+        236.9711538461538
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "0.50",
+      "size_pt": 9.0,
+      "bounds_px": [
+        39.41666666666667,
+        254.74999999999994,
+        80.91666666666667,
+        273.74999999999994
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "Exact-support F1",
+      "size_pt": 10.0,
+      "bounds_px": [
+        128.79891304347828,
+        278.91666666666663,
+        305.92391304347825,
+        298.91666666666663
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "10",
+      "size_pt": 9.0,
+      "bounds_px": [
+        432.3600790513834,
+        47.66666666666666,
+        456.1100790513834,
+        66.66666666666666
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "20",
+      "size_pt": 9.0,
+      "bounds_px": [
+        490.59253952569173,
+        47.66666666666666,
+        514.3425395256918,
+        66.66666666666666
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "30",
+      "size_pt": 9.0,
+      "bounds_px": [
+        548.825,
+        47.66666666666666,
+        572.575,
+        66.66666666666666
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "40",
+      "size_pt": 9.0,
+      "bounds_px": [
+        607.0574604743083,
+        47.66666666666666,
+        630.8074604743083,
+        66.66666666666666
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "50",
+      "size_pt": 9.0,
+      "bounds_px": [
+        665.2899209486166,
+        47.66666666666666,
+        689.0399209486166,
+        66.66666666666666
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "0.50",
+      "size_pt": 9.0,
+      "bounds_px": [
+        382.7552536231885,
+        79.98706896551722,
+        424.2552536231885,
+        98.98706896551722
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "0.75",
+      "size_pt": 9.0,
+      "bounds_px": [
+        382.7552536231885,
+        162.42241379310343,
+        424.2552536231885,
+        181.42241379310343
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "1.00",
+      "size_pt": 9.0,
+      "bounds_px": [
+        382.7552536231885,
+        244.85775862068965,
+        424.2552536231885,
+        263.85775862068965
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "Block-level F1",
+      "size_pt": 10.0,
+      "bounds_px": [
+        488.07500000000005,
+        278.91666666666663,
+        633.325,
+        298.91666666666663
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "10",
+      "size_pt": 9.0,
+      "bounds_px": [
+        775.6986660079052,
+        47.66666666666666,
+        799.4486660079052,
+        66.66666666666666
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "20",
+      "size_pt": 9.0,
+      "bounds_px": [
+        833.9311264822135,
+        47.66666666666666,
+        857.6811264822135,
+        66.66666666666666
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "30",
+      "size_pt": 9.0,
+      "bounds_px": [
+        892.1635869565218,
+        47.66666666666666,
+        915.9135869565218,
+        66.66666666666666
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "40",
+      "size_pt": 9.0,
+      "bounds_px": [
+        950.3960474308301,
+        47.66666666666666,
+        974.1460474308301,
+        66.66666666666666
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "50",
+      "size_pt": 9.0,
+      "bounds_px": [
+        1008.6285079051385,
+        47.66666666666666,
+        1032.3785079051386,
+        66.66666666666666
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "0.4",
+      "size_pt": 9.0,
+      "bounds_px": [
+        737.9688405797101,
+        63.5,
+        767.5938405797101,
+        82.5
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "0.6",
+      "size_pt": 9.0,
+      "bounds_px": [
+        737.9688405797101,
+        124.21428571428572,
+        767.5938405797101,
+        143.21428571428572
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "0.8",
+      "size_pt": 9.0,
+      "bounds_px": [
+        737.9688405797101,
+        184.92857142857144,
+        767.5938405797101,
+        203.92857142857144
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "1.0",
+      "size_pt": 9.0,
+      "bounds_px": [
+        737.9688405797101,
+        245.6428571428571,
+        767.5938405797101,
+        264.6428571428571
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "Normalized RMSE",
+      "size_pt": 10.0,
+      "bounds_px": [
+        812.4760869565218,
+        278.91666666666663,
+        995.6010869565218,
+        298.91666666666663
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "Dataset A1",
+      "size_pt": 11.0,
+      "bounds_px": [
+        26.25,
+        644.75,
+        168.875,
+        667.75
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "(a)",
+      "size_pt": 11.0,
+      "bounds_px": [
+        70.35000000000001,
+        601.25,
+        106.72500000000001,
+        624.25
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "(b)",
+      "size_pt": 11.0,
+      "bounds_px": [
+        413.68858695652176,
+        601.25,
+        451.06358695652176,
+        624.25
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "(c)",
+      "size_pt": 11.0,
+      "bounds_px": [
+        757.0271739130434,
+        601.25,
+        791.6521739130434,
+        624.25
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "Dataset A2",
+      "size_pt": 11.0,
+      "bounds_px": [
+        26.25,
+        318.5,
+        168.875,
+        341.5
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "(d)",
+      "size_pt": 11.0,
+      "bounds_px": [
+        70.35000000000001,
+        275.0,
+        107.60000000000001,
+        298.0
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "(e)",
+      "size_pt": 11.0,
+      "bounds_px": [
+        413.68858695652176,
+        275.0,
+        450.31358695652176,
+        298.0
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "(f)",
+      "size_pt": 11.0,
+      "bounds_px": [
+        757.0271739130434,
+        275.0,
+        788.0271739130434,
+        298.0
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "Training size $M_{\\mathrm{tr}}$",
+      "size_pt": 9.5,
+      "bounds_px": [
+        485.8932189941406,
+        7.25,
+        648.1067810058594,
+        30.25
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "BC",
+      "size_pt": 10.0,
+      "bounds_px": [
+        323.2916666666666,
+        717.9166666666667,
+        351.6666666666666,
+        737.9166666666667
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "VG",
+      "size_pt": 10.0,
+      "bounds_px": [
+        428.74999999999994,
+        717.9166666666667,
+        458.99999999999994,
+        737.9166666666667
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "LASSO",
+      "size_pt": 10.0,
+      "bounds_px": [
+        536.0833333333333,
+        717.9166666666667,
+        604.8333333333333,
+        737.9166666666667
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "MCP",
+      "size_pt": 10.0,
+      "bounds_px": [
+        681.9166666666665,
+        717.9166666666667,
+        726.7916666666665,
+        737.9166666666667
+      ],
+      "outside_canvas": false
+    },
+    {
+      "text": "SCAD",
+      "size_pt": 10.0,
+      "bounds_px": [
+        803.8749999999999,
+        717.9166666666667,
+        861.7499999999999,
+        737.9166666666667
+      ],
+      "outside_canvas": false
+    }
+  ],
+  "text_overlaps": [],
+  "text_outside_canvas": [],
+  "exact_support_F1": "The archived exact_recall values are plotted as exact-support F1. With true and selected support size both four, exact recall, precision and F1 all equal TP/4 within every fitted model, including zero when TP=0. Recall and precision means and SEMs are identical in all 50 source rows. This is not the fraction of repeats with completely correct support.",
+  "uncertainty": "Shading spans archived mean +/- one SEM across each method's eligible repeats. Band boundaries connect the sampled training sizes with straight segments. No smoothing, confidence-interval conversion or restriction to common paired repeats.",
+  "selection": "Original validation-selected exact-K candidates, unchanged.",
+  "randomness": "None. No fitting, bootstrap, selection or averaging rerun.",
+  "insertion": "Insert at 177.8 mm width to preserve the designed typography.",
+  "accessibility_note": "Method identity is encoded by distinct marker shapes as well as color. All connecting lines remain solid. Coincident data may still overlap.",
+  "outputs": {
+    "pdf": "08d0056abba56f6c2bdf66e0f68a7f5a6ace373159d3bdbac22bdf28da72821f",
+    "png": "404fdc3be459b86cca6d646fe651527b80cf8744c5473e1329beac28935ccfb4"
+  },
+  "visual_review": "Pending PDF render inspection."
+}

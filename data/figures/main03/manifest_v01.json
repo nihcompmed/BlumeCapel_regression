@@ -1,0 +1,199 @@
+{
+  "number": 4,
+  "folder": "figure04_objective_ablations",
+  "title": "Objective-term ablations over gamma",
+  "manuscript_path": "plot/Figure06_newest.pdf",
+  "label": "fig:synthetic_ablation_gamma_mtr30",
+  "how_plotted": "The corrected script selects Task021 candidates within dataset, method, repeat and reported gamma by validation hard error followed by metadata-only ties. It recomputes means and standard errors over 20 repeats, draws the historical layout, applies the larger-label wrapper and corrects the second-ablation legend.",
+  "historical_invocation": "python figure_replots/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01/replot_Figure04_test_independent_legend_codex-edited_v01.py --output-dir NEW_OUTPUT_DIRECTORY",
+  "limitations": "Use the corrected entry script. The older drawing helper retains its historical selection routine and is included as a dependency, not as the current selection protocol. The 248.8 MB gamma_best.csv is external.",
+  "copies": [
+    {
+      "source": "figure_replots/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01/replot_Figure04_test_independent_legend_codex-edited_v01.py",
+      "copy": "figure04_objective_ablations/code/replot_Figure04_test_independent_legend_codex-edited_v01.py",
+      "role": "plotting source or dependency",
+      "bytes": 13571,
+      "sha256": "d01b232dacea707cbdd9c8488d450205f5d17a30d23ea6b267da8ab3086a7cc1"
+    },
+    {
+      "source": "plotfigures/plot_task021_ablation_Mtr30_gamma_sweep_polished_variants.py",
+      "copy": "figure04_objective_ablations/code/plot_task021_ablation_Mtr30_gamma_sweep_polished_variants.py",
+      "role": "plotting source or dependency",
+      "bytes": 15324,
+      "sha256": "543078f70872465488155dc06032f0deb18e8b6abacb65322b48c4aa6b5b4262"
+    },
+    {
+      "source": "figure_replots/main_text_larger_labels_261124_v01/replot_larger_labels.py",
+      "copy": "figure04_objective_ablations/code/replot_larger_labels.py",
+      "role": "plotting source or dependency",
+      "bytes": 12369,
+      "sha256": "11a9e9d1c02cbe8d58f2fdf0019b150cd78706883703ef48f7653fad398559a9"
+    },
+    {
+      "source": "figure_replots/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01_provenance.json",
+      "copy": "figure04_objective_ablations/provenance/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01_provenance.json",
+      "role": "historical provenance",
+      "bytes": 8401,
+      "sha256": "249540ff1af15c1b2d791f84e6e8b74f0c0de28e62ad8e5543debf49b4c1c8c3"
+    },
+    {
+      "source": "figure_replots/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01_README.txt",
+      "copy": "figure04_objective_ablations/provenance/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01_README.txt",
+      "role": "historical provenance",
+      "bytes": 1929,
+      "sha256": "42f3aac6c7aa96b9b18c37fc162ae5a5745c6084354f80a426255e3004890b30"
+    },
+    {
+      "source": "figure_replots/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01/Figure04_visual_verification_codex-edited_v01.json",
+      "copy": "figure04_objective_ablations/provenance/Figure04_visual_verification_codex-edited_v01.json",
+      "role": "historical provenance",
+      "bytes": 909,
+      "sha256": "7f5b2007ee3ff67b6d344df9e210cb59209967531c0e2eee640638ca5f4a900d"
+    },
+    {
+      "source": "figure_replots/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01.pdf",
+      "copy": "figure04_objective_ablations/reference/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01.pdf",
+      "role": "local plot asset matched by packaging audit",
+      "bytes": 48336,
+      "sha256": "048209c0e91f66d3afa9d622e0f2cceff3b532887402b2c0982869181942fb9d"
+    },
+    {
+      "source": "analysis/jocs_historical_consistency_audit_codex-edited_v01/gamma_M30_test_independent_selected_codex-edited_v01.csv",
+      "copy": "figure04_objective_ablations/inputs/gamma_M30_test_independent_selected_codex-edited_v01.csv",
+      "role": "plotting input",
+      "bytes": 4958692,
+      "sha256": "08c31204b6f9d65b383332bffb38f934147e822708aba8855e13bfceacf46df5"
+    },
+    {
+      "source": "analysis/jocs_historical_consistency_audit_codex-edited_v01/gamma_M30_test_independent_summary_codex-edited_v01.csv",
+      "copy": "figure04_objective_ablations/inputs/gamma_M30_test_independent_summary_codex-edited_v01.csv",
+      "role": "plotting input",
+      "bytes": 47148,
+      "sha256": "6deb4b839470a4d04c0ee94910de23435eb4b96f94b6ae8808ffb5234af2be0e"
+    },
+    {
+      "source": "plotfigures/output/task021_ablation_Mtr30_gamma_sweep_validation_best_polished_Khard_ticks_2_3_4_blockF1_ymin045_markerless_logx_summary_v02.csv",
+      "copy": "figure04_objective_ablations/inputs/task021_ablation_Mtr30_gamma_sweep_validation_best_polished_Khard_ticks_2_3_4_blockF1_ymin045_markerless_logx_summary_v02.csv",
+      "role": "plotting input",
+      "bytes": 47144,
+      "sha256": "57ff7e793833c061fc1afeec47518dbb71fff691a23d9f737468609e65198702"
+    },
+    {
+      "source": "figure_replots/main_text_larger_labels_261124_v01/Figure06_Gamma_sweep_ablation_comparison_larger_labels_v01.json",
+      "copy": "figure04_objective_ablations/inputs/Figure06_Gamma_sweep_ablation_comparison_larger_labels_v01.json",
+      "role": "plotting input",
+      "bytes": 64197,
+      "sha256": "52d5c4a9696820d769e553921a427313839c8a8ce4d57f7d27c326d5be3a8186"
+    },
+    {
+      "source": "figure_replots/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01_summary.csv",
+      "copy": "figure04_objective_ablations/inputs/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01_summary.csv",
+      "role": "plotting input",
+      "bytes": 47148,
+      "sha256": "6deb4b839470a4d04c0ee94910de23435eb4b96f94b6ae8808ffb5234af2be0e"
+    },
+    {
+      "source": "figure_replots/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01_selected_rows.csv",
+      "copy": "figure04_objective_ablations/inputs/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01_selected_rows.csv",
+      "role": "plotting input",
+      "bytes": 4958692,
+      "sha256": "08c31204b6f9d65b383332bffb38f934147e822708aba8855e13bfceacf46df5"
+    }
+  ],
+  "inputs": [
+    {
+      "source": "Biowulfmirror/bc_biowulftasks/bc260930_task021_a1a2_mechanism_diagnostics/results/analysis_production/gamma_best.csv",
+      "stage": "plotting",
+      "exists": true,
+      "historical_sha256": "c9cf6fe143c79b3529e0dd0c1798dca2cbcc31e0114790952e1bd801a57f85e8",
+      "bytes": 248784505,
+      "sha256": "c9cf6fe143c79b3529e0dd0c1798dca2cbcc31e0114790952e1bd801a57f85e8",
+      "historical_hash_matches": true,
+      "copy_status": "External existing input, over 25 MB."
+    },
+    {
+      "source": "analysis/jocs_historical_consistency_audit_codex-edited_v01/gamma_M30_test_independent_selected_codex-edited_v01.csv",
+      "stage": "plotting",
+      "exists": true,
+      "historical_sha256": "08c31204b6f9d65b383332bffb38f934147e822708aba8855e13bfceacf46df5",
+      "bytes": 4958692,
+      "sha256": "08c31204b6f9d65b383332bffb38f934147e822708aba8855e13bfceacf46df5",
+      "historical_hash_matches": true,
+      "copy": "figure04_objective_ablations/inputs/gamma_M30_test_independent_selected_codex-edited_v01.csv"
+    },
+    {
+      "source": "analysis/jocs_historical_consistency_audit_codex-edited_v01/gamma_M30_test_independent_summary_codex-edited_v01.csv",
+      "stage": "plotting",
+      "exists": true,
+      "historical_sha256": "6deb4b839470a4d04c0ee94910de23435eb4b96f94b6ae8808ffb5234af2be0e",
+      "bytes": 47148,
+      "sha256": "6deb4b839470a4d04c0ee94910de23435eb4b96f94b6ae8808ffb5234af2be0e",
+      "historical_hash_matches": true,
+      "copy": "figure04_objective_ablations/inputs/gamma_M30_test_independent_summary_codex-edited_v01.csv"
+    },
+    {
+      "source": "plotfigures/output/task021_ablation_Mtr30_gamma_sweep_validation_best_polished_Khard_ticks_2_3_4_blockF1_ymin045_markerless_logx_summary_v02.csv",
+      "stage": "plotting",
+      "exists": true,
+      "historical_sha256": "57ff7e793833c061fc1afeec47518dbb71fff691a23d9f737468609e65198702",
+      "bytes": 47144,
+      "sha256": "57ff7e793833c061fc1afeec47518dbb71fff691a23d9f737468609e65198702",
+      "historical_hash_matches": true,
+      "copy": "figure04_objective_ablations/inputs/task021_ablation_Mtr30_gamma_sweep_validation_best_polished_Khard_ticks_2_3_4_blockF1_ymin045_markerless_logx_summary_v02.csv"
+    },
+    {
+      "source": "figure_replots/main_text_larger_labels_261124_v01/Figure06_Gamma_sweep_ablation_comparison_larger_labels_v01.json",
+      "stage": "plotting",
+      "exists": true,
+      "historical_sha256": "52d5c4a9696820d769e553921a427313839c8a8ce4d57f7d27c326d5be3a8186",
+      "bytes": 64197,
+      "sha256": "52d5c4a9696820d769e553921a427313839c8a8ce4d57f7d27c326d5be3a8186",
+      "historical_hash_matches": true,
+      "copy": "figure04_objective_ablations/inputs/Figure06_Gamma_sweep_ablation_comparison_larger_labels_v01.json"
+    },
+    {
+      "source": "figure_replots/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01_summary.csv",
+      "stage": "plotting",
+      "exists": true,
+      "bytes": 47148,
+      "sha256": "6deb4b839470a4d04c0ee94910de23435eb4b96f94b6ae8808ffb5234af2be0e",
+      "copy": "figure04_objective_ablations/inputs/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01_summary.csv"
+    },
+    {
+      "source": "figure_replots/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01_selected_rows.csv",
+      "stage": "plotting",
+      "exists": true,
+      "bytes": 4958692,
+      "sha256": "08c31204b6f9d65b383332bffb38f934147e822708aba8855e13bfceacf46df5",
+      "copy": "figure04_objective_ablations/inputs/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01_selected_rows.csv"
+    }
+  ],
+  "code": [
+    "figure04_objective_ablations/code/replot_Figure04_test_independent_legend_codex-edited_v01.py",
+    "figure04_objective_ablations/code/plot_task021_ablation_Mtr30_gamma_sweep_polished_variants.py",
+    "figure04_objective_ablations/code/replot_larger_labels.py"
+  ],
+  "syntax_checks": [
+    {
+      "file": "figure04_objective_ablations/code/replot_Figure04_test_independent_legend_codex-edited_v01.py",
+      "valid": true
+    },
+    {
+      "file": "figure04_objective_ablations/code/plot_task021_ablation_Mtr30_gamma_sweep_polished_variants.py",
+      "valid": true
+    },
+    {
+      "file": "figure04_objective_ablations/code/replot_larger_labels.py",
+      "valid": true
+    }
+  ],
+  "source_status": "Standalone source scripts copied byte for byte.",
+  "figure_identity": {
+    "manuscript_path": "plot/Figure06_newest.pdf",
+    "local_source": "/Users/duanx3/Documents/VarGarrote/figure_replots/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01.pdf",
+    "source_sha256": "048209c0e91f66d3afa9d622e0f2cceff3b532887402b2c0982869181942fb9d",
+    "comparison_pdf": "/Users/duanx3/Documents/VarGarrote/NewestManuscript ForJoCS/JoCSmaintext.pdf",
+    "verification": "Exact PDF content stream match; bounding boxes agree within 0.0001 pt (PDF embedding rounding); exact rendered RGB pixel match at 72 dpi, including embedded resources.",
+    "copied_sha256": "048209c0e91f66d3afa9d622e0f2cceff3b532887402b2c0982869181942fb9d"
+  }
+}

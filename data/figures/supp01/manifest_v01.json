@@ -1,0 +1,209 @@
+{
+  "figure": "S1",
+  "pdf_page": 18,
+  "folder": "figureS01_Two_feature_objective_landscapes",
+  "title": "Two-feature objective landscapes",
+  "manuscript_path": "plot/Two_feature_objective_landscapes_restored_codex_v01.pdf",
+  "label": "fig:supp_toy_objective_landscapes",
+  "reference_sha256": "106558ef8b475bc1165787b4ffcc187061148d2d0602fee44003fb5c2cf6f755",
+  "historical_identical_assets": [
+    "newest manuscript/main_text_figures_larger_labels_261124_v01/Figure01_Two_feature_objective_landscapes_fonts_matched_Figure11_v01.pdf"
+  ],
+  "code_status": "copied_standalone_source",
+  "code": [
+    "figureS01_Two_feature_objective_landscapes/code/compute_toy_current_prior_landscapes.py",
+    "figureS01_Two_feature_objective_landscapes/code/plot_toy_current_prior_delta_sweep_landscapes.py",
+    "figureS01_Two_feature_objective_landscapes/code/replot_figures01_11_13_labels.py",
+    "figureS01_Two_feature_objective_landscapes/code/replot_larger_labels.py"
+  ],
+  "plotting_method": "The base plot reads six neutral-prior optimized grids and plots VG, exact BC, and BC mean-field rows. The typography wrapper selects historical Figure01, enlarges labels, fixes the export width, and checks unchanged scientific artist geometry.",
+  "historical_or_replay_command": "python figure_replots/main_text_larger_labels_261124_v01/replot_figures01_11_13_labels.py --figures 1 --output-dir NEW_OUTPUT_DIRECTORY",
+  "limitations": "The wrapper imports its companion replot_larger_labels.py and resolves the project root from its original location. Input hashes and the earlier typography audit are preserved.",
+  "imports": [
+    "PIL",
+    "__future__",
+    "argparse",
+    "concurrent",
+    "csv",
+    "dataclasses",
+    "gzip",
+    "hashlib",
+    "importlib",
+    "itertools",
+    "json",
+    "math",
+    "matplotlib",
+    "numpy",
+    "os",
+    "pandas",
+    "pathlib",
+    "platform",
+    "replot_larger_labels",
+    "scipy",
+    "sys",
+    "time",
+    "types",
+    "typing"
+  ],
+  "inputs": [
+    {
+      "source": "figure_audits/main3_current_prior_261116_v01/recomputed/grids/toy_current_prior_g0_pplus0p5.csv.gz",
+      "local_path": "figure_audits/main3_current_prior_261116_v01/recomputed/grids/toy_current_prior_g0_pplus0p5.csv.gz",
+      "exists": true,
+      "bytes": 293348,
+      "sha256": "c07fd59f398bf400ebd9ea7ecc8760e56c30b5bf4a3e3fe389f099c475dbd1b2",
+      "status": "copied",
+      "copy": "data/figures/supp01/toy_current_prior_g0_pplus0p5.csv.gz"
+    },
+    {
+      "source": "figure_audits/main3_current_prior_261116_v01/recomputed/grids/toy_current_prior_g10_pplus0p5.csv.gz",
+      "local_path": "figure_audits/main3_current_prior_261116_v01/recomputed/grids/toy_current_prior_g10_pplus0p5.csv.gz",
+      "exists": true,
+      "bytes": 292406,
+      "sha256": "2ad80fe07331c0d390b416bbee34bd81109afde0c214c6d11cce3b7d42da13db",
+      "status": "copied",
+      "copy": "data/figures/supp01/toy_current_prior_g10_pplus0p5.csv.gz"
+    },
+    {
+      "source": "figure_audits/main3_current_prior_261116_v01/recomputed/grids/toy_current_prior_g5_pplus0p5.csv.gz",
+      "local_path": "figure_audits/main3_current_prior_261116_v01/recomputed/grids/toy_current_prior_g5_pplus0p5.csv.gz",
+      "exists": true,
+      "bytes": 294142,
+      "sha256": "7ad1e7927c169030fab301ab668ac50a45849065fd17b800681cee76a991708e",
+      "status": "copied",
+      "copy": "data/figures/supp01/toy_current_prior_g5_pplus0p5.csv.gz"
+    },
+    {
+      "source": "figure_audits/main3_current_prior_261116_v01/recomputed/grids/toy_current_prior_gm20_pplus0p5.csv.gz",
+      "local_path": "figure_audits/main3_current_prior_261116_v01/recomputed/grids/toy_current_prior_gm20_pplus0p5.csv.gz",
+      "exists": true,
+      "bytes": 285746,
+      "sha256": "22a2582e0a28e82edd61f0a05d1a0c0514cf12d8e59ca0044c067e937a81239d",
+      "status": "copied",
+      "copy": "data/figures/supp01/toy_current_prior_gm20_pplus0p5.csv.gz"
+    },
+    {
+      "source": "figure_audits/main3_current_prior_261116_v01/recomputed/grids/toy_current_prior_gm5_pplus0p5.csv.gz",
+      "local_path": "figure_audits/main3_current_prior_261116_v01/recomputed/grids/toy_current_prior_gm5_pplus0p5.csv.gz",
+      "exists": true,
+      "bytes": 292431,
+      "sha256": "d05d6d0978f5be944ef2fedc7c41e32b7968fe10756c1ac798161c1ac0948b31",
+      "status": "copied",
+      "copy": "data/figures/supp01/toy_current_prior_gm5_pplus0p5.csv.gz"
+    },
+    {
+      "source": "figure_audits/main3_current_prior_261116_v01/recomputed/grids/toy_current_prior_ln2_pplus0p5.csv.gz",
+      "local_path": "figure_audits/main3_current_prior_261116_v01/recomputed/grids/toy_current_prior_ln2_pplus0p5.csv.gz",
+      "exists": true,
+      "bytes": 293481,
+      "sha256": "fed582ba039cf8544a7f17112b260a400d43989ad667a5c9c2379f8788e059a8",
+      "status": "copied",
+      "copy": "data/figures/supp01/toy_current_prior_ln2_pplus0p5.csv.gz"
+    },
+    {
+      "source": "figure_audits/main3_current_prior_261116_v01/recomputed/toy_current_prior_landscapes_manifest.json",
+      "local_path": "figure_audits/main3_current_prior_261116_v01/recomputed/toy_current_prior_landscapes_manifest.json",
+      "exists": true,
+      "bytes": 10368,
+      "sha256": "54924674d018c187f41d442200da310855687d5d70ed1acf393b002fb606b94c",
+      "status": "copied",
+      "copy": "data/figures/supp01/toy_current_prior_landscapes_manifest.json"
+    }
+  ],
+  "copies": [
+    {
+      "source": "NewestManuscript ForJoCS/supp_assets_codex_261208_v01/Two_feature_objective_landscapes_restored_codex_v01.pdf",
+      "copy": "data/figures/supp01/Two_feature_objective_landscapes_restored_codex_v01.pdf",
+      "role": "unchanged manuscript artwork",
+      "sha256": "106558ef8b475bc1165787b4ffcc187061148d2d0602fee44003fb5c2cf6f755",
+      "bytes": 1423495
+    },
+    {
+      "source": "figure_replots/main_text_larger_labels_261124_v01/replot_figures01_11_13_labels.py",
+      "copy": "figures/_helpers/supp01_replot_figures01_11_13_labels.py",
+      "role": "unchanged original plotting source or dependency",
+      "sha256": "3c242aabdf8f50ff174cae1cc638bc49c3a409fae7f40d7c92a00ebab7ca245e",
+      "bytes": 11851
+    },
+    {
+      "source": "figure_replots/main_text_larger_labels_261124_v01/replot_larger_labels.py",
+      "copy": "figures/_helpers/supp01_replot_larger_labels.py",
+      "role": "unchanged original plotting source or dependency",
+      "sha256": "11a9e9d1c02cbe8d58f2fdf0019b150cd78706883703ef48f7653fad398559a9",
+      "bytes": 12369
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/scripts/plot_toy_current_prior_delta_sweep_landscapes.py",
+      "copy": "figures/_helpers/supp01_plot_toy_current_prior_delta_sweep_landscapes.py",
+      "role": "unchanged original plotting source or dependency",
+      "sha256": "a555e307a23a9f5b06cb69ff35705b95e1d5ecd0d328a0453a446ea601fbd907",
+      "bytes": 14580
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/scripts/compute_toy_current_prior_landscapes.py",
+      "copy": "figures/_helpers/supp01_compute_toy_current_prior_landscapes.py",
+      "role": "unchanged original plotting source or dependency",
+      "sha256": "6946eb74191903f5e80d5dac59255ba2fa813b15e66b72625117da8351d6a9d1",
+      "bytes": 32008
+    },
+    {
+      "source": "figure_replots/main_text_larger_labels_261124_v01/Figure01_Two_feature_objective_landscapes_fonts_matched_Figure11_v01_audit.json",
+      "copy": "data/figures/supp01/Figure01_Two_feature_objective_landscapes_fonts_matched_Figure11_v01_audit.json",
+      "role": "historical provenance",
+      "sha256": "0180d0e473fb6df43f1fd2373625f1a359d90cfc5e519de1a98526707ee20779",
+      "bytes": 258812
+    },
+    {
+      "source": "figure_audits/main3_current_prior_261116_v01/recomputed/grids/toy_current_prior_g0_pplus0p5.csv.gz",
+      "copy": "data/figures/supp01/toy_current_prior_g0_pplus0p5.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "c07fd59f398bf400ebd9ea7ecc8760e56c30b5bf4a3e3fe389f099c475dbd1b2",
+      "bytes": 293348
+    },
+    {
+      "source": "figure_audits/main3_current_prior_261116_v01/recomputed/grids/toy_current_prior_g10_pplus0p5.csv.gz",
+      "copy": "data/figures/supp01/toy_current_prior_g10_pplus0p5.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "2ad80fe07331c0d390b416bbee34bd81109afde0c214c6d11cce3b7d42da13db",
+      "bytes": 292406
+    },
+    {
+      "source": "figure_audits/main3_current_prior_261116_v01/recomputed/grids/toy_current_prior_g5_pplus0p5.csv.gz",
+      "copy": "data/figures/supp01/toy_current_prior_g5_pplus0p5.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "7ad1e7927c169030fab301ab668ac50a45849065fd17b800681cee76a991708e",
+      "bytes": 294142
+    },
+    {
+      "source": "figure_audits/main3_current_prior_261116_v01/recomputed/grids/toy_current_prior_gm20_pplus0p5.csv.gz",
+      "copy": "data/figures/supp01/toy_current_prior_gm20_pplus0p5.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "22a2582e0a28e82edd61f0a05d1a0c0514cf12d8e59ca0044c067e937a81239d",
+      "bytes": 285746
+    },
+    {
+      "source": "figure_audits/main3_current_prior_261116_v01/recomputed/grids/toy_current_prior_gm5_pplus0p5.csv.gz",
+      "copy": "data/figures/supp01/toy_current_prior_gm5_pplus0p5.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "d05d6d0978f5be944ef2fedc7c41e32b7968fe10756c1ac798161c1ac0948b31",
+      "bytes": 292431
+    },
+    {
+      "source": "figure_audits/main3_current_prior_261116_v01/recomputed/grids/toy_current_prior_ln2_pplus0p5.csv.gz",
+      "copy": "data/figures/supp01/toy_current_prior_ln2_pplus0p5.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "fed582ba039cf8544a7f17112b260a400d43989ad667a5c9c2379f8788e059a8",
+      "bytes": 293481
+    },
+    {
+      "source": "figure_audits/main3_current_prior_261116_v01/recomputed/toy_current_prior_landscapes_manifest.json",
+      "copy": "data/figures/supp01/toy_current_prior_landscapes_manifest.json",
+      "role": "input or archived plot summary",
+      "sha256": "54924674d018c187f41d442200da310855687d5d70ed1acf393b002fb606b94c",
+      "bytes": 10368
+    }
+  ],
+  "recovery": null,
+  "plotting_executed": false,
+  "scientific_validation_claimed": false
+}

@@ -1,0 +1,428 @@
+{
+  "command": [
+    "/opt/anaconda3/bin/python3",
+    "/Users/duanx3/Documents/VarGarrote/PRE261214/PREfigures/figure03_A2_activity_concentration/code/prepare_A2_activity_plot_inputs_v01.py"
+  ],
+  "script_sha256": "f5c45cfe7fda98c227810ec7b77d6784684cd84ff2537743f117dbe9108307cc",
+  "environment": {
+    "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 11:23:37) [Clang 14.0.6 ]",
+    "platform": "macOS-15.8.3-arm64-arm-64bit-Mach-O",
+    "pandas": "2.2.3",
+    "numpy": "2.1.3"
+  },
+  "source": "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/bc_biowulftasks/bc260930_task021_a1a2_mechanism_diagnostics/results/analysis_all_coordinate_mpq_A2_M30_allgamma/A2_M30_bc_full_allgamma_all_coordinate_mpq.csv.gz",
+  "source_sha256": "ef2c9cd00120b3db2810458e8ceae4e55c96ede687d4ca4ee7ca91f4077e5f21",
+  "historical_provenance": "/Users/duanx3/Documents/VarGarrote/PRE261214/PREfigures/figure03_A2_activity_concentration/provenance/Figure05_A2_activity_and_coefficient_concentration_larger_labels_v01.json",
+  "historical_provenance_sha256": "c4f4727ed26cc8ef829d1e0f22ac4d6d98b0f17d8e292b817343f029d0810095",
+  "output": "/Users/duanx3/Documents/VarGarrote/PRE261214/PREfigures/figure03_A2_activity_concentration/inputs/A2_M30_six_fields_coordinates_v01.npz",
+  "output_sha256": "b2303e4d2b6a211d5bc29dba7f37f1d79e9314af364442b96f512830ef281aee",
+  "rows": 720000,
+  "groups": [
+    {
+      "key": "gamma_0_wrong_block",
+      "gamma_bc_old": 1.0,
+      "category": "wrong_block",
+      "shape": [
+        24000,
+        2
+      ],
+      "sha256": "75f7572780aac92a196700e9e2c5ec95ad98a7feb636f6af971e42f16a598ec8"
+    },
+    {
+      "key": "gamma_0_correct_block_substitute",
+      "gamma_bc_old": 1.0,
+      "category": "correct_block_substitute",
+      "shape": [
+        95200,
+        2
+      ],
+      "sha256": "05dd358f6e7d9516a8f061538ca3770b551b609c3b3aa462ef03563ef02f98be"
+    },
+    {
+      "key": "gamma_0_true_feature",
+      "gamma_bc_old": 1.0,
+      "category": "true_feature",
+      "shape": [
+        800,
+        2
+      ],
+      "sha256": "c6b37b121aa703f4d350e422e46d11d4eae91e8f2a0ad1e5def8e4f2751c2019"
+    },
+    {
+      "key": "gamma_1_wrong_block",
+      "gamma_bc_old": 3.0,
+      "category": "wrong_block",
+      "shape": [
+        24000,
+        2
+      ],
+      "sha256": "5fb4515fc33a4d089816ba35cb3a8319eefbcc71982af218eaa936af0fd37e49"
+    },
+    {
+      "key": "gamma_1_correct_block_substitute",
+      "gamma_bc_old": 3.0,
+      "category": "correct_block_substitute",
+      "shape": [
+        95200,
+        2
+      ],
+      "sha256": "c99d607f83836ad63a8904d7b4305e53d70342bae74a16772195f84a2471bbf0"
+    },
+    {
+      "key": "gamma_1_true_feature",
+      "gamma_bc_old": 3.0,
+      "category": "true_feature",
+      "shape": [
+        800,
+        2
+      ],
+      "sha256": "0bf2a8233307b93a6b8bac109a19dac692a132bcf84dfe1e6debe21e95f61a80"
+    },
+    {
+      "key": "gamma_2_wrong_block",
+      "gamma_bc_old": 5.5,
+      "category": "wrong_block",
+      "shape": [
+        24000,
+        2
+      ],
+      "sha256": "3beb57db21416f9d1d004499765d3fd77cc9667812405024684da45dd58eae48"
+    },
+    {
+      "key": "gamma_2_correct_block_substitute",
+      "gamma_bc_old": 5.5,
+      "category": "correct_block_substitute",
+      "shape": [
+        95200,
+        2
+      ],
+      "sha256": "717cbde7c5b801ebd378e9cd077457020a601be91800698f32dc10f09c1bc163"
+    },
+    {
+      "key": "gamma_2_true_feature",
+      "gamma_bc_old": 5.5,
+      "category": "true_feature",
+      "shape": [
+        800,
+        2
+      ],
+      "sha256": "47f644f953f6ccb5dc61dfbf7e5613ce872ef2877796bdd88f866102268daab4"
+    },
+    {
+      "key": "gamma_3_wrong_block",
+      "gamma_bc_old": 6.0,
+      "category": "wrong_block",
+      "shape": [
+        24000,
+        2
+      ],
+      "sha256": "c6047bd844af2313c18230ce3f7e6c66ee317ce27579becdfbb84a69158c642f"
+    },
+    {
+      "key": "gamma_3_correct_block_substitute",
+      "gamma_bc_old": 6.0,
+      "category": "correct_block_substitute",
+      "shape": [
+        95200,
+        2
+      ],
+      "sha256": "bcae9525c649e02edcd4759db91b127c76aa410436c82feeb0e734a0d6ee6411"
+    },
+    {
+      "key": "gamma_3_true_feature",
+      "gamma_bc_old": 6.0,
+      "category": "true_feature",
+      "shape": [
+        800,
+        2
+      ],
+      "sha256": "076115494fdd6effc942cb04c0b754191f2581198aff16484d05f49f4afaeb29"
+    },
+    {
+      "key": "gamma_4_wrong_block",
+      "gamma_bc_old": 9.0,
+      "category": "wrong_block",
+      "shape": [
+        24000,
+        2
+      ],
+      "sha256": "85ca199a1d21285ba84148f6aa4b47d977530d30c591993cf4d04c8fd5884c1e"
+    },
+    {
+      "key": "gamma_4_correct_block_substitute",
+      "gamma_bc_old": 9.0,
+      "category": "correct_block_substitute",
+      "shape": [
+        95200,
+        2
+      ],
+      "sha256": "906ee0bcc4c9710d543c86a912c534ba7eefe2923648427889d086b0dfccae0f"
+    },
+    {
+      "key": "gamma_4_true_feature",
+      "gamma_bc_old": 9.0,
+      "category": "true_feature",
+      "shape": [
+        800,
+        2
+      ],
+      "sha256": "b6a616bef521e3e169c8d823e90f40410f2231be0bbdeb606f11e5cb68de7c97"
+    },
+    {
+      "key": "gamma_5_wrong_block",
+      "gamma_bc_old": 15.0,
+      "category": "wrong_block",
+      "shape": [
+        24000,
+        2
+      ],
+      "sha256": "997e988fa0d3944669538a4d48084d627106ba90136cbc00cd7932994bd2eb62"
+    },
+    {
+      "key": "gamma_5_correct_block_substitute",
+      "gamma_bc_old": 15.0,
+      "category": "correct_block_substitute",
+      "shape": [
+        95200,
+        2
+      ],
+      "sha256": "f41075bb06d0d19f3b60d5aa4ab5298822bb90b43777f2a7e4cdded36e3d5c7f"
+    },
+    {
+      "key": "gamma_5_true_feature",
+      "gamma_bc_old": 15.0,
+      "category": "true_feature",
+      "shape": [
+        800,
+        2
+      ],
+      "sha256": "4fb243a7d241c2030db61a59215bf99cd00f853a72f95076eeecb288a9c1a86b"
+    }
+  ],
+  "states_by_field": [
+    {
+      "gamma_bc_old": 1.0,
+      "states": 200,
+      "repeats": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "path_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        "backward",
+        "forward"
+      ]
+    },
+    {
+      "gamma_bc_old": 3.0,
+      "states": 200,
+      "repeats": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "path_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        "backward",
+        "forward"
+      ]
+    },
+    {
+      "gamma_bc_old": 5.5,
+      "states": 200,
+      "repeats": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "path_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        "backward",
+        "forward"
+      ]
+    },
+    {
+      "gamma_bc_old": 6.0,
+      "states": 200,
+      "repeats": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "path_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        "backward",
+        "forward"
+      ]
+    },
+    {
+      "gamma_bc_old": 9.0,
+      "states": 200,
+      "repeats": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "path_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        "backward",
+        "forward"
+      ]
+    },
+    {
+      "gamma_bc_old": 15.0,
+      "states": 200,
+      "repeats": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "path_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        "backward",
+        "forward"
+      ]
+    }
+  ],
+  "historical_coordinate_offsets_match": true,
+  "scope": "Exact subset extraction preserving source order. No sampling, fitting, selection, averaging or jitter."
+}

@@ -1,0 +1,183 @@
+{
+  "current_main_figure": 4,
+  "historical_asset_number": 6,
+  "command": "/opt/anaconda3/bin/python /Users/duanx3/Documents/VarGarrote/figure_replots/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01/replot_Figure04_test_independent_legend_codex-edited_v01.py",
+  "working_directory": "/Users/duanx3/Documents/VarGarrote",
+  "environment": {
+    "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 11:23:37) [Clang 14.0.6 ]",
+    "executable": "/opt/anaconda3/bin/python",
+    "platform": "macOS-15.8.3-arm64-arm-64bit-Mach-O",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0",
+    "backend": "Agg"
+  },
+  "script": {
+    "path": "/Users/duanx3/Documents/VarGarrote/figure_replots/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01/replot_Figure04_test_independent_legend_codex-edited_v01.py",
+    "sha256": "d01b232dacea707cbdd9c8488d450205f5d17a30d23ea6b267da8ab3086a7cc1"
+  },
+  "inputs": [
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/plotfigures/plot_task021_ablation_Mtr30_gamma_sweep_polished_variants.py",
+      "sha256": "543078f70872465488155dc06032f0deb18e8b6abacb65322b48c4aa6b5b4262"
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/figure_replots/main_text_larger_labels_261124_v01/replot_larger_labels.py",
+      "sha256": "11a9e9d1c02cbe8d58f2fdf0019b150cd78706883703ef48f7653fad398559a9"
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/bc_biowulftasks/bc260930_task021_a1a2_mechanism_diagnostics/results/analysis_production/gamma_best.csv",
+      "sha256": "c9cf6fe143c79b3529e0dd0c1798dca2cbcc31e0114790952e1bd801a57f85e8"
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/analysis/jocs_historical_consistency_audit_codex-edited_v01/gamma_M30_test_independent_selected_codex-edited_v01.csv",
+      "sha256": "08c31204b6f9d65b383332bffb38f934147e822708aba8855e13bfceacf46df5"
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/analysis/jocs_historical_consistency_audit_codex-edited_v01/gamma_M30_test_independent_summary_codex-edited_v01.csv",
+      "sha256": "6deb4b839470a4d04c0ee94910de23435eb4b96f94b6ae8808ffb5234af2be0e"
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/plotfigures/output/task021_ablation_Mtr30_gamma_sweep_validation_best_polished_Khard_ticks_2_3_4_blockF1_ymin045_markerless_logx_summary_v02.csv",
+      "sha256": "57ff7e793833c061fc1afeec47518dbb71fff691a23d9f737468609e65198702"
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/figure_replots/main_text_larger_labels_261124_v01/Figure06_Gamma_sweep_ablation_comparison_larger_labels_v01.json",
+      "sha256": "52d5c4a9696820d769e553921a427313839c8a8ce4d57f7d27c326d5be3a8186"
+    }
+  ],
+  "selection": {
+    "M": 30,
+    "group_keys": [
+      "dataset",
+      "method",
+      "repeat",
+      "gamma_reported"
+    ],
+    "ordering": [
+      "val_hard_err",
+      "path_seed",
+      "direction",
+      "gamma_order_index",
+      "checkpoint_index"
+    ],
+    "direction_order": [
+      "backward",
+      "forward"
+    ],
+    "rounding_tolerance": null,
+    "candidates": 44800,
+    "selected": 4480,
+    "summary_points": 224,
+    "repeats_per_point": 20,
+    "gamma_values": 28,
+    "uncertainty": "sample standard deviation / sqrt(20)",
+    "new_fits": 0
+  },
+  "labels": [
+    "BC",
+    "BC no sign entropy",
+    "BC no sign entropy + VG variance",
+    "VG"
+  ],
+  "checks": {
+    "selected_state_identities_match_audit": true,
+    "test_error_permutation_does_not_change_selection": true,
+    "negative_control_rng_seed": 20261207,
+    "audit_summary_max_abs_differences": {
+      "n": 0.0,
+      "test_hard_err_mean": 5.551115123125783e-17,
+      "test_hard_err_sem": 9.71445146547012e-17,
+      "exact_f1_mean": 9.020562075079397e-17,
+      "exact_f1_sem": 9.80118763926896e-17,
+      "block_f1_mean": 1.1102230246251565e-16,
+      "block_f1_sem": 9.71445146547012e-17,
+      "K_mean": 0.0,
+      "K_sem": 2.220446049250313e-16,
+      "weighted_sign_uncertainty_mean": 1.1102230246251565e-16,
+      "weighted_sign_uncertainty_sem": 9.93129189996722e-17
+    },
+    "historical_summary_max_abs_differences": {
+      "n": 0.0,
+      "test_hard_err_mean": 5.551115123125783e-17,
+      "test_hard_err_sem": 9.71445146547012e-17,
+      "exact_f1_mean": 9.020562075079397e-17,
+      "exact_f1_sem": 9.80118763926896e-17,
+      "block_f1_mean": 1.1102230246251565e-16,
+      "block_f1_sem": 9.71445146547012e-17,
+      "K_mean": 0.0,
+      "K_sem": 2.220446049250313e-16,
+      "weighted_sign_uncertainty_mean": 1.1102230246251565e-16,
+      "weighted_sign_uncertainty_sem": 9.93129189996722e-17
+    },
+    "changed_state_count": 10,
+    "changed_states_by_method": {
+      "bc_full": 1,
+      "bc_vg_variance": 3,
+      "vg": 6
+    },
+    "maximum_absolute_changes_vs_historical_summary": {
+      "n": 0.0,
+      "test_hard_err_mean": 6.854534151390368e-08,
+      "test_hard_err_sem": 2.923051439784885e-09,
+      "exact_f1_mean": 0.0,
+      "exact_f1_sem": 0.0,
+      "block_f1_mean": 0.0,
+      "block_f1_sem": 0.0,
+      "K_mean": 0.0,
+      "K_sem": 0.0,
+      "weighted_sign_uncertainty_mean": 0.0009554205172089825,
+      "weighted_sign_uncertainty_sem": 0.00016609298661795363
+    },
+    "plotted_curves_match_corrected_summary": true,
+    "legend_inside_figure": true,
+    "historical_sources_unchanged": true
+  },
+  "png_pixels": [
+    7521,
+    3241
+  ],
+  "limitations": [
+    "Correction conditions on the retained upstream gamma_best table.",
+    "Full original four-method checkpoint arrays are not locally recovered.",
+    "Supplementary Figure S3 is a separate unresolved selection route."
+  ],
+  "outputs": [
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/figure_replots/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01.pdf",
+      "sha256": "048209c0e91f66d3afa9d622e0f2cceff3b532887402b2c0982869181942fb9d"
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/figure_replots/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01.png",
+      "sha256": "e8608dcc41d8be4fc2193027a4e53639fac7b492892265a2cf2c0cb8a62c3c7f"
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/figure_replots/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01_preview.png",
+      "sha256": "76b901a05d3e9fea6768366ac6a215e10ff9ec65a6c3241192c798a9cbfbb75f"
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/figure_replots/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01_selected_rows.csv",
+      "sha256": "08c31204b6f9d65b383332bffb38f934147e822708aba8855e13bfceacf46df5"
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/figure_replots/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01_summary.csv",
+      "sha256": "6deb4b839470a4d04c0ee94910de23435eb4b96f94b6ae8808ffb5234af2be0e"
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/figure_replots/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01_changed_states.csv",
+      "sha256": "85cc74cc9ad0d88fd44e20ba76f3881378261be229f8d73fb6c81cb81f5ac0ea"
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/figure_replots/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01_README.txt",
+      "sha256": "42f3aac6c7aa96b9b18c37fc162ae5a5745c6084354f80a426255e3004890b30"
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/figure_replots/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01/historical_plot_source_snapshot_codex-edited_v01.txt",
+      "sha256": "543078f70872465488155dc06032f0deb18e8b6abacb65322b48c4aa6b5b4262"
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/figure_replots/Figure04_gamma_ablation_test_independent_legend_codex-edited_v01/historical_typography_source_snapshot_codex-edited_v01.txt",
+      "sha256": "11a9e9d1c02cbe8d58f2fdf0019b150cd78706883703ef48f7653fad398559a9"
+    }
+  ]
+}

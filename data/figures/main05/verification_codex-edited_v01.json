@@ -1,0 +1,58 @@
+{
+  "all_original_input_hashes_unchanged": true,
+  "bootstrap_unit": "data repeat, with BC/VG and all conditions carried together",
+  "bootstrap_weight_direct_resampling_check": true,
+  "figure05_gamma_input": {
+    "finite_metrics": true,
+    "gamma_mapping_check": true,
+    "groups": 560,
+    "records_per_repeat_method": 280,
+    "rows": 156800,
+    "support_count_and_F1_checks": true,
+    "unique_candidate_keys": true
+  },
+  "figure05_path_input": {
+    "finite_metrics": true,
+    "gamma_mapping_check": true,
+    "groups": 560,
+    "records_per_repeat_method": 10,
+    "rows": 5600,
+    "support_count_and_F1_checks": true,
+    "unique_candidate_keys": true
+  },
+  "figure05_path_winners_recovered_from_gamma_winners": true,
+  "figure05_selection": {
+    "groups_with_exact_minimum_ties": 4,
+    "independent_winner_reconstruction": true,
+    "min_validation_verified": true,
+    "row_shuffle_invariant": true,
+    "selected_rows": 560,
+    "test_and_truth_perturbation_invariant": true
+  },
+  "figure06_exactK4_selection": {
+    "groups_with_exact_minimum_ties": 8,
+    "independent_winner_reconstruction": true,
+    "min_validation_verified": true,
+    "row_shuffle_invariant": true,
+    "selected_rows": 197,
+    "test_and_truth_perturbation_invariant": true
+  },
+  "figure06_gamma_input": {
+    "finite_metrics": true,
+    "gamma_mapping_check": true,
+    "groups": 200,
+    "records_per_repeat_method": 280,
+    "rows": 56000,
+    "support_count_and_F1_checks": true,
+    "unique_candidate_keys": true
+  },
+  "figure06_gamma_selection": {
+    "groups_with_exact_minimum_ties": 83,
+    "independent_winner_reconstruction": true,
+    "min_validation_verified": true,
+    "row_shuffle_invariant": true,
+    "selected_rows": 5600,
+    "test_and_truth_perturbation_invariant": true
+  },
+  "manuscript_and_historical_figures_unchanged": true
+}

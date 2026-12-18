@@ -1,0 +1,278 @@
+{
+  "number": 6,
+  "folder": "figure06_high_correlation_noise_sweep",
+  "title": "High-correlation noise sweep",
+  "manuscript_path": "plot/Figure06_noise_sweep_repeat_newest.pdf",
+  "label": "fig:synthetic_noise_sweep_performance",
+  "how_plotted": "The shared v01 analysis selects validation-best exact-K=4 candidates for the top row and validation-best candidates at matched gamma below, pairing by data repeat. It uses 20,000 percentile bootstrap resamples and seed 2026120806. The v02 script removes two repeat-count annotations without changing the scientific artists. The PRE packaging script subsequently extracted the embedded PDF form and resources to preserve the earlier rendered appearance.",
+  "historical_invocation": "python figure_replots/Figures05_06_repeat_selected_codex-edited_v01/replot_figure06_no_repeat_count_labels_codex-edited_v02.py",
+  "limitations": "PREmaintext.tex names Figure06_noise_sweep_repeat_newest.pdf, but that alias is absent in the local PRE packages. The package uses Figure06_noise_sweep_repeat_newest_recovered_from_JoCS_pdf_v01.pdf. The packaging audit reports matching drawing streams but different rendered resources for the local v02 candidate. Both artifacts are preserved here. The recovery utility is archival evidence and should not be rerun against the existing package. Exact visual reproduction from the plotting script is not certified.",
+  "copies": [
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/replot_figure06_no_repeat_count_labels_codex-edited_v02.py",
+      "copy": "figure06_high_correlation_noise_sweep/code/replot_figure06_no_repeat_count_labels_codex-edited_v02.py",
+      "role": "plotting source or dependency",
+      "bytes": 4909,
+      "sha256": "f1742917a11ed2706154ee1230095081cdf535df46b36e0f2a2718c1c237efb8"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/replot_figures05_06_repeat_selected_codex-edited_v01.py",
+      "copy": "figure06_high_correlation_noise_sweep/code/replot_figures05_06_repeat_selected_codex-edited_v01.py",
+      "role": "plotting source or dependency",
+      "bytes": 32279,
+      "sha256": "cd374137e8aae7d7a75d7e1c3502add335c61a31c71b5dffec77d396e14f8c91"
+    },
+    {
+      "source": "PRE261214/JoCS_format_only_v01/provenance/collect_figures.py",
+      "copy": "figure06_high_correlation_noise_sweep/code/collect_figures.py",
+      "role": "plotting source or dependency",
+      "bytes": 5802,
+      "sha256": "4bb236d280742e04ca97af667f79d9251d817386cf2f3c39b91dc64413a814b5"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v02/provenance_no_repeat_count_labels_codex-edited_v02.json",
+      "copy": "figure06_high_correlation_noise_sweep/provenance/provenance_no_repeat_count_labels_codex-edited_v02.json",
+      "role": "historical provenance",
+      "bytes": 2546,
+      "sha256": "c6c33fd4caa8603c4032f2d84cef622f8fbcac18228812416742f611fd7a6464"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/provenance_codex-edited_v01.json",
+      "copy": "figure06_high_correlation_noise_sweep/provenance/provenance_codex-edited_v01.json",
+      "role": "historical provenance",
+      "bytes": 11963,
+      "sha256": "ac8fa1be2d41279e047974826b72181e5c6df9983942f78d6ea48ca15ab18ad4"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/verification_codex-edited_v01.json",
+      "copy": "figure06_high_correlation_noise_sweep/provenance/verification_codex-edited_v01.json",
+      "role": "historical provenance",
+      "bytes": 1852,
+      "sha256": "d3ae47836388be7bc9184f2a049006dd57e02e9b595783ab3d1ba59d38f10bdf"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/README_codex-edited_v01.txt",
+      "copy": "figure06_high_correlation_noise_sweep/provenance/README_codex-edited_v01.txt",
+      "role": "historical provenance",
+      "bytes": 8149,
+      "sha256": "b8138597a63d823333d3f9f78adb1f555c1f4a8709f97d45acff3fe7682edb60"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/requirements_codex-edited_v01.txt",
+      "copy": "figure06_high_correlation_noise_sweep/provenance/requirements_codex-edited_v01.txt",
+      "role": "historical provenance",
+      "bytes": 46,
+      "sha256": "abfb0cf9d6d906aeef196da361bf35246bbe7f31f2c61b06e627f65ead0951ad"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v02/Figure06_noise_sweep_repeat_selected_no_repeat_count_labels_codex-edited_v02.pdf",
+      "copy": "figure06_high_correlation_noise_sweep/reference/Figure06_noise_sweep_repeat_selected_no_repeat_count_labels_codex-edited_v02.pdf",
+      "role": "local plot asset matched by packaging audit",
+      "bytes": 72080,
+      "sha256": "a05219856b3f620c7616596ead79abd7353e60a86c7fbbeb15eb63704a3aa41c"
+    },
+    {
+      "source": "PRE261214/PRE_single_column_v02/plot/Figure06_noise_sweep_repeat_newest_recovered_from_JoCS_pdf_v01.pdf",
+      "copy": "figure06_high_correlation_noise_sweep/reference/Figure06_noise_sweep_repeat_newest_recovered_from_JoCS_pdf_v01.pdf",
+      "role": "PRE packaged embedded-art recovery",
+      "bytes": 72160,
+      "sha256": "eef934649194759effbe6c6288c48ec8b7e667de27c171df1fcc1c5567d8fd9c"
+    },
+    {
+      "source": "plotfigures/output/task024_highrho_noise_sweep_exactK4_M30_summary_v01.csv",
+      "copy": "figure06_high_correlation_noise_sweep/inputs/task024_highrho_noise_sweep_exactK4_M30_summary_v01.csv",
+      "role": "upstream selection input",
+      "bytes": 3394,
+      "sha256": "e3bcddda8544bfbe456e0f2c1f4422edc519e62210833bd4269439f26e7ce515"
+    },
+    {
+      "source": "plotfigures/output/task024_highrho_noise_sweep_gamma_matched_M30_summary_v01.csv",
+      "copy": "figure06_high_correlation_noise_sweep/inputs/task024_highrho_noise_sweep_gamma_matched_M30_summary_v01.csv",
+      "role": "upstream selection input",
+      "bytes": 32026,
+      "sha256": "f03780e350bf4960ff2b1e6c5b3e5e147d343db480b73049b6db4772cd5d040a"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/figure06_exactK4_coverage_codex-edited_v01.csv",
+      "copy": "figure06_high_correlation_noise_sweep/inputs/figure06_exactK4_coverage_codex-edited_v01.csv",
+      "role": "plotting input",
+      "bytes": 441,
+      "sha256": "9a308645d2f3a3557cee1bad10fa1421978764fe354931737233635f323312eb"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/figure06_exactK4_paired_repeats_codex-edited_v01.csv",
+      "copy": "figure06_high_correlation_noise_sweep/inputs/figure06_exactK4_paired_repeats_codex-edited_v01.csv",
+      "role": "plotting input",
+      "bytes": 25336,
+      "sha256": "1c82f047ad814a59781275273857829c6c2619d31a4daacf957e7f32297e420e"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/figure06_exactK4_selected_records_codex-edited_v01.csv",
+      "copy": "figure06_high_correlation_noise_sweep/inputs/figure06_exactK4_selected_records_codex-edited_v01.csv",
+      "role": "plotting input",
+      "bytes": 215273,
+      "sha256": "fdf6884392b855010417c2b8f303f951d74cde545a964c37a644493125b2bc0e"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/figure06_exactK4_summary_codex-edited_v01.csv",
+      "copy": "figure06_high_correlation_noise_sweep/inputs/figure06_exactK4_summary_codex-edited_v01.csv",
+      "role": "plotting input",
+      "bytes": 6931,
+      "sha256": "764070ba81b805e2104c73f510e7fcef43e4b5cdd2829f07e48e5e04ccf0f8b2"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/figure06_gamma_coverage_codex-edited_v01.csv",
+      "copy": "figure06_high_correlation_noise_sweep/inputs/figure06_gamma_coverage_codex-edited_v01.csv",
+      "role": "plotting input",
+      "bytes": 10403,
+      "sha256": "69cf926826ddb3d05557d7d77eeb86b29df001beee2efff10411d98d1f7ed0be"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/figure06_gamma_paired_repeats_codex-edited_v01.csv",
+      "copy": "figure06_high_correlation_noise_sweep/inputs/figure06_gamma_paired_repeats_codex-edited_v01.csv",
+      "role": "plotting input",
+      "bytes": 846326,
+      "sha256": "a344571e4bc299040dbd157a2acc95b61b710c8094991041d637f6c5f366131f"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/figure06_gamma_selected_records_codex-edited_v01.csv",
+      "copy": "figure06_high_correlation_noise_sweep/inputs/figure06_gamma_selected_records_codex-edited_v01.csv",
+      "role": "plotting input",
+      "bytes": 6264102,
+      "sha256": "360d6160f3f54c968289a166671477ce25067e481df826c7258fcadedd39a4f5"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/figure06_gamma_summary_codex-edited_v01.csv",
+      "copy": "figure06_high_correlation_noise_sweep/inputs/figure06_gamma_summary_codex-edited_v01.csv",
+      "role": "plotting input",
+      "bytes": 179535,
+      "sha256": "88cfb7685489de645245828961458fd9949f302339a7849bcd2d15a3b389c49c"
+    }
+  ],
+  "inputs": [
+    {
+      "source": "Biowulfmirror/bc_biowulftasks/bc261008_task024_highrho_noise_sweep/results/analysis_production_M30/gamma_best.csv",
+      "stage": "upstream selection",
+      "exists": true,
+      "historical_sha256": "9ddf0dd316ae1305fe179c256115f811785b0c726d8e20ff327c3a5f7baf3c1c",
+      "bytes": 60709480,
+      "sha256": "9ddf0dd316ae1305fe179c256115f811785b0c726d8e20ff327c3a5f7baf3c1c",
+      "historical_hash_matches": true,
+      "copy_status": "External existing input, over 25 MB."
+    },
+    {
+      "source": "plotfigures/output/task024_highrho_noise_sweep_exactK4_M30_summary_v01.csv",
+      "stage": "upstream selection",
+      "exists": true,
+      "historical_sha256": "e3bcddda8544bfbe456e0f2c1f4422edc519e62210833bd4269439f26e7ce515",
+      "bytes": 3394,
+      "sha256": "e3bcddda8544bfbe456e0f2c1f4422edc519e62210833bd4269439f26e7ce515",
+      "historical_hash_matches": true,
+      "copy": "figure06_high_correlation_noise_sweep/inputs/task024_highrho_noise_sweep_exactK4_M30_summary_v01.csv"
+    },
+    {
+      "source": "plotfigures/output/task024_highrho_noise_sweep_gamma_matched_M30_summary_v01.csv",
+      "stage": "upstream selection",
+      "exists": true,
+      "historical_sha256": "f03780e350bf4960ff2b1e6c5b3e5e147d343db480b73049b6db4772cd5d040a",
+      "bytes": 32026,
+      "sha256": "f03780e350bf4960ff2b1e6c5b3e5e147d343db480b73049b6db4772cd5d040a",
+      "historical_hash_matches": true,
+      "copy": "figure06_high_correlation_noise_sweep/inputs/task024_highrho_noise_sweep_gamma_matched_M30_summary_v01.csv"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/figure06_exactK4_coverage_codex-edited_v01.csv",
+      "stage": "plotting",
+      "exists": true,
+      "bytes": 441,
+      "sha256": "9a308645d2f3a3557cee1bad10fa1421978764fe354931737233635f323312eb",
+      "copy": "figure06_high_correlation_noise_sweep/inputs/figure06_exactK4_coverage_codex-edited_v01.csv"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/figure06_exactK4_paired_repeats_codex-edited_v01.csv",
+      "stage": "plotting",
+      "exists": true,
+      "bytes": 25336,
+      "sha256": "1c82f047ad814a59781275273857829c6c2619d31a4daacf957e7f32297e420e",
+      "copy": "figure06_high_correlation_noise_sweep/inputs/figure06_exactK4_paired_repeats_codex-edited_v01.csv"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/figure06_exactK4_selected_records_codex-edited_v01.csv",
+      "stage": "plotting",
+      "exists": true,
+      "bytes": 215273,
+      "sha256": "fdf6884392b855010417c2b8f303f951d74cde545a964c37a644493125b2bc0e",
+      "copy": "figure06_high_correlation_noise_sweep/inputs/figure06_exactK4_selected_records_codex-edited_v01.csv"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/figure06_exactK4_summary_codex-edited_v01.csv",
+      "stage": "plotting",
+      "exists": true,
+      "bytes": 6931,
+      "sha256": "764070ba81b805e2104c73f510e7fcef43e4b5cdd2829f07e48e5e04ccf0f8b2",
+      "copy": "figure06_high_correlation_noise_sweep/inputs/figure06_exactK4_summary_codex-edited_v01.csv"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/figure06_gamma_coverage_codex-edited_v01.csv",
+      "stage": "plotting",
+      "exists": true,
+      "bytes": 10403,
+      "sha256": "69cf926826ddb3d05557d7d77eeb86b29df001beee2efff10411d98d1f7ed0be",
+      "copy": "figure06_high_correlation_noise_sweep/inputs/figure06_gamma_coverage_codex-edited_v01.csv"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/figure06_gamma_paired_repeats_codex-edited_v01.csv",
+      "stage": "plotting",
+      "exists": true,
+      "bytes": 846326,
+      "sha256": "a344571e4bc299040dbd157a2acc95b61b710c8094991041d637f6c5f366131f",
+      "copy": "figure06_high_correlation_noise_sweep/inputs/figure06_gamma_paired_repeats_codex-edited_v01.csv"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/figure06_gamma_selected_records_codex-edited_v01.csv",
+      "stage": "plotting",
+      "exists": true,
+      "bytes": 6264102,
+      "sha256": "360d6160f3f54c968289a166671477ce25067e481df826c7258fcadedd39a4f5",
+      "copy": "figure06_high_correlation_noise_sweep/inputs/figure06_gamma_selected_records_codex-edited_v01.csv"
+    },
+    {
+      "source": "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v01/figure06_gamma_summary_codex-edited_v01.csv",
+      "stage": "plotting",
+      "exists": true,
+      "bytes": 179535,
+      "sha256": "88cfb7685489de645245828961458fd9949f302339a7849bcd2d15a3b389c49c",
+      "copy": "figure06_high_correlation_noise_sweep/inputs/figure06_gamma_summary_codex-edited_v01.csv"
+    }
+  ],
+  "code": [
+    "figure06_high_correlation_noise_sweep/code/replot_figure06_no_repeat_count_labels_codex-edited_v02.py",
+    "figure06_high_correlation_noise_sweep/code/replot_figures05_06_repeat_selected_codex-edited_v01.py",
+    "figure06_high_correlation_noise_sweep/code/collect_figures.py"
+  ],
+  "syntax_checks": [
+    {
+      "file": "figure06_high_correlation_noise_sweep/code/replot_figure06_no_repeat_count_labels_codex-edited_v02.py",
+      "valid": true
+    },
+    {
+      "file": "figure06_high_correlation_noise_sweep/code/replot_figures05_06_repeat_selected_codex-edited_v01.py",
+      "valid": true
+    },
+    {
+      "file": "figure06_high_correlation_noise_sweep/code/collect_figures.py",
+      "valid": true
+    }
+  ],
+  "source_status": "Standalone source scripts copied byte for byte.",
+  "figure_identity": {
+    "manuscript_path": "plot/Figure06_noise_sweep_repeat_newest.pdf",
+    "local_source": "/Users/duanx3/Documents/VarGarrote/figure_replots/Figures05_06_repeat_selected_codex-edited_v01/results_v02/Figure06_noise_sweep_repeat_selected_no_repeat_count_labels_codex-edited_v02.pdf",
+    "source_sha256": "a05219856b3f620c7616596ead79abd7353e60a86c7fbbeb15eb63704a3aa41c",
+    "comparison_pdf": "/Users/duanx3/Documents/VarGarrote/NewestManuscript ForJoCS/JoCSmaintext.pdf",
+    "local_candidate_rejected": "Content stream matches but rendered resource output differs. Use original embedded figure with its original resources instead.",
+    "recovered_path": "plot/Figure06_noise_sweep_repeat_newest_recovered_from_JoCS_pdf_v01.pdf",
+    "verification": "Original embedded PDF Form XObject and its resources extracted directly without rasterization, replotting, or content edits.",
+    "copied_sha256": "eef934649194759effbe6c6288c48ec8b7e667de27c171df1fcc1c5567d8fd9c"
+  }
+}

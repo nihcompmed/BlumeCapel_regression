@@ -1,0 +1,29 @@
+{
+  "status": "VERIFIED_EXPORT",
+  "files": [
+    {
+      "source": "/Users/duanx3/Documents/VarGarrote/PRE261214/PREfigures/figure09_KF49_sign_priors/replot_PRE_style_v01/Figure08_KF49_sign_priors_PRE_v01.pdf",
+      "delivery": "/Users/duanx3/Documents/VarGarrote/PRE261214/PREfigures/Figure08_KF49_sign_priors_PRE_v01.pdf",
+      "sha256": "15bedd55618a7cb56cc8aa087752ce7c4ec5b8f04864bd7f25364f3b0ea3a764"
+    },
+    {
+      "source": "/Users/duanx3/Documents/VarGarrote/PRE261214/PREfigures/figure09_KF49_sign_priors/replot_PRE_style_v01/Figure08_KF49_sign_priors_PRE_v01.png",
+      "delivery": "/Users/duanx3/Documents/VarGarrote/PRE261214/PREfigures/Figure08_KF49_sign_priors_PRE_v01.png",
+      "sha256": "3eca897bbb834637eedf3be23b164f8781013a5751f5dbc2ef2b9c690b099e2b"
+    }
+  ],
+  "verification": "/Users/duanx3/Documents/VarGarrote/PRE261214/PREfigures/figure09_KF49_sign_priors/replot_PRE_style_v01/verification_v01.json",
+  "caption_draft": "/Users/duanx3/Documents/VarGarrote/PRE261214/PREfigures/figure09_KF49_sign_priors/replot_PRE_style_v01/caption_draft_v01.tex",
+  "visual_review": {
+    "status": "PASS",
+    "render": "/Users/duanx3/Documents/VarGarrote/PRE261214/PREfigures/figure09_KF49_sign_priors/replot_PRE_style_v01/pdf_preview_v01.png",
+    "sha256": "71d844acc47539ece505dbf57b0a2d585973ccc7bcbb2ac30efe6e9dbd13251d",
+    "checks": [
+      "Labels and legends legible",
+      "No overlapping or clipped text",
+      "Insets and markers visually inspected after PDF rendering"
+    ]
+  },
+  "manuscript_modified": false,
+  "existing_exports_preserved": true
+}

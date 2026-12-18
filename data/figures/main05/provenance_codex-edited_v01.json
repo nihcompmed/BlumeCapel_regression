@@ -1,0 +1,95 @@
+{
+  "bootstrap_resamples": 20000,
+  "bootstrap_seeds": {
+    "figure05": 2026120805,
+    "figure06": 2026120806
+  },
+  "command": [
+    "figure_replots/Figures05_06_repeat_selected_codex-edited_v01/replot_figures05_06_repeat_selected_codex-edited_v01.py",
+    "--version",
+    "1"
+  ],
+  "convergence_scope": "No fits were rerun; no new optimizer-convergence guarantee is claimed.",
+  "created_utc": "2026-12-08T05:52:22.785465+00:00",
+  "exactK4_scope": "Only per-gamma validation winners in gamma_best.csv are available. Filtering these at K=4 is not exhaustive selection over all K=4 optimization checkpoints.",
+  "executable": "/opt/anaconda3/bin/python",
+  "intervals": "pointwise 95% percentile whole-data-repeat bootstrap; eligibility travels with repeat ID",
+  "matplotlib": "3.10.0",
+  "numpy": "2.1.3",
+  "numpy_configuration": "Build Dependencies:\n  blas:\n    detection method: pkgconfig\n    found: true\n    include directory: /opt/anaconda3/include\n    lib directory: /opt/anaconda3/lib\n    name: openblas\n    openblas configuration: USE_64BITINT= DYNAMIC_ARCH=1 DYNAMIC_OLDER= NO_CBLAS=\n      NO_LAPACK=0 NO_LAPACKE= NO_AFFINITY=1 USE_OPENMP=0 VORTEX MAX_THREADS=128\n    pc file directory: /opt/anaconda3/lib/pkgconfig\n    version: 0.3.21\n  lapack:\n    detection method: pkgconfig\n    found: true\n    include directory: /opt/anaconda3/include\n    lib directory: /opt/anaconda3/lib\n    name: openblas\n    openblas configuration: USE_64BITINT= DYNAMIC_ARCH=1 DYNAMIC_OLDER= NO_CBLAS=\n      NO_LAPACK=0 NO_LAPACKE= NO_AFFINITY=1 USE_OPENMP=0 VORTEX MAX_THREADS=128\n    pc file directory: /opt/anaconda3/lib/pkgconfig\n    version: 0.3.21\nCompilers:\n  c:\n    args: -ftree-vectorize, -fPIC, -fPIE, -fstack-protector-strong, -O2, -pipe, -isystem,\n      /opt/anaconda3/include, -fdebug-prefix-map=/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_falv04vejw/croot/numpy_and_numpy_base_1730835597469/work=/usr/local/src/conda/numpy-base-2.1.3,\n      -fdebug-prefix-map=/opt/anaconda3=/usr/local/src/conda-prefix, -D_FORTIFY_SOURCE=2,\n      -isystem, /opt/anaconda3/include, -mmacosx-version-min=11.1\n    commands: arm64-apple-darwin20.0.0-clang\n    linker: ld64\n    linker args: -Wl,-pie, -Wl,-headerpad_max_install_names, -Wl,-dead_strip_dylibs,\n      -Wl,-rpath,/opt/anaconda3/lib, -L/opt/anaconda3/lib, -ftree-vectorize, -fPIC,\n      -fPIE, -fstack-protector-strong, -O2, -pipe, -isystem, /opt/anaconda3/include,\n      -fdebug-prefix-map=/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_falv04vejw/croot/numpy_and_numpy_base_1730835597469/work=/usr/local/src/conda/numpy-base-2.1.3,\n      -fdebug-prefix-map=/opt/anaconda3=/usr/local/src/conda-prefix, -D_FORTIFY_SOURCE=2,\n      -isystem, /opt/anaconda3/include, -mmacosx-version-min=11.1\n    name: clang\n    version: 14.0.6\n  c++:\n    args: -ftree-vectorize, -fPIC, -fPIE, -fstack-protector-strong, -O2, -pipe, -stdlib=libc++,\n      -fvisibility-inlines-hidden, -fmessage-length=0, -isystem, /opt/anaconda3/include,\n      -fdebug-prefix-map=/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_falv04vejw/croot/numpy_and_numpy_base_1730835597469/work=/usr/local/src/conda/numpy-base-2.1.3,\n      -fdebug-prefix-map=/opt/anaconda3=/usr/local/src/conda-prefix, -D_FORTIFY_SOURCE=2,\n      -isystem, /opt/anaconda3/include, -mmacosx-version-min=11.1\n    commands: arm64-apple-darwin20.0.0-clang++\n    linker: ld64\n    linker args: -Wl,-pie, -Wl,-headerpad_max_install_names, -Wl,-dead_strip_dylibs,\n      -Wl,-rpath,/opt/anaconda3/lib, -L/opt/anaconda3/lib, -ftree-vectorize, -fPIC,\n      -fPIE, -fstack-protector-strong, -O2, -pipe, -stdlib=libc++, -fvisibility-inlines-hidden,\n      -fmessage-length=0, -isystem, /opt/anaconda3/include, -fdebug-prefix-map=/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_falv04vejw/croot/numpy_and_numpy_base_1730835597469/work=/usr/local/src/conda/numpy-base-2.1.3,\n      -fdebug-prefix-map=/opt/anaconda3=/usr/local/src/conda-prefix, -D_FORTIFY_SOURCE=2,\n      -isystem, /opt/anaconda3/include, -mmacosx-version-min=11.1\n    name: clang\n    version: 14.0.6\n  cython:\n    commands: cython\n    linker: cython\n    name: cython\n    version: 3.0.11\nMachine Information:\n  build:\n    cpu: aarch64\n    endian: little\n    family: aarch64\n    system: darwin\n  host:\n    cpu: aarch64\n    endian: little\n    family: aarch64\n    system: darwin\nPython Information:\n  path: /opt/anaconda3/bin/python\n  version: '3.13'\nSIMD Extensions:\n  baseline:\n  - NEON\n  - NEON_FP16\n  - NEON_VFPV4\n  - ASIMD\n  found:\n  - ASIMDHP\n  not found:\n  - ASIMDFHM\n\n",
+  "original_hashes": {
+    "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/bc_biowulftasks/bc261002_task022_rho_sweep_a1a2_mechanism/config/production_M40_20reps_5seeds.json": "4304187312b3e9a963698a2dd4f291e2e96f0e3b44f6f3abbbd131ebd2573d31",
+    "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/bc_biowulftasks/bc261002_task022_rho_sweep_a1a2_mechanism/results/analysis_production_M40/gamma_best.csv": "1b24e44f95412a608b9547e5235519f5d85976c6a982ff24e8df2cce881914f0",
+    "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/bc_biowulftasks/bc261002_task022_rho_sweep_a1a2_mechanism/results/analysis_production_M40/path_best.csv": "82db5f01e46036a2790caa6d16191ed59201f9286f71f2ee7b7bf0705d4791b1",
+    "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/bc_biowulftasks/bc261002_task022_rho_sweep_a1a2_mechanism/results/analysis_production_M40/task022_validation_selected_summary_by_rho.csv": "3a5e0c615d3463067f7330ee5989d43d8244b23074f54c350b163ffc571caf2e",
+    "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/bc_biowulftasks/bc261002_task022_rho_sweep_a1a2_mechanism/scripts/aggregate_results.py": "c1abac302225931fdff3db605b8dbfc1ac0ff5784f0d654ba0d7512f7b4a04be",
+    "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/bc_biowulftasks/bc261002_task022_rho_sweep_a1a2_mechanism/scripts/make_task022_data.py": "be21dba48c94a5ff86df7d753b813e62c1934c4e475a773727e4ce3491665680",
+    "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/bc_biowulftasks/bc261002_task022_rho_sweep_a1a2_mechanism/scripts/run_path.py": "2b57913398e817390bf475449a0400f340a6f124a657915d8893b845cc3f0880",
+    "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/bc_biowulftasks/bc261002_task022_rho_sweep_a1a2_mechanism/tables/task022_data_metadata.json": "4602c907a10983e758f759a7b216472a233970530117cc19c7e34750dbd5af58",
+    "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/bc_biowulftasks/bc261008_task024_highrho_noise_sweep/config/production_M30_20reps_5seeds.json": "77bf248119f673a6361ca3d320a1dceb1cb2481a1e0152180385d862030bf76f",
+    "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/bc_biowulftasks/bc261008_task024_highrho_noise_sweep/results/analysis_production_M30/gamma_best.csv": "9ddf0dd316ae1305fe179c256115f811785b0c726d8e20ff327c3a5f7baf3c1c",
+    "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/bc_biowulftasks/bc261008_task024_highrho_noise_sweep/scripts/aggregate_results.py": "d64f748eb6dca3dc74d7ae50d695625e4bdf076b216c79f1b77a8c8007b78518",
+    "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/bc_biowulftasks/bc261008_task024_highrho_noise_sweep/scripts/make_task024_data.py": "61783123b937c5ad2cdc41546db49b8079614a733dc025bd60c06ba2263716ac",
+    "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/bc_biowulftasks/bc261008_task024_highrho_noise_sweep/scripts/run_path.py": "5bebdc96fd259dd716592c733aba1ce5f45d71c0613900920a3eb480e6edb31d",
+    "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/bc_biowulftasks/bc261008_task024_highrho_noise_sweep/tables/task024_data_metadata.json": "0580c80fed950619981a4a854bbb0d0d03d57e2d79f4120c60a859ac606ce647",
+    "/Users/duanx3/Documents/VarGarrote/figure_replots/Figures05_06_repeat_selected_codex-edited_v01/replot_figures05_06_repeat_selected_codex-edited_v01.py": "cd374137e8aae7d7a75d7e1c3502add335c61a31c71b5dffec77d396e14f8c91",
+    "/Users/duanx3/Documents/VarGarrote/plotfigures/output/task024_highrho_noise_sweep_exactK4_M30_summary_v01.csv": "e3bcddda8544bfbe456e0f2c1f4422edc519e62210833bd4269439f26e7ce515",
+    "/Users/duanx3/Documents/VarGarrote/plotfigures/output/task024_highrho_noise_sweep_gamma_matched_M30_summary_v01.csv": "f03780e350bf4960ff2b1e6c5b3e5e147d343db480b73049b6db4772cd5d040a"
+  },
+  "pandas": "2.2.3",
+  "platform": "macOS-15.8.3-arm64-arm-64bit-Mach-O",
+  "protected_hashes": {
+    "/Users/duanx3/Documents/VarGarrote/NewestManuscript ForJoCS/JoCSmaintext.pdf": "05fb2dfe21298c3d1bc9cf57a74d4d7212e534cc44a53d51aae9b9334171cbfd",
+    "/Users/duanx3/Documents/VarGarrote/NewestManuscript ForJoCS/JoCSmaintext.tex": "86ba9fd75e3317a9837c2e5660645ceccdc558a7e3a9aa66e5942f571a7ef666",
+    "/Users/duanx3/Documents/VarGarrote/NewestManuscript ForJoCS/JoCSsupp.tex": "36247213087fc75f76def8731781599ab62f76f6dad575db317b162a3c810ce4",
+    "/Users/duanx3/Documents/VarGarrote/NewestManuscript ForJoCS/main_supp_crossref.tex": "537be9028dc575ec6843aabbc23ae89fc821382c403b02724cffc51d7aa42da1",
+    "/Users/duanx3/Documents/VarGarrote/newest manuscript/main_text_figures_larger_labels_261124_v01/Figure08_High_correlation_noise_sweep_larger_labels_v01.pdf": "29b48d9c9460a3dcfa1ea6e9e0685dea68ea9f541b2f227cde350d082a9e9da8",
+    "/Users/duanx3/Documents/VarGarrote/newest manuscript/main_text_figures_renamed_261124_v01/Figure07_Correlation_sweep_performance.png": "cd2548810e11ab4f3652f418206d3c2979312b01b7c8c388aa0836fbd72cb94b"
+  },
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 11:23:37) [Clang 14.0.6 ]",
+  "selection_order": [
+    "val_hard_err",
+    "path_seed",
+    "direction",
+    "checkpoint_index",
+    "stem"
+  ],
+  "sources": {
+    "figure05_gamma_best_verification": {
+      "bytes": 169725707,
+      "original": "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/bc_biowulftasks/bc261002_task022_rho_sweep_a1a2_mechanism/results/analysis_production_M40/gamma_best.csv",
+      "sha256": "1b24e44f95412a608b9547e5235519f5d85976c6a982ff24e8df2cce881914f0",
+      "snapshot": "input_snapshots/figure05_gamma_best_verification.csv.gz"
+    },
+    "figure05_old_summary": {
+      "bytes": 9790,
+      "original": "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/bc_biowulftasks/bc261002_task022_rho_sweep_a1a2_mechanism/results/analysis_production_M40/task022_validation_selected_summary_by_rho.csv",
+      "sha256": "3a5e0c615d3463067f7330ee5989d43d8244b23074f54c350b163ffc571caf2e",
+      "snapshot": "input_snapshots/figure05_old_summary.csv.gz"
+    },
+    "figure05_path_best": {
+      "bytes": 6053540,
+      "original": "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/bc_biowulftasks/bc261002_task022_rho_sweep_a1a2_mechanism/results/analysis_production_M40/path_best.csv",
+      "sha256": "82db5f01e46036a2790caa6d16191ed59201f9286f71f2ee7b7bf0705d4791b1",
+      "snapshot": "input_snapshots/figure05_path_best.csv.gz"
+    },
+    "figure06_gamma_best": {
+      "bytes": 60709480,
+      "original": "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/bc_biowulftasks/bc261008_task024_highrho_noise_sweep/results/analysis_production_M30/gamma_best.csv",
+      "sha256": "9ddf0dd316ae1305fe179c256115f811785b0c726d8e20ff327c3a5f7baf3c1c",
+      "snapshot": "input_snapshots/figure06_gamma_best.csv.gz"
+    },
+    "figure06_old_exact_summary": {
+      "bytes": 3394,
+      "original": "/Users/duanx3/Documents/VarGarrote/plotfigures/output/task024_highrho_noise_sweep_exactK4_M30_summary_v01.csv",
+      "sha256": "e3bcddda8544bfbe456e0f2c1f4422edc519e62210833bd4269439f26e7ce515",
+      "snapshot": "input_snapshots/figure06_old_exact_summary.csv.gz"
+    },
+    "figure06_old_gamma_summary": {
+      "bytes": 32026,
+      "original": "/Users/duanx3/Documents/VarGarrote/plotfigures/output/task024_highrho_noise_sweep_gamma_matched_M30_summary_v01.csv",
+      "sha256": "f03780e350bf4960ff2b1e6c5b3e5e147d343db480b73049b6db4772cd5d040a",
+      "snapshot": "input_snapshots/figure06_old_gamma_summary.csv.gz"
+    }
+  }
+}
