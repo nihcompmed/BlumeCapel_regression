@@ -1,0 +1,290 @@
+{
+  "prior": "exp(-gamma*s^2-delta*s)/(1+2*exp(-gamma)*cosh(delta))",
+  "gamma_is_direct_activity_coefficient": true,
+  "vg_gamma_equals_bc_gamma": true,
+  "original_external_grid_path_available": false,
+  "source_script_sha256": {
+    "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/biowulf_vg2bc_upload/scripts/compute_toy_current_prior_landscapes.py": "6946eb74191903f5e80d5dac59255ba2fa813b15e66b72625117da8351d6a9d1",
+    "/Users/duanx3/Documents/VarGarrote/bc261116_current_prior_bc_only_5x6_v01/scripts/compute_toy_current_prior_landscapes.py": "6946eb74191903f5e80d5dac59255ba2fa813b15e66b72625117da8351d6a9d1",
+    "/Users/duanx3/Documents/VarGarrote/bc261116_current_prior_sign_sweep_v01/scripts/compute_toy_current_prior_landscapes.py": "6946eb74191903f5e80d5dac59255ba2fa813b15e66b72625117da8351d6a9d1"
+  },
+  "audited_grid_count": 17,
+  "audited_points": 44217,
+  "numerical_checks": [
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p5.csv.gz",
+      "sha256": "22a2582e0a28e82edd61f0a05d1a0c0514cf12d8e59ca0044c067e937a81239d",
+      "gamma": -20.0,
+      "delta": 0.0,
+      "pplus": 0.5,
+      "points": 2601,
+      "max_abs_errors": {
+        "bc_objective": 5.684341886080802e-14,
+        "vg_objective": 8.526512829121202e-14,
+        "vg_aligned_objective": 1.1368683772161603e-13,
+        "exact_bc_objective": 5.684341886080802e-14
+      }
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p5.csv.gz",
+      "sha256": "d05d6d0978f5be944ef2fedc7c41e32b7968fe10756c1ac798161c1ac0948b31",
+      "gamma": -5.0,
+      "delta": 0.0,
+      "pplus": 0.5,
+      "points": 2601,
+      "max_abs_errors": {
+        "bc_objective": 5.684341886080802e-14,
+        "vg_objective": 8.526512829121202e-14,
+        "vg_aligned_objective": 8.526512829121202e-14,
+        "exact_bc_objective": 5.684341886080802e-14
+      }
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p5.csv.gz",
+      "sha256": "c07fd59f398bf400ebd9ea7ecc8760e56c30b5bf4a3e3fe389f099c475dbd1b2",
+      "gamma": 0.0,
+      "delta": 0.0,
+      "pplus": 0.5,
+      "points": 2601,
+      "max_abs_errors": {
+        "bc_objective": 4.263256414560601e-14,
+        "vg_objective": 5.684341886080802e-14,
+        "vg_aligned_objective": 5.684341886080802e-14,
+        "exact_bc_objective": 5.684341886080802e-14
+      }
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p5.csv.gz",
+      "sha256": "fed582ba039cf8544a7f17112b260a400d43989ad667a5c9c2379f8788e059a8",
+      "gamma": 0.6931471805599453,
+      "delta": 0.0,
+      "pplus": 0.5,
+      "points": 2601,
+      "max_abs_errors": {
+        "bc_objective": 4.263256414560601e-14,
+        "vg_objective": 5.684341886080802e-14,
+        "vg_aligned_objective": 5.684341886080802e-14,
+        "exact_bc_objective": 5.684341886080802e-14
+      }
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p5.csv.gz",
+      "sha256": "7ad1e7927c169030fab301ab668ac50a45849065fd17b800681cee76a991708e",
+      "gamma": 5.0,
+      "delta": 0.0,
+      "pplus": 0.5,
+      "points": 2601,
+      "max_abs_errors": {
+        "bc_objective": 2.842170943040401e-14,
+        "vg_objective": 5.684341886080802e-14,
+        "vg_aligned_objective": 5.684341886080802e-14,
+        "exact_bc_objective": 5.684341886080802e-14
+      }
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p5.csv.gz",
+      "sha256": "2ad80fe07331c0d390b416bbee34bd81109afde0c214c6d11cce3b7d42da13db",
+      "gamma": 10.0,
+      "delta": 0.0,
+      "pplus": 0.5,
+      "points": 2601,
+      "max_abs_errors": {
+        "bc_objective": 5.684341886080802e-14,
+        "vg_objective": 5.684341886080802e-14,
+        "vg_aligned_objective": 5.684341886080802e-14,
+        "exact_bc_objective": 5.684341886080802e-14
+      }
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p7.csv.gz",
+      "sha256": "ca8a7dedc3c73219bd31926e739fc4b9ddf5ef7f14be1c3f2f308e538a89f3d2",
+      "gamma": 0.6931471805599453,
+      "delta": -0.4236489301936017,
+      "pplus": 0.7,
+      "points": 2601,
+      "max_abs_errors": {
+        "bc_objective": 4.263256414560601e-14,
+        "vg_objective": 5.684341886080802e-14,
+        "vg_aligned_objective": 5.684341886080802e-14,
+        "exact_bc_objective": 5.684341886080802e-14
+      }
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_ln2_pplus0p8.csv.gz",
+      "sha256": "4372eeb6a3ae186a20f3d8da8b6a5e0aaf87ed967bc227313d2d85793cda4a3d",
+      "gamma": 0.6931471805599453,
+      "delta": -0.6931471805599454,
+      "pplus": 0.8,
+      "points": 2601,
+      "max_abs_errors": {
+        "bc_objective": 5.684341886080802e-14,
+        "vg_objective": 5.684341886080802e-14,
+        "vg_aligned_objective": 5.684341886080802e-14,
+        "exact_bc_objective": 5.684341886080802e-14
+      }
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p9.csv.gz",
+      "sha256": "9d4d191c5524af9951e1583d485c1f3137f987af0cac04d96b04ccdd47444e83",
+      "gamma": -20.0,
+      "delta": -1.0986122886681098,
+      "pplus": 0.9,
+      "points": 2601,
+      "max_abs_errors": {
+        "bc_objective": 5.684341886080802e-14,
+        "vg_objective": 8.526512829121202e-14,
+        "vg_aligned_objective": 8.526512829121202e-14,
+        "exact_bc_objective": 5.684341886080802e-14
+      }
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p9.csv.gz",
+      "sha256": "de4250be9259023dab17be1b7e42b04c33c114c135f2a51f718c4b03be5bd2ff",
+      "gamma": -5.0,
+      "delta": -1.0986122886681098,
+      "pplus": 0.9,
+      "points": 2601,
+      "max_abs_errors": {
+        "bc_objective": 5.684341886080802e-14,
+        "vg_objective": 8.526512829121202e-14,
+        "vg_aligned_objective": 8.526512829121202e-14,
+        "exact_bc_objective": 5.684341886080802e-14
+      }
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p9.csv.gz",
+      "sha256": "125c2a1a69dd07a133df8bf9ba368cb36354cd19ec6706bd0f7035678a21baf1",
+      "gamma": 0.0,
+      "delta": -1.0986122886681098,
+      "pplus": 0.9,
+      "points": 2601,
+      "max_abs_errors": {
+        "bc_objective": 4.263256414560601e-14,
+        "vg_objective": 5.684341886080802e-14,
+        "vg_aligned_objective": 5.684341886080802e-14,
+        "exact_bc_objective": 5.684341886080802e-14
+      }
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p9.csv.gz",
+      "sha256": "dbdb170b57232be5300301b1425c2a1f3372ff065ca4006bab07559ed8e1e433",
+      "gamma": 0.6931471805599453,
+      "delta": -1.0986122886681098,
+      "pplus": 0.9,
+      "points": 2601,
+      "max_abs_errors": {
+        "bc_objective": 4.263256414560601e-14,
+        "vg_objective": 5.684341886080802e-14,
+        "vg_aligned_objective": 5.684341886080802e-14,
+        "exact_bc_objective": 5.684341886080802e-14
+      }
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p9.csv.gz",
+      "sha256": "8f0ccff8ec8261583008853669f3cc0e7efcc204e72d1c9187c9032cf50bf466",
+      "gamma": 5.0,
+      "delta": -1.0986122886681098,
+      "pplus": 0.9,
+      "points": 2601,
+      "max_abs_errors": {
+        "bc_objective": 2.842170943040401e-14,
+        "vg_objective": 5.684341886080802e-14,
+        "vg_aligned_objective": 5.684341886080802e-14,
+        "exact_bc_objective": 5.684341886080802e-14
+      }
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p9.csv.gz",
+      "sha256": "9e95b9324d68aba49cd97766c3dd9f7662efa6fcb8775fd3ec0c23f70442074d",
+      "gamma": 10.0,
+      "delta": -1.0986122886681098,
+      "pplus": 0.9,
+      "points": 2601,
+      "max_abs_errors": {
+        "bc_objective": 5.684341886080802e-14,
+        "vg_objective": 5.684341886080802e-14,
+        "vg_aligned_objective": 5.684341886080802e-14,
+        "exact_bc_objective": 5.684341886080802e-14
+      }
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_ln2_pplus0p95.csv.gz",
+      "sha256": "c1497ebbe37987b9739289b7d0be5347385c3f0d425185dda14393384a1d1a21",
+      "gamma": 0.6931471805599453,
+      "delta": -1.4722194895832197,
+      "pplus": 0.95,
+      "points": 2601,
+      "max_abs_errors": {
+        "bc_objective": 4.263256414560601e-14,
+        "vg_objective": 5.684341886080802e-14,
+        "vg_aligned_objective": 5.684341886080802e-14,
+        "exact_bc_objective": 5.684341886080802e-14
+      }
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p99.csv.gz",
+      "sha256": "e81be7f7f20a775def1a3c0fd804d6d4fdb0f70bae80c3eff5a0265b0b9ec4b7",
+      "gamma": 0.6931471805599453,
+      "delta": -2.2975599250672945,
+      "pplus": 0.99,
+      "points": 2601,
+      "max_abs_errors": {
+        "bc_objective": 5.684341886080802e-14,
+        "vg_objective": 5.684341886080802e-14,
+        "vg_aligned_objective": 5.684341886080802e-14,
+        "exact_bc_objective": 5.684341886080802e-14
+      }
+    },
+    {
+      "path": "/Users/duanx3/Documents/VarGarrote/bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p3.csv.gz",
+      "sha256": "ed399581a0a75a33b1bc0d9930eb8ce466162cc4be8ca16625fc9462256766c0",
+      "gamma": 0.6931471805599453,
+      "delta": 0.42364893019360184,
+      "pplus": 0.3,
+      "points": 2601,
+      "max_abs_errors": {
+        "bc_objective": 5.684341886080802e-14,
+        "vg_objective": 5.684341886080802e-14,
+        "vg_aligned_objective": 5.684341886080802e-14,
+        "exact_bc_objective": 5.684341886080802e-14
+      }
+    }
+  ],
+  "figure_reproduction_checks": [
+    {
+      "original": "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/biowulf_vg2bc_upload/figures/fig_toy_current_prior_minimizing_case_heatmap_separate_axislabels_supp.png",
+      "reproduction": "/Users/duanx3/Documents/VarGarrote/figure_audits/supp_gamma_consistency_261123_v01/figures/fig_toy_current_prior_minimizing_case_heatmap_separate_axislabels_supp_gamma_audit_v01.png",
+      "original_sha256": "4f56fc90817f2dd43776442b41a07784be61d84633034eb08498295074d8dcd4",
+      "reproduction_sha256": "4f56fc90817f2dd43776442b41a07784be61d84633034eb08498295074d8dcd4",
+      "same_dimensions": true,
+      "differing_pixels": 0,
+      "max_channel_difference": 0,
+      "exact_pixel_match": true
+    },
+    {
+      "original": "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/biowulf_vg2bc_upload/figures/fig_toy_current_prior_slice_overlay_gln2_w2_0p98.png",
+      "reproduction": "/Users/duanx3/Documents/VarGarrote/figure_audits/supp_gamma_consistency_261123_v01/figures/fig_toy_current_prior_slice_overlay_gln2_w2_0p98_gamma_audit_v01.png",
+      "original_sha256": "c6991069d886c84f3605e3386acaef42451f128440a9901b7800ecd2220ef1bb",
+      "reproduction_sha256": "c6991069d886c84f3605e3386acaef42451f128440a9901b7800ecd2220ef1bb",
+      "same_dimensions": true,
+      "differing_pixels": 0,
+      "max_channel_difference": 0,
+      "exact_pixel_match": true
+    }
+  ],
+  "scope": "Parameter convention, objective evaluations at saved states, exact discrete MAP states, and rendered plot reproduction. Not a proof of globally optimal mean-field solutions.",
+  "pdf_reproduction_checks": [
+    {
+      "original": "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/biowulf_vg2bc_upload/figures/fig_toy_current_prior_minimizing_case_heatmap_separate_axislabels_supp.pdf",
+      "reproduction": "/Users/duanx3/Documents/VarGarrote/figure_audits/supp_gamma_consistency_261123_v01/figures/fig_toy_current_prior_minimizing_case_heatmap_separate_axislabels_supp_gamma_audit_v01.pdf",
+      "identical_except_creation_date": true,
+      "original_sha256": "71ad2478dcd3784ed3def723062e19392063896dbe508dba443d0d5e804d3480"
+    },
+    {
+      "original": "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/biowulf_vg2bc_upload/figures/fig_toy_current_prior_slice_overlay_gln2_w2_0p98.pdf",
+      "reproduction": "/Users/duanx3/Documents/VarGarrote/figure_audits/supp_gamma_consistency_261123_v01/figures/fig_toy_current_prior_slice_overlay_gln2_w2_0p98_gamma_audit_v01.pdf",
+      "identical_except_creation_date": true,
+      "original_sha256": "f9647ed67447d4a8d32be12c61793ae13992615452571e4b49d1121031b89290"
+    }
+  ]
+}

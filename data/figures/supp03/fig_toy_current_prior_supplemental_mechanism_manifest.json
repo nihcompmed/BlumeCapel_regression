@@ -1,0 +1,20 @@
+{
+  "case_order": [
+    "sum",
+    "w1",
+    "w2",
+    "subtract",
+    "zero",
+    "negative"
+  ],
+  "heatmap_pplus_values": "0.50,0.90",
+  "input_dir": "/Volumes/data/vg2bc_upload/results/toy_current_prior_landscapes",
+  "outputs": [
+    "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/biowulf_vg2bc_upload/figures/fig_toy_current_prior_slice_w2_0p98_candidate_states_supp.png",
+    "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/biowulf_vg2bc_upload/figures/fig_toy_current_prior_slice_w2_0p98_candidate_states_supp.pdf",
+    "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/biowulf_vg2bc_upload/figures/fig_toy_current_prior_minimizing_case_heatmap_supp.png",
+    "/Users/duanx3/Documents/VarGarrote/Biowulfmirror/biowulf_vg2bc_upload/figures/fig_toy_current_prior_minimizing_case_heatmap_supp.pdf"
+  ],
+  "slice_pplus_values": "0.50,0.90",
+  "slice_w2_requested": 0.98
+}

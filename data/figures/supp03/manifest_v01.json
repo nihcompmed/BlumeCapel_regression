@@ -1,0 +1,786 @@
+{
+  "figure": "S3",
+  "pdf_page": 20,
+  "folder": "figureS03_Two_feature_selected_support_maps",
+  "title": "Two-feature selected-support maps",
+  "manuscript_path": "plot/FigureS01_Two_feature_selected_support_maps_restored_codex_v01.pdf",
+  "label": "fig:supp_toy_current_prior_case_heatmap",
+  "reference_sha256": "71ad2478dcd3784ed3def723062e19392063896dbe508dba443d0d5e804d3480",
+  "historical_identical_assets": [
+    "overleaf_backup_261124/plots/fig_toy_current_prior_minimizing_case_heatmap_separate_axislabels_supp.pdf",
+    "Biowulfmirror/biowulf_vg2bc_upload/figures/fig_toy_current_prior_minimizing_case_heatmap_separate_axislabels_supp.pdf",
+    "newest manuscript/main_text_figures_renamed_261124_v01/FigureS01_Two_feature_selected_support_maps.pdf"
+  ],
+  "code_status": "copied_standalone_source",
+  "code": [
+    "figureS03_Two_feature_selected_support_maps/code/audit.py",
+    "figureS03_Two_feature_selected_support_maps/code/compute_toy_current_prior_landscapes.py",
+    "figureS03_Two_feature_selected_support_maps/code/plot_toy_current_prior_supplemental_mechanism.py"
+  ],
+  "plotting_method": "The supplemental-mechanism script classifies exact posterior MAP states and thresholded mean-field states from the saved grids. It uses neutral and pplus=0.9 rows, six activity fields, and six signed-support categories.",
+  "historical_or_replay_command": "python Biowulfmirror/biowulf_vg2bc_upload/scripts/plot_toy_current_prior_supplemental_mechanism.py --input-dir figure_audits/supp_gamma_consistency_261123_v01/local_grid_manifest --output-dir NEW_OUTPUT_DIRECTORY --heatmap-pplus-values 0.50,0.90",
+  "limitations": "The original /Volumes/data grids are absent. The archived November audit reports exact PNG reproduction and PDF identity except CreationDate from the included replacement grid set. That is preserved prior evidence, not a new rerun. The input manifest retains absolute paths.",
+  "imports": [
+    "PIL",
+    "__future__",
+    "argparse",
+    "compute_toy_current_prior_landscapes",
+    "concurrent",
+    "csv",
+    "dataclasses",
+    "gzip",
+    "hashlib",
+    "importlib",
+    "itertools",
+    "json",
+    "math",
+    "matplotlib",
+    "numpy",
+    "os",
+    "pandas",
+    "pathlib",
+    "platform",
+    "scipy",
+    "sys",
+    "time",
+    "types",
+    "typing"
+  ],
+  "inputs": [
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p3.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p3.csv.gz",
+      "exists": true,
+      "bytes": 305159,
+      "sha256": "0c39a1c870b62922ab6d4773ede536fc49b2b8c393bf7946969dd0c621f9f4e1",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_g0_pplus0p3.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p5.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p5.csv.gz",
+      "exists": true,
+      "bytes": 293348,
+      "sha256": "c07fd59f398bf400ebd9ea7ecc8760e56c30b5bf4a3e3fe389f099c475dbd1b2",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_g0_pplus0p5.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p7.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p7.csv.gz",
+      "exists": true,
+      "bytes": 304940,
+      "sha256": "944491bb6d1677abf301f36733bd5cd2ac0d5ad509c70840f95c1277fc9e1683",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_g0_pplus0p7.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p9.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p9.csv.gz",
+      "exists": true,
+      "bytes": 304547,
+      "sha256": "125c2a1a69dd07a133df8bf9ba368cb36354cd19ec6706bd0f7035678a21baf1",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_g0_pplus0p9.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p99.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p99.csv.gz",
+      "exists": true,
+      "bytes": 305200,
+      "sha256": "c5e64955d06ffbb1d5512a4edd8fcd3c841288f73aab748f5a808d392db9cf3f",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_g0_pplus0p99.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p3.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p3.csv.gz",
+      "exists": true,
+      "bytes": 301770,
+      "sha256": "2975ca88bd7a05a79d128325ff1ba53ef5e5768f9c4fd9c6bae44ff78b4bc344",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_g10_pplus0p3.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p5.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p5.csv.gz",
+      "exists": true,
+      "bytes": 292406,
+      "sha256": "2ad80fe07331c0d390b416bbee34bd81109afde0c214c6d11cce3b7d42da13db",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_g10_pplus0p5.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p7.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p7.csv.gz",
+      "exists": true,
+      "bytes": 303465,
+      "sha256": "199568d16a2705ba32f849882d8dc521a96152bd0b0d0afd2a34f7e9cf5fdab3",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_g10_pplus0p7.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p9.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p9.csv.gz",
+      "exists": true,
+      "bytes": 301715,
+      "sha256": "9e95b9324d68aba49cd97766c3dd9f7662efa6fcb8775fd3ec0c23f70442074d",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_g10_pplus0p9.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p99.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p99.csv.gz",
+      "exists": true,
+      "bytes": 304561,
+      "sha256": "bc0f9f89b5f3d8cb104657e43d288154ed54b2e2b9e1b3d826f439862072be38",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_g10_pplus0p99.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p3.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p3.csv.gz",
+      "exists": true,
+      "bytes": 304663,
+      "sha256": "3820c0aea299c632486fbec31fec744052b7a7e3a1cf7db1a0cacbe4f5a7eab6",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_g5_pplus0p3.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p5.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p5.csv.gz",
+      "exists": true,
+      "bytes": 294142,
+      "sha256": "7ad1e7927c169030fab301ab668ac50a45849065fd17b800681cee76a991708e",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_g5_pplus0p5.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p7.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p7.csv.gz",
+      "exists": true,
+      "bytes": 305520,
+      "sha256": "84c04cb171305e904d9c8b8278d99acd1185423fdf28a63e8d7e2c2e80e8924d",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_g5_pplus0p7.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p9.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p9.csv.gz",
+      "exists": true,
+      "bytes": 305469,
+      "sha256": "8f0ccff8ec8261583008853669f3cc0e7efcc204e72d1c9187c9032cf50bf466",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_g5_pplus0p9.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p99.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p99.csv.gz",
+      "exists": true,
+      "bytes": 306056,
+      "sha256": "d79a5116699e70972e43ec4052004ce31966ad3e469dfc2049516da76092adab",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_g5_pplus0p99.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p3.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p3.csv.gz",
+      "exists": true,
+      "bytes": 297503,
+      "sha256": "9bd2006ee6ed09854df7b80551f3318570914003307594a8d1f251169d24b1cb",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_gm20_pplus0p3.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p5.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p5.csv.gz",
+      "exists": true,
+      "bytes": 285746,
+      "sha256": "22a2582e0a28e82edd61f0a05d1a0c0514cf12d8e59ca0044c067e937a81239d",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_gm20_pplus0p5.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p7.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p7.csv.gz",
+      "exists": true,
+      "bytes": 297867,
+      "sha256": "d914ee375a25ca2a33b3ba59a6961ead304f8da397aa5136450707aa450db00b",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_gm20_pplus0p7.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p9.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p9.csv.gz",
+      "exists": true,
+      "bytes": 299083,
+      "sha256": "9d4d191c5524af9951e1583d485c1f3137f987af0cac04d96b04ccdd47444e83",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_gm20_pplus0p9.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p99.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p99.csv.gz",
+      "exists": true,
+      "bytes": 298925,
+      "sha256": "209d768d304d433d07a2345a143103ffa7e9178a1088e4155df5dc49b42256f2",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_gm20_pplus0p99.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p3.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p3.csv.gz",
+      "exists": true,
+      "bytes": 304504,
+      "sha256": "af76a25e8ade10195b1bceefdfcb3cc4136f12a1516e6108eeb4f20db094866b",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_gm5_pplus0p3.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p5.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p5.csv.gz",
+      "exists": true,
+      "bytes": 292431,
+      "sha256": "d05d6d0978f5be944ef2fedc7c41e32b7968fe10756c1ac798161c1ac0948b31",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_gm5_pplus0p5.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p7.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p7.csv.gz",
+      "exists": true,
+      "bytes": 302930,
+      "sha256": "7654e4ee894ca34d43324624babd87bd05b6b330132b5628da5c253168204b70",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_gm5_pplus0p7.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p9.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p9.csv.gz",
+      "exists": true,
+      "bytes": 304910,
+      "sha256": "de4250be9259023dab17be1b7e42b04c33c114c135f2a51f718c4b03be5bd2ff",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_gm5_pplus0p9.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p99.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p99.csv.gz",
+      "exists": true,
+      "bytes": 305027,
+      "sha256": "e3743b5f134dc5d5a8b5220d202da5a43dbf5fde8453cdedd92b2d74599411c9",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_gm5_pplus0p99.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p3.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p3.csv.gz",
+      "exists": true,
+      "bytes": 306041,
+      "sha256": "ed399581a0a75a33b1bc0d9930eb8ce466162cc4be8ca16625fc9462256766c0",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_ln2_pplus0p3.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p5.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p5.csv.gz",
+      "exists": true,
+      "bytes": 293481,
+      "sha256": "fed582ba039cf8544a7f17112b260a400d43989ad667a5c9c2379f8788e059a8",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_ln2_pplus0p5.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p7.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p7.csv.gz",
+      "exists": true,
+      "bytes": 306312,
+      "sha256": "ca8a7dedc3c73219bd31926e739fc4b9ddf5ef7f14be1c3f2f308e538a89f3d2",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_ln2_pplus0p7.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p9.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p9.csv.gz",
+      "exists": true,
+      "bytes": 305137,
+      "sha256": "dbdb170b57232be5300301b1425c2a1f3372ff065ca4006bab07559ed8e1e433",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_ln2_pplus0p9.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p99.csv.gz",
+      "local_path": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p99.csv.gz",
+      "exists": true,
+      "bytes": 305506,
+      "sha256": "e81be7f7f20a775def1a3c0fd804d6d4fdb0f70bae80c3eff5a0265b0b9ec4b7",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_ln2_pplus0p99.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g0_pplus0p8.csv.gz",
+      "local_path": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g0_pplus0p8.csv.gz",
+      "exists": true,
+      "bytes": 305691,
+      "sha256": "85e93caacd91869908f64361da54bfff4ceb8a019846d0320c380830806cfb55",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_g0_pplus0p8.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g0_pplus0p95.csv.gz",
+      "local_path": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g0_pplus0p95.csv.gz",
+      "exists": true,
+      "bytes": 305769,
+      "sha256": "8e9ce9453e9bcbc7dbcffcad89e197b3153f7a329b1a1eb07763e2cad9ebe723",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_g0_pplus0p95.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g10_pplus0p8.csv.gz",
+      "local_path": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g10_pplus0p8.csv.gz",
+      "exists": true,
+      "bytes": 303517,
+      "sha256": "dfb6f2213443c061bbc5fd3c3b75d28f242df1e16d881e467fba99a5fef584e7",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_g10_pplus0p8.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g10_pplus0p95.csv.gz",
+      "local_path": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g10_pplus0p95.csv.gz",
+      "exists": true,
+      "bytes": 304264,
+      "sha256": "499d0fd37bf8d4db167fc4704358417c55ebf8a03a93bc36bc121bea48e81c0c",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_g10_pplus0p95.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g5_pplus0p8.csv.gz",
+      "local_path": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g5_pplus0p8.csv.gz",
+      "exists": true,
+      "bytes": 305585,
+      "sha256": "95b868b326577f6789e6376a3df384bddd49428f7a0dfd8d64ebb0c09d9feee2",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_g5_pplus0p8.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g5_pplus0p95.csv.gz",
+      "local_path": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g5_pplus0p95.csv.gz",
+      "exists": true,
+      "bytes": 305180,
+      "sha256": "8b00e8e4c8ec1e3fed33941ae62cc24943a52b51eca3711ded48e1b9789b2f94",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_g5_pplus0p95.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_gm20_pplus0p8.csv.gz",
+      "local_path": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_gm20_pplus0p8.csv.gz",
+      "exists": true,
+      "bytes": 297838,
+      "sha256": "53e15fe204f861644da53ac705af1aa2783108c9e617056f0f419e388b843be7",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_gm20_pplus0p8.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_gm20_pplus0p95.csv.gz",
+      "local_path": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_gm20_pplus0p95.csv.gz",
+      "exists": true,
+      "bytes": 298933,
+      "sha256": "fb795d3fcd63cca88596e6f34add848a475c09026ec9ad803e33e2ceaacb0937",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_gm20_pplus0p95.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_gm5_pplus0p8.csv.gz",
+      "local_path": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_gm5_pplus0p8.csv.gz",
+      "exists": true,
+      "bytes": 304889,
+      "sha256": "3fe59f1607ce9ad67e6438905390446529adecfe87cdf39b6878184a266edeba",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_gm5_pplus0p8.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_gm5_pplus0p95.csv.gz",
+      "local_path": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_gm5_pplus0p95.csv.gz",
+      "exists": true,
+      "bytes": 305167,
+      "sha256": "172b3e47eb4baeb4c3d556d03b2176381f62ed29fecf4f5fb2104340040d6f1c",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_gm5_pplus0p95.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_ln2_pplus0p8.csv.gz",
+      "local_path": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_ln2_pplus0p8.csv.gz",
+      "exists": true,
+      "bytes": 306881,
+      "sha256": "4372eeb6a3ae186a20f3d8da8b6a5e0aaf87ed967bc227313d2d85793cda4a3d",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_ln2_pplus0p8.csv.gz"
+    },
+    {
+      "source": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_ln2_pplus0p95.csv.gz",
+      "local_path": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_ln2_pplus0p95.csv.gz",
+      "exists": true,
+      "bytes": 306914,
+      "sha256": "c1497ebbe37987b9739289b7d0be5347385c3f0d425185dda14393384a1d1a21",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_ln2_pplus0p95.csv.gz"
+    },
+    {
+      "source": "figure_audits/supp_gamma_consistency_261123_v01/local_grid_manifest/toy_current_prior_landscapes_manifest.json",
+      "local_path": "figure_audits/supp_gamma_consistency_261123_v01/local_grid_manifest/toy_current_prior_landscapes_manifest.json",
+      "exists": true,
+      "bytes": 69833,
+      "sha256": "b5de4ab876a68efe7dde3df83b582ff3bee88c4d93480a9bc82bee081c051a0c",
+      "status": "copied",
+      "copy": "data/figures/supp03/toy_current_prior_landscapes_manifest.json"
+    }
+  ],
+  "copies": [
+    {
+      "source": "NewestManuscript ForJoCS/supp_assets_codex_261208_v01/FigureS01_Two_feature_selected_support_maps_restored_codex_v01.pdf",
+      "copy": "data/figures/supp03/FigureS01_Two_feature_selected_support_maps_restored_codex_v01.pdf",
+      "role": "unchanged manuscript artwork",
+      "sha256": "71ad2478dcd3784ed3def723062e19392063896dbe508dba443d0d5e804d3480",
+      "bytes": 33331
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/scripts/plot_toy_current_prior_supplemental_mechanism.py",
+      "copy": "figures/_helpers/support_categories.py",
+      "role": "unchanged original plotting source or dependency",
+      "sha256": "d1dd13bcef6a23ef698cdac451fc32aa6b99ad99a74a4186ee5e60bcf7d30d60",
+      "bytes": 18148
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/scripts/compute_toy_current_prior_landscapes.py",
+      "copy": "figures/_helpers/supp03_compute_toy_current_prior_landscapes.py",
+      "role": "unchanged original plotting source or dependency",
+      "sha256": "6946eb74191903f5e80d5dac59255ba2fa813b15e66b72625117da8351d6a9d1",
+      "bytes": 32008
+    },
+    {
+      "source": "figure_audits/supp_gamma_consistency_261123_v01/audit.py",
+      "copy": "figures/_helpers/supp03_audit.py",
+      "role": "unchanged original plotting source or dependency",
+      "sha256": "0ea55447852fb065839b20e10897f9644ab1ed275f23498ceb2b9e90adaedeb7",
+      "bytes": 6916
+    },
+    {
+      "source": "figure_audits/supp_gamma_consistency_261123_v01/audit_report.json",
+      "copy": "data/figures/supp03/audit_report.json",
+      "role": "historical provenance",
+      "sha256": "c5f03e4f706ff8114b876421dad6653d5c362631b8337f778946b2545b42a1cf",
+      "bytes": 13324
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/figures/fig_toy_current_prior_supplemental_mechanism_manifest.json",
+      "copy": "data/figures/supp03/fig_toy_current_prior_supplemental_mechanism_manifest.json",
+      "role": "historical provenance",
+      "sha256": "fbc05215caccb443106afee7e56ca24244c2a0ff9c4a14b323b4202c260161a9",
+      "bytes": 881
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p3.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_g0_pplus0p3.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "0c39a1c870b62922ab6d4773ede536fc49b2b8c393bf7946969dd0c621f9f4e1",
+      "bytes": 305159
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p5.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_g0_pplus0p5.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "c07fd59f398bf400ebd9ea7ecc8760e56c30b5bf4a3e3fe389f099c475dbd1b2",
+      "bytes": 293348
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p7.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_g0_pplus0p7.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "944491bb6d1677abf301f36733bd5cd2ac0d5ad509c70840f95c1277fc9e1683",
+      "bytes": 304940
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p9.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_g0_pplus0p9.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "125c2a1a69dd07a133df8bf9ba368cb36354cd19ec6706bd0f7035678a21baf1",
+      "bytes": 304547
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g0_pplus0p99.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_g0_pplus0p99.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "c5e64955d06ffbb1d5512a4edd8fcd3c841288f73aab748f5a808d392db9cf3f",
+      "bytes": 305200
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p3.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_g10_pplus0p3.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "2975ca88bd7a05a79d128325ff1ba53ef5e5768f9c4fd9c6bae44ff78b4bc344",
+      "bytes": 301770
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p5.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_g10_pplus0p5.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "2ad80fe07331c0d390b416bbee34bd81109afde0c214c6d11cce3b7d42da13db",
+      "bytes": 292406
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p7.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_g10_pplus0p7.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "199568d16a2705ba32f849882d8dc521a96152bd0b0d0afd2a34f7e9cf5fdab3",
+      "bytes": 303465
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p9.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_g10_pplus0p9.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "9e95b9324d68aba49cd97766c3dd9f7662efa6fcb8775fd3ec0c23f70442074d",
+      "bytes": 301715
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g10_pplus0p99.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_g10_pplus0p99.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "bc0f9f89b5f3d8cb104657e43d288154ed54b2e2b9e1b3d826f439862072be38",
+      "bytes": 304561
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p3.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_g5_pplus0p3.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "3820c0aea299c632486fbec31fec744052b7a7e3a1cf7db1a0cacbe4f5a7eab6",
+      "bytes": 304663
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p5.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_g5_pplus0p5.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "7ad1e7927c169030fab301ab668ac50a45849065fd17b800681cee76a991708e",
+      "bytes": 294142
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p7.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_g5_pplus0p7.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "84c04cb171305e904d9c8b8278d99acd1185423fdf28a63e8d7e2c2e80e8924d",
+      "bytes": 305520
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p9.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_g5_pplus0p9.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "8f0ccff8ec8261583008853669f3cc0e7efcc204e72d1c9187c9032cf50bf466",
+      "bytes": 305469
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_g5_pplus0p99.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_g5_pplus0p99.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "d79a5116699e70972e43ec4052004ce31966ad3e469dfc2049516da76092adab",
+      "bytes": 306056
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p3.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_gm20_pplus0p3.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "9bd2006ee6ed09854df7b80551f3318570914003307594a8d1f251169d24b1cb",
+      "bytes": 297503
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p5.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_gm20_pplus0p5.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "22a2582e0a28e82edd61f0a05d1a0c0514cf12d8e59ca0044c067e937a81239d",
+      "bytes": 285746
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p7.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_gm20_pplus0p7.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "d914ee375a25ca2a33b3ba59a6961ead304f8da397aa5136450707aa450db00b",
+      "bytes": 297867
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p9.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_gm20_pplus0p9.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "9d4d191c5524af9951e1583d485c1f3137f987af0cac04d96b04ccdd47444e83",
+      "bytes": 299083
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm20_pplus0p99.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_gm20_pplus0p99.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "209d768d304d433d07a2345a143103ffa7e9178a1088e4155df5dc49b42256f2",
+      "bytes": 298925
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p3.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_gm5_pplus0p3.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "af76a25e8ade10195b1bceefdfcb3cc4136f12a1516e6108eeb4f20db094866b",
+      "bytes": 304504
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p5.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_gm5_pplus0p5.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "d05d6d0978f5be944ef2fedc7c41e32b7968fe10756c1ac798161c1ac0948b31",
+      "bytes": 292431
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p7.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_gm5_pplus0p7.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "7654e4ee894ca34d43324624babd87bd05b6b330132b5628da5c253168204b70",
+      "bytes": 302930
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p9.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_gm5_pplus0p9.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "de4250be9259023dab17be1b7e42b04c33c114c135f2a51f718c4b03be5bd2ff",
+      "bytes": 304910
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_gm5_pplus0p99.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_gm5_pplus0p99.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "e3743b5f134dc5d5a8b5220d202da5a43dbf5fde8453cdedd92b2d74599411c9",
+      "bytes": 305027
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p3.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_ln2_pplus0p3.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "ed399581a0a75a33b1bc0d9930eb8ce466162cc4be8ca16625fc9462256766c0",
+      "bytes": 306041
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p5.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_ln2_pplus0p5.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "fed582ba039cf8544a7f17112b260a400d43989ad667a5c9c2379f8788e059a8",
+      "bytes": 293481
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p7.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_ln2_pplus0p7.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "ca8a7dedc3c73219bd31926e739fc4b9ddf5ef7f14be1c3f2f308e538a89f3d2",
+      "bytes": 306312
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p9.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_ln2_pplus0p9.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "dbdb170b57232be5300301b1425c2a1f3372ff065ca4006bab07559ed8e1e433",
+      "bytes": 305137
+    },
+    {
+      "source": "bc261116_current_prior_bc_only_5x6_v01/results/grids/toy_current_prior_ln2_pplus0p99.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_ln2_pplus0p99.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "e81be7f7f20a775def1a3c0fd804d6d4fdb0f70bae80c3eff5a0265b0b9ec4b7",
+      "bytes": 305506
+    },
+    {
+      "source": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g0_pplus0p8.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_g0_pplus0p8.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "85e93caacd91869908f64361da54bfff4ceb8a019846d0320c380830806cfb55",
+      "bytes": 305691
+    },
+    {
+      "source": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g0_pplus0p95.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_g0_pplus0p95.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "8e9ce9453e9bcbc7dbcffcad89e197b3153f7a329b1a1eb07763e2cad9ebe723",
+      "bytes": 305769
+    },
+    {
+      "source": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g10_pplus0p8.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_g10_pplus0p8.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "dfb6f2213443c061bbc5fd3c3b75d28f242df1e16d881e467fba99a5fef584e7",
+      "bytes": 303517
+    },
+    {
+      "source": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g10_pplus0p95.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_g10_pplus0p95.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "499d0fd37bf8d4db167fc4704358417c55ebf8a03a93bc36bc121bea48e81c0c",
+      "bytes": 304264
+    },
+    {
+      "source": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g5_pplus0p8.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_g5_pplus0p8.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "95b868b326577f6789e6376a3df384bddd49428f7a0dfd8d64ebb0c09d9feee2",
+      "bytes": 305585
+    },
+    {
+      "source": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_g5_pplus0p95.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_g5_pplus0p95.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "8b00e8e4c8ec1e3fed33941ae62cc24943a52b51eca3711ded48e1b9789b2f94",
+      "bytes": 305180
+    },
+    {
+      "source": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_gm20_pplus0p8.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_gm20_pplus0p8.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "53e15fe204f861644da53ac705af1aa2783108c9e617056f0f419e388b843be7",
+      "bytes": 297838
+    },
+    {
+      "source": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_gm20_pplus0p95.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_gm20_pplus0p95.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "fb795d3fcd63cca88596e6f34add848a475c09026ec9ad803e33e2ceaacb0937",
+      "bytes": 298933
+    },
+    {
+      "source": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_gm5_pplus0p8.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_gm5_pplus0p8.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "3fe59f1607ce9ad67e6438905390446529adecfe87cdf39b6878184a266edeba",
+      "bytes": 304889
+    },
+    {
+      "source": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_gm5_pplus0p95.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_gm5_pplus0p95.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "172b3e47eb4baeb4c3d556d03b2176381f62ed29fecf4f5fb2104340040d6f1c",
+      "bytes": 305167
+    },
+    {
+      "source": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_ln2_pplus0p8.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_ln2_pplus0p8.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "4372eeb6a3ae186a20f3d8da8b6a5e0aaf87ed967bc227313d2d85793cda4a3d",
+      "bytes": 306881
+    },
+    {
+      "source": "bc261116_current_prior_sign_sweep_v01/results/grids/toy_current_prior_ln2_pplus0p95.csv.gz",
+      "copy": "data/figures/supp03/toy_current_prior_ln2_pplus0p95.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "c1497ebbe37987b9739289b7d0be5347385c3f0d425185dda14393384a1d1a21",
+      "bytes": 306914
+    },
+    {
+      "source": "figure_audits/supp_gamma_consistency_261123_v01/local_grid_manifest/toy_current_prior_landscapes_manifest.json",
+      "copy": "data/figures/supp03/toy_current_prior_landscapes_manifest.json",
+      "role": "input or archived plot summary",
+      "sha256": "b5de4ab876a68efe7dde3df83b582ff3bee88c4d93480a9bc82bee081c051a0c",
+      "bytes": 69833
+    }
+  ],
+  "recovery": null,
+  "plotting_executed": false,
+  "scientific_validation_claimed": false
+}

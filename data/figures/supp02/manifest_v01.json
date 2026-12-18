@@ -1,0 +1,108 @@
+{
+  "figure": "S2",
+  "pdf_page": 19,
+  "folder": "figureS02_Two_feature_branch_crossing",
+  "title": "Two-feature branch crossing",
+  "manuscript_path": "plot/Two_feature_branch_crossing_restored_codex_v01.pdf",
+  "label": "fig:supp_toy_branch_crossing",
+  "reference_sha256": "e56ad6f20eb6e82a17025ac12bd64019e46a64791247b1d923291f4fad0920a0",
+  "historical_identical_assets": [
+    "Historical overleaf manuscript/plots/toy_kink_three_panel_beta4_currentgamma10.pdf"
+  ],
+  "code_status": "copied_standalone_source",
+  "code": [
+    "figureS02_Two_feature_branch_crossing/code/compute_toy_current_prior_landscapes.py",
+    "figureS02_Two_feature_branch_crossing/code/plot_toy_kink_three_panel_currentgamma10.py"
+  ],
+  "plotting_method": "The script computes and plots the broad 401-point and fine 1201-point slices, branch crossing, and feature-2 activities. Recorded defaults are gamma=10, delta=0, beta=4, w2=4.2, toy seed 42, 12 broad starts, 24 fine starts, and maxiter=1000. Archived numerical slices are included.",
+  "historical_or_replay_command": "python plotfigures/plot_toy_kink_three_panel_currentgamma10.py --workers 6 --output-dir NEW_OUTPUT_DIRECTORY --data-dir NEW_DATA_DIRECTORY --output-stem toy_kink_supp_replot_v01",
+  "limitations": "This entry point recomputes optimization rather than only loading the archived slices. It was not executed in this collection task.",
+  "imports": [
+    "__future__",
+    "argparse",
+    "concurrent",
+    "csv",
+    "dataclasses",
+    "gzip",
+    "importlib",
+    "itertools",
+    "json",
+    "math",
+    "matplotlib",
+    "numpy",
+    "os",
+    "pathlib",
+    "platform",
+    "scipy",
+    "sys",
+    "time",
+    "typing"
+  ],
+  "inputs": [
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/results/toy_current_prior_kink_slice/toy_kink_three_panel_beta4_currentgamma10_broad.csv.gz",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/results/toy_current_prior_kink_slice/toy_kink_three_panel_beta4_currentgamma10_broad.csv.gz",
+      "exists": true,
+      "bytes": 25957,
+      "sha256": "11302fef7c201de2d9f1805a6a7c28de48917cfd3f88b0818b74094bbe8d5dea",
+      "status": "copied",
+      "copy": "data/figures/supp02/toy_kink_three_panel_beta4_currentgamma10_broad.csv.gz"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/results/toy_current_prior_kink_slice/toy_kink_three_panel_beta4_currentgamma10_fine.csv.gz",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/results/toy_current_prior_kink_slice/toy_kink_three_panel_beta4_currentgamma10_fine.csv.gz",
+      "exists": true,
+      "bytes": 88423,
+      "sha256": "05a6a099e3e59689bc681a273d1a77095ec4ae4adeabbda053054abec3f9e25d",
+      "status": "copied",
+      "copy": "data/figures/supp02/toy_kink_three_panel_beta4_currentgamma10_fine.csv.gz"
+    }
+  ],
+  "copies": [
+    {
+      "source": "NewestManuscript ForJoCS/supp_assets_codex_261208_v01/Two_feature_branch_crossing_restored_codex_v01.pdf",
+      "copy": "data/figures/supp02/Two_feature_branch_crossing_restored_codex_v01.pdf",
+      "role": "unchanged manuscript artwork",
+      "sha256": "e56ad6f20eb6e82a17025ac12bd64019e46a64791247b1d923291f4fad0920a0",
+      "bytes": 27518
+    },
+    {
+      "source": "plotfigures/plot_toy_kink_three_panel_currentgamma10.py",
+      "copy": "figures/_helpers/branch_crossing.py",
+      "role": "unchanged original plotting source or dependency",
+      "sha256": "871301fce93de58e6c3e601fc35a9f9999ded4fc00472109a393059ef57ea3fb",
+      "bytes": 18086
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/scripts/compute_toy_current_prior_landscapes.py",
+      "copy": "figures/_helpers/supp02_compute_toy_current_prior_landscapes.py",
+      "role": "unchanged original plotting source or dependency",
+      "sha256": "6946eb74191903f5e80d5dac59255ba2fa813b15e66b72625117da8351d6a9d1",
+      "bytes": 32008
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/results/toy_current_prior_kink_slice/toy_kink_three_panel_beta4_currentgamma10_summary.json",
+      "copy": "data/figures/supp02/toy_kink_three_panel_beta4_currentgamma10_summary.json",
+      "role": "historical provenance",
+      "sha256": "b7e4666e5f3c1142e112eff1f6dddc72e7ab7ec4b5e0bd7c9e3133bceb1bc4af",
+      "bytes": 1154
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/results/toy_current_prior_kink_slice/toy_kink_three_panel_beta4_currentgamma10_broad.csv.gz",
+      "copy": "data/figures/supp02/toy_kink_three_panel_beta4_currentgamma10_broad.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "11302fef7c201de2d9f1805a6a7c28de48917cfd3f88b0818b74094bbe8d5dea",
+      "bytes": 25957
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/results/toy_current_prior_kink_slice/toy_kink_three_panel_beta4_currentgamma10_fine.csv.gz",
+      "copy": "data/figures/supp02/toy_kink_three_panel_beta4_currentgamma10_fine.csv.gz",
+      "role": "input or archived plot summary",
+      "sha256": "05a6a099e3e59689bc681a273d1a77095ec4ae4adeabbda053054abec3f9e25d",
+      "bytes": 88423
+    }
+  ],
+  "recovery": null,
+  "plotting_executed": false,
+  "scientific_validation_claimed": false
+}

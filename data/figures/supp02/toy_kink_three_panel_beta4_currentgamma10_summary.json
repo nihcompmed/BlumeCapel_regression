@@ -1,0 +1,29 @@
+{
+  "beta": 4.0,
+  "broad_points": 401,
+  "broad_starts": 12,
+  "command": "plotfigures/plot_toy_kink_three_panel_currentgamma10.py --workers 1",
+  "crossing_interval": [
+    2.0582833333333332,
+    2.0584000000000002
+  ],
+  "crossing_x": 2.0583649982262124,
+  "delta": 0.0,
+  "elapsed_seconds": 0.4630084579985123,
+  "fine_points": 1201,
+  "fine_starts": 24,
+  "gamma": 10.0,
+  "gamma_values_are_current_manuscript_gamma": true,
+  "max_abs_bc_minus_vg_aligned_fine": 4.707511578772028e-06,
+  "outputs": [
+    "/Users/duanx3/Documents/VarGarrote/Newest overleaf manuscript/plots/toy_kink_three_panel_beta4_currentgamma10.png",
+    "/Users/duanx3/Documents/VarGarrote/Newest overleaf manuscript/plots/toy_kink_three_panel_beta4_currentgamma10.pdf"
+  ],
+  "platform": "macOS-15.8.1-arm64-arm-64bit-Mach-O",
+  "prior": "P(s_i|gamma,delta)=exp(-gamma*s_i^2-delta*s_i)/(1+2*exp(-gamma)*cosh(delta))",
+  "purpose": "current-prior recomputation of the two-feature kink figure",
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 11:23:37) [Clang 14.0.6 ]",
+  "python_executable": "/opt/anaconda3/bin/python",
+  "toy_seed": 42,
+  "w2": 4.2
+}
