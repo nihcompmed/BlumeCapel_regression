@@ -1,0 +1,58 @@
+{
+  "selection": "Filter actual Khard=4 across nominal target labels, collapse repeated fitted-state identities, select minimum validation hard error per method/dataset/M/repeat, then pair common repeats",
+  "selection_tie_breaks": [
+    "train_hard_err",
+    "path_seed",
+    "direction",
+    "gamma_order_index",
+    "step"
+  ],
+  "test_metrics_used_for_selection": false,
+  "interval": "95% paired percentile bootstrap of mean differences",
+  "bootstrap_samples": 10000,
+  "bootstrap_seed": 20261109,
+  "resampling_unit": "paired data-repeat vector within dataset and M",
+  "normal_ci95_columns": "Normal-approximation half-widths retained for audit only; figure uses bootstrap_lower/bootstrap_upper",
+  "retained_pairs": 971,
+  "BC_available": 975,
+  "VG_available": 996,
+  "original_pairs": 1000,
+  "original_axis_limits": {
+    "exact": [
+      -0.16,
+      0.36
+    ],
+    "block": [
+      -0.04,
+      0.54
+    ],
+    "error": [
+      -0.04,
+      0.58
+    ]
+  },
+  "new_axis_limits": {
+    "exact": [
+      -0.16,
+      0.42
+    ],
+    "block": [
+      -0.04,
+      0.54
+    ],
+    "error": [
+      -0.04,
+      0.58
+    ]
+  },
+  "original_ticks_preserved": true,
+  "sources": {
+    "Biowulfmirror/biowulf_vg2bc_upload/results/A1b_UNEQUALbeta_noise0p15_BC_Lasso_MCP_SCAD_R100_Mgrid_260616/tables/A1b_BC_raw_all_candidates.csv.gz": "35dc81224266d19c32cfdccbae8cc42b2409493cab917ee3d7637990bea1c32d",
+    "Biowulfmirror/biowulf_vg2bc_upload/results/A2_UNEQUALbeta_noise0p45_BC_Lasso_MCP_SCAD_R100_Mgrid_260616/tables/A2_BC_raw_all_candidates.csv.gz": "600357eae849b4f58362c6e1518022bb3d5df3715de83f903a399891d1f937b8",
+    "Biowulfmirror/biowulf_vg2bc_upload/results/replot_A1b_A2_recall_precision_blockF1_testerr_260617_denseMCP_withVG/tables/A1b_old_BC_Lasso_SCAD_plus_VG_plus_DENSEMCP_per_repeat_rows.csv.gz": "4fd4f84e8c02482a5dda04661e8901c4841f2241354ae44cc8792674517d86fd",
+    "Biowulfmirror/biowulf_vg2bc_upload/results/replot_A1b_A2_recall_precision_blockF1_testerr_260617_denseMCP_withVG/tables/A2_old_BC_Lasso_SCAD_plus_VG_plus_DENSEMCP_per_repeat_rows.csv.gz": "d193d8183e8963c76ce5cc6cb828edd4f7baf5827f693148c4f93e964a66e786"
+  },
+  "script_sha256": "da06f37fb72e12e8b0c4d7ab8b52ea62b6ac2502630b9ffab1edb7699e784018",
+  "limitation": "BC archive contains saved per-path winners rather than every checkpoint; VG archive contains one unique actual-four fitted state per eligible repeat. Full original VG paths are absent locally. Analysis is conditional on available saved candidates.",
+  "historical_comparison": "All ten pair counts and plotted means agree with the original unpolished forest figure; original bootstrap random seed is unavailable, so bootstrap endpoints are newly reproducible rather than asserted identical."
+}

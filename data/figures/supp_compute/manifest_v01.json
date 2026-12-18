@@ -1,0 +1,123 @@
+{
+  "number": 10,
+  "folder": "figure10_compute_matched_comparison",
+  "title": "Approximate compute-matched BC versus VG",
+  "manuscript_path": "plot/Figure13_Compute_matched_BC_VG_comparison_larger.pdf",
+  "label": "fig:compute_matched_seed_budget",
+  "how_plotted": "The base plot reads the archived BC-minus-interpolated-VG compute comparison tables and timing ratios. It displays VG error minus BC error, averaged over available K=1..15, against VG-path-equivalent compute. The wrapper selects historical Figure13, enlarges labels by 1.6 and verifies unchanged data geometry, styles and normalization.",
+  "historical_invocation": "python figure_replots/main_text_larger_labels_261124_v01/replot_figures01_11_13_labels.py --figures 13 --output-dir NEW_OUTPUT_DIRECTORY",
+  "limitations": "The base plot contains an absolute local project root. The wrapper suppresses its historical direct output destinations. The original multi-figure script is included only as upstream context. Compute matching remains the archived approximation, not a newly established equal-compute experiment.",
+  "copies": [
+    {
+      "source": "figure_replots/main_text_larger_labels_261124_v01/replot_figures01_11_13_labels.py",
+      "copy": "figure10_compute_matched_comparison/code/replot_figures01_11_13_labels.py",
+      "role": "plotting source or dependency",
+      "bytes": 11851,
+      "sha256": "3c242aabdf8f50ff174cae1cc638bc49c3a409fae7f40d7c92a00ebab7ca245e"
+    },
+    {
+      "source": "figure_replots/main_text_larger_labels_261124_v01/replot_larger_labels.py",
+      "copy": "figure10_compute_matched_comparison/code/replot_larger_labels.py",
+      "role": "plotting source or dependency",
+      "bytes": 12369,
+      "sha256": "11a9e9d1c02cbe8d58f2fdf0019b150cd78706883703ef48f7653fad398559a9"
+    },
+    {
+      "source": "plotfigures/plot_compute_matched_seed_budget_gap_v01.py",
+      "copy": "figure10_compute_matched_comparison/code/plot_compute_matched_seed_budget_gap_v01.py",
+      "role": "plotting source or dependency",
+      "bytes": 7162,
+      "sha256": "d01286b0029c53a2531f42324c72a6dcbf7f1cb83dc46f321d85683377107679"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/figures/final3real_seedbudget_efficiency_story_260625/code/plot_seedbudget_efficiency_story.py",
+      "copy": "figure10_compute_matched_comparison/code/plot_seedbudget_efficiency_story.py",
+      "role": "plotting source or dependency",
+      "bytes": 26301,
+      "sha256": "0e5f0ac24498895c6803be03db375f49054a71b95d3a13516e92fc8582810ffa"
+    },
+    {
+      "source": "figure_replots/main_text_larger_labels_261124_v01/Figure13_Compute_matched_BC_VG_comparison_larger_labels_v01_audit.json",
+      "copy": "figure10_compute_matched_comparison/provenance/Figure13_Compute_matched_BC_VG_comparison_larger_labels_v01_audit.json",
+      "role": "historical provenance",
+      "bytes": 82682,
+      "sha256": "7307c8972399a691db535605d5b04b2aa76e04c99c91276a40bee8f50d745d84"
+    },
+    {
+      "source": "newest manuscript/main_text_figures_larger_labels_261124_v01/Figure13_Compute_matched_BC_VG_comparison_larger_labels_v01.pdf",
+      "copy": "figure10_compute_matched_comparison/reference/Figure13_Compute_matched_BC_VG_comparison_larger_labels_v01.pdf",
+      "role": "local plot asset matched by packaging audit",
+      "bytes": 31286,
+      "sha256": "fe951bbee47660ba6354133d285f21c909a74ff5d6671f3e617410b67a844af1"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/figures/final3real_seedbudget_efficiency_story_260625/tables/equal_compute_gap_BC_vs_interpolated_VG.csv",
+      "copy": "figure10_compute_matched_comparison/inputs/equal_compute_gap_BC_vs_interpolated_VG.csv",
+      "role": "plotting input",
+      "bytes": 149672,
+      "sha256": "4fd9bf4fa135a039a0e1749f63a7a6cecec5a0c4f59270c6fb9899e3db91b335"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/figures/final3real_seedbudget_efficiency_story_260625/tables/timing_BC_over_VG_ratio_median.csv",
+      "copy": "figure10_compute_matched_comparison/inputs/timing_BC_over_VG_ratio_median.csv",
+      "role": "plotting input",
+      "bytes": 1206,
+      "sha256": "e750ba5d77a988c988f16d153601b0c24ef65792b200789ec7f2f6a87a8e3ca9"
+    }
+  ],
+  "inputs": [
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/figures/final3real_seedbudget_efficiency_story_260625/tables/equal_compute_gap_BC_vs_interpolated_VG.csv",
+      "stage": "plotting",
+      "exists": true,
+      "historical_sha256": "4fd9bf4fa135a039a0e1749f63a7a6cecec5a0c4f59270c6fb9899e3db91b335",
+      "bytes": 149672,
+      "sha256": "4fd9bf4fa135a039a0e1749f63a7a6cecec5a0c4f59270c6fb9899e3db91b335",
+      "historical_hash_matches": true,
+      "copy": "figure10_compute_matched_comparison/inputs/equal_compute_gap_BC_vs_interpolated_VG.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/figures/final3real_seedbudget_efficiency_story_260625/tables/timing_BC_over_VG_ratio_median.csv",
+      "stage": "plotting",
+      "exists": true,
+      "historical_sha256": "e750ba5d77a988c988f16d153601b0c24ef65792b200789ec7f2f6a87a8e3ca9",
+      "bytes": 1206,
+      "sha256": "e750ba5d77a988c988f16d153601b0c24ef65792b200789ec7f2f6a87a8e3ca9",
+      "historical_hash_matches": true,
+      "copy": "figure10_compute_matched_comparison/inputs/timing_BC_over_VG_ratio_median.csv"
+    }
+  ],
+  "code": [
+    "figure10_compute_matched_comparison/code/replot_figures01_11_13_labels.py",
+    "figure10_compute_matched_comparison/code/replot_larger_labels.py",
+    "figure10_compute_matched_comparison/code/plot_compute_matched_seed_budget_gap_v01.py",
+    "figure10_compute_matched_comparison/code/plot_seedbudget_efficiency_story.py"
+  ],
+  "syntax_checks": [
+    {
+      "file": "figure10_compute_matched_comparison/code/replot_figures01_11_13_labels.py",
+      "valid": true
+    },
+    {
+      "file": "figure10_compute_matched_comparison/code/replot_larger_labels.py",
+      "valid": true
+    },
+    {
+      "file": "figure10_compute_matched_comparison/code/plot_compute_matched_seed_budget_gap_v01.py",
+      "valid": true
+    },
+    {
+      "file": "figure10_compute_matched_comparison/code/plot_seedbudget_efficiency_story.py",
+      "valid": true
+    }
+  ],
+  "source_status": "Standalone source scripts copied byte for byte.",
+  "figure_identity": {
+    "manuscript_path": "plot/Figure13_Compute_matched_BC_VG_comparison_larger.pdf",
+    "local_source": "/Users/duanx3/Documents/VarGarrote/newest manuscript/main_text_figures_larger_labels_261124_v01/Figure13_Compute_matched_BC_VG_comparison_larger_labels_v01.pdf",
+    "source_sha256": "fe951bbee47660ba6354133d285f21c909a74ff5d6671f3e617410b67a844af1",
+    "comparison_pdf": "/Users/duanx3/Documents/VarGarrote/NewestManuscript ForJoCS/JoCSmaintext.pdf",
+    "verification": "Exact PDF content stream match; bounding boxes agree within 0.0001 pt (PDF embedding rounding); exact rendered RGB pixel match at 72 dpi, including embedded resources.",
+    "copied_sha256": "fe951bbee47660ba6354133d285f21c909a74ff5d6671f3e617410b67a844af1"
+  }
+}

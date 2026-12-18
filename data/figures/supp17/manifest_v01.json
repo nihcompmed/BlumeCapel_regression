@@ -1,0 +1,574 @@
+{
+  "figure": "S16",
+  "pdf_page": 61,
+  "folder": "figureS16_Seed_budget_stability",
+  "title": "Seed-budget stability",
+  "manuscript_path": "plot/FigureS13_Seed_budget_stability_restored_codex_v01.pdf",
+  "label": "fig:supp_seed_budget_detailed",
+  "reference_sha256": "ce66a5f326a35aac1650b8afa1cfbc74d995a4ea49fd9900b237ee20d5c1cc3a",
+  "historical_identical_assets": [
+    "overleaf_backup_261124/plots/seedbudget_detailed_grid_3real_K1to15_polished.pdf",
+    "Historical overleaf manuscript/plots/seedbudget_detailed_grid_3real_K1to15_polished.pdf",
+    "newest manuscript/main_text_figures_renamed_261124_v01/FigureS13_Seed_budget_stability.pdf"
+  ],
+  "code_status": "recovered_from_transcript",
+  "code": [
+    "figureS16_Seed_budget_stability/code/make_seed_budget_stability_summary_3real_PATCHED_polish_recovered_v01.py"
+  ],
+  "plotting_method": "The recovered script reads 30 per-dataset/M/method seed-budget summary tables. It computes mean absolute deviation from the B=100 error curve over common K=1..15, then draws the three-dataset by five-training-size grid.",
+  "historical_or_replay_command": "Historical command was python make_seed_budget_stability_summary_3real_PATCHED_polish.py --Kmin 1 --Kmax 15. Redirect SEED_RUNROOT and OUT to the copied input tree and a new output directory in a versioned working copy.",
+  "limitations": "All 30 immediate summary inputs are included. The recovered transcript contains a duplicate unprompted paste fragment, excluded with exact offsets recorded. Historical absolute paths and additional summary outputs are preserved. No plotting or selection was rerun.",
+  "imports": [
+    "argparse",
+    "math",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "pathlib"
+  ],
+  "inputs": [
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M10/ames_M10_BC_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M10/ames_M10_BC_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 11122,
+      "sha256": "cdf135a92fefba69ecdee82b864ed859bd50fa17100d261605ae943f18ffca4c",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M10/ames_M10_BC_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M10/ames_M10_VG_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M10/ames_M10_VG_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 18984,
+      "sha256": "b647cbe3edf2ccbde6b9f8cd710467122e71a9a5179019dd8761080756199f1a",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M10/ames_M10_VG_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M20/ames_M20_BC_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M20/ames_M20_BC_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 18199,
+      "sha256": "705ae2517809c952422838ff27dcf77e6482587f05dbc8e75fc0abcc3f3c0504",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M20/ames_M20_BC_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M20/ames_M20_VG_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M20/ames_M20_VG_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 19023,
+      "sha256": "0c56aaace81ae986522a6d9076dc0be6baadab687dff28969b36b12b3d641a6d",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M20/ames_M20_VG_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M30/ames_M30_BC_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M30/ames_M30_BC_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 19027,
+      "sha256": "199d0666b045a165510f27c580659d56958c70aa98cd96732dfa828394a51804",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M30/ames_M30_BC_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M30/ames_M30_VG_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M30/ames_M30_VG_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 18936,
+      "sha256": "2920b67ebb0d8ab9e0a7768a4415e3108531d125828e16b52f215cd7cf822048",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M30/ames_M30_VG_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M40/ames_M40_BC_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M40/ames_M40_BC_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 19009,
+      "sha256": "01c3e629940a6c8e9eb0ce6194a54b0db06e4dba48a8fdfe9d113d35559f3bd6",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M40/ames_M40_BC_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M40/ames_M40_VG_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M40/ames_M40_VG_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 18861,
+      "sha256": "ce92e83103ea2869c3242bfb0ea9eb13ccbb6f4f0013aee300a690414c8e2be5",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M40/ames_M40_VG_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M50/ames_M50_BC_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M50/ames_M50_BC_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 18944,
+      "sha256": "02cf39b03a2c5b16944d93038c81e83cc872a27d73e7eefe936a37ee3f0431c4",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M50/ames_M50_BC_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M50/ames_M50_VG_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M50/ames_M50_VG_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 18871,
+      "sha256": "8c36f3a48acd782a38bde1f3b40169016deb61c3e85e321ec975be4baa1a10db",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M50/ames_M50_VG_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M10/bike_fullX_hourK1prod_poly2_M10_BC_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M10/bike_fullX_hourK1prod_poly2_M10_BC_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 14912,
+      "sha256": "9f60f4583a95c066b973a46673b976af28ad876d327067ea04b41d4cceac25b7",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M10/bike_fullX_hourK1prod_poly2_M10_BC_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M10/bike_fullX_hourK1prod_poly2_M10_VG_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M10/bike_fullX_hourK1prod_poly2_M10_VG_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 25315,
+      "sha256": "e962ec024c5cb41589a2613773bae9028d6dd57c05377d41045c5485143a9e74",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M10/bike_fullX_hourK1prod_poly2_M10_VG_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M20/bike_fullX_hourK1prod_poly2_M20_BC_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M20/bike_fullX_hourK1prod_poly2_M20_BC_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 23964,
+      "sha256": "dd2f4ea38ffd8eac204bd390320287f1219aa8d161b1590a4dba81782615e639",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M20/bike_fullX_hourK1prod_poly2_M20_BC_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M20/bike_fullX_hourK1prod_poly2_M20_VG_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M20/bike_fullX_hourK1prod_poly2_M20_VG_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 25220,
+      "sha256": "8c1e27c595dd06bbd68fe936bd1c276c21c8c5f5d3b484053ba90916198a37fd",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M20/bike_fullX_hourK1prod_poly2_M20_VG_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M30/bike_fullX_hourK1prod_poly2_M30_BC_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M30/bike_fullX_hourK1prod_poly2_M30_BC_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 24405,
+      "sha256": "f78d38edbf2725d304da192c026ec6c886c8d9f55b0ebf08ac2275ce296f892a",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M30/bike_fullX_hourK1prod_poly2_M30_BC_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M30/bike_fullX_hourK1prod_poly2_M30_VG_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M30/bike_fullX_hourK1prod_poly2_M30_VG_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 25173,
+      "sha256": "ba656cf045ce26c023e799cb22129e3d88fcf6df92035ff006b75eb0c40f13b9",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M30/bike_fullX_hourK1prod_poly2_M30_VG_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M40/bike_fullX_hourK1prod_poly2_M40_BC_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M40/bike_fullX_hourK1prod_poly2_M40_BC_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 21100,
+      "sha256": "0efdf9446a689d1a71c32a649448a73a0042d20436b3410c7fb3d8c7aed2a6c8",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M40/bike_fullX_hourK1prod_poly2_M40_BC_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M40/bike_fullX_hourK1prod_poly2_M40_VG_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M40/bike_fullX_hourK1prod_poly2_M40_VG_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 25199,
+      "sha256": "0e06e43e56e51ba2f5d8af8eae59d0bf1dc4c4d8e5d27663abb17fd5975d683a",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M40/bike_fullX_hourK1prod_poly2_M40_VG_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M50/bike_fullX_hourK1prod_poly2_M50_BC_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M50/bike_fullX_hourK1prod_poly2_M50_BC_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 20498,
+      "sha256": "a45c84c596a81adb2611b5ec01ca3279897757bd0b7b9f497a71b3150fa46497",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M50/bike_fullX_hourK1prod_poly2_M50_BC_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M50/bike_fullX_hourK1prod_poly2_M50_VG_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M50/bike_fullX_hourK1prod_poly2_M50_VG_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 25215,
+      "sha256": "c95deba5d3b70d0e13533701d9f43f9b9f0cad1cd6a0ff038f8634cbae3a4efa",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M50/bike_fullX_hourK1prod_poly2_M50_VG_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M10/concrete_cleanphys53_M10_BC_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M10/concrete_cleanphys53_M10_BC_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 11896,
+      "sha256": "6c989b947bf518642524571bc22e0a0415d69e6df8889791b34625820b466e82",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M10/concrete_cleanphys53_M10_BC_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M10/concrete_cleanphys53_M10_VG_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M10/concrete_cleanphys53_M10_VG_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 22942,
+      "sha256": "5e1b50f2036d088cb6b05b5c967d0865ff10f9c9d19d2d66a3b8b223a6cc4025",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M10/concrete_cleanphys53_M10_VG_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M20/concrete_cleanphys53_M20_BC_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M20/concrete_cleanphys53_M20_BC_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 12955,
+      "sha256": "3d059c256f013028d35d611b58d39b767edddb2ad17b068d5194feff1b8e1121",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M20/concrete_cleanphys53_M20_BC_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M20/concrete_cleanphys53_M20_VG_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M20/concrete_cleanphys53_M20_VG_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 23345,
+      "sha256": "7c7fe53d96d46810e1993440138517d70da1ece8e002b3aff30f252e05b353d1",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M20/concrete_cleanphys53_M20_VG_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M30/concrete_cleanphys53_M30_BC_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M30/concrete_cleanphys53_M30_BC_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 14014,
+      "sha256": "b516fc4937383b79e3533b8c0ee33359ec5faee271addc161cca6c8229142415",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M30/concrete_cleanphys53_M30_BC_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M30/concrete_cleanphys53_M30_VG_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M30/concrete_cleanphys53_M30_VG_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 23433,
+      "sha256": "18d04fb2f7d07aeff6f80da3dd428fa5ae043b02cecaf78fb86fd98e01353956",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M30/concrete_cleanphys53_M30_VG_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M40/concrete_cleanphys53_M40_BC_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M40/concrete_cleanphys53_M40_BC_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 14869,
+      "sha256": "8cd0c8ee6c8778738efe7798cafda85e3474cfd92b9bfa720fc123a1b4d76e08",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M40/concrete_cleanphys53_M40_BC_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M40/concrete_cleanphys53_M40_VG_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M40/concrete_cleanphys53_M40_VG_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 23454,
+      "sha256": "a1892599822da9629a5cca61edd186ee9a9c76430b05e7e876ef231958ac154e",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M40/concrete_cleanphys53_M40_VG_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M50/concrete_cleanphys53_M50_BC_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M50/concrete_cleanphys53_M50_BC_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 15334,
+      "sha256": "34387cbdb5303a22577313b7476d92d2886545afe168674c408613578c27d46a",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M50/concrete_cleanphys53_M50_BC_seedbudget_summary_K1to25.csv"
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M50/concrete_cleanphys53_M50_VG_seedbudget_summary_K1to25.csv",
+      "local_path": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M50/concrete_cleanphys53_M50_VG_seedbudget_summary_K1to25.csv",
+      "exists": true,
+      "bytes": 23569,
+      "sha256": "724ed0819d59845988c31a7399db51ad6d53dfd0ea2c51a4f10e41edfa86b9ce",
+      "status": "copied",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M50/concrete_cleanphys53_M50_VG_seedbudget_summary_K1to25.csv"
+    }
+  ],
+  "copies": [
+    {
+      "source": "NewestManuscript ForJoCS/supp_assets_codex_261208_v01/FigureS13_Seed_budget_stability_restored_codex_v01.pdf",
+      "copy": "figureS16_Seed_budget_stability/reference/FigureS13_Seed_budget_stability_restored_codex_v01.pdf",
+      "role": "unchanged manuscript artwork",
+      "sha256": "ce66a5f326a35aac1650b8afa1cfbc74d995a4ea49fd9900b237ee20d5c1cc3a",
+      "bytes": 39732
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M10/ames_M10_BC_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M10/ames_M10_BC_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "cdf135a92fefba69ecdee82b864ed859bd50fa17100d261605ae943f18ffca4c",
+      "bytes": 11122
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M10/ames_M10_VG_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M10/ames_M10_VG_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "b647cbe3edf2ccbde6b9f8cd710467122e71a9a5179019dd8761080756199f1a",
+      "bytes": 18984
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M20/ames_M20_BC_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M20/ames_M20_BC_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "705ae2517809c952422838ff27dcf77e6482587f05dbc8e75fc0abcc3f3c0504",
+      "bytes": 18199
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M20/ames_M20_VG_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M20/ames_M20_VG_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "0c56aaace81ae986522a6d9076dc0be6baadab687dff28969b36b12b3d641a6d",
+      "bytes": 19023
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M30/ames_M30_BC_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M30/ames_M30_BC_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "199d0666b045a165510f27c580659d56958c70aa98cd96732dfa828394a51804",
+      "bytes": 19027
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M30/ames_M30_VG_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M30/ames_M30_VG_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "2920b67ebb0d8ab9e0a7768a4415e3108531d125828e16b52f215cd7cf822048",
+      "bytes": 18936
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M40/ames_M40_BC_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M40/ames_M40_BC_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "01c3e629940a6c8e9eb0ce6194a54b0db06e4dba48a8fdfe9d113d35559f3bd6",
+      "bytes": 19009
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M40/ames_M40_VG_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M40/ames_M40_VG_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "ce92e83103ea2869c3242bfb0ea9eb13ccbb6f4f0013aee300a690414c8e2be5",
+      "bytes": 18861
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M50/ames_M50_BC_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M50/ames_M50_BC_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "02cf39b03a2c5b16944d93038c81e83cc872a27d73e7eefe936a37ee3f0431c4",
+      "bytes": 18944
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M50/ames_M50_VG_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/ames/M50/ames_M50_VG_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "8c36f3a48acd782a38bde1f3b40169016deb61c3e85e321ec975be4baa1a10db",
+      "bytes": 18871
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M10/bike_fullX_hourK1prod_poly2_M10_BC_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M10/bike_fullX_hourK1prod_poly2_M10_BC_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "9f60f4583a95c066b973a46673b976af28ad876d327067ea04b41d4cceac25b7",
+      "bytes": 14912
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M10/bike_fullX_hourK1prod_poly2_M10_VG_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M10/bike_fullX_hourK1prod_poly2_M10_VG_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "e962ec024c5cb41589a2613773bae9028d6dd57c05377d41045c5485143a9e74",
+      "bytes": 25315
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M20/bike_fullX_hourK1prod_poly2_M20_BC_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M20/bike_fullX_hourK1prod_poly2_M20_BC_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "dd2f4ea38ffd8eac204bd390320287f1219aa8d161b1590a4dba81782615e639",
+      "bytes": 23964
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M20/bike_fullX_hourK1prod_poly2_M20_VG_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M20/bike_fullX_hourK1prod_poly2_M20_VG_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "8c1e27c595dd06bbd68fe936bd1c276c21c8c5f5d3b484053ba90916198a37fd",
+      "bytes": 25220
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M30/bike_fullX_hourK1prod_poly2_M30_BC_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M30/bike_fullX_hourK1prod_poly2_M30_BC_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "f78d38edbf2725d304da192c026ec6c886c8d9f55b0ebf08ac2275ce296f892a",
+      "bytes": 24405
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M30/bike_fullX_hourK1prod_poly2_M30_VG_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M30/bike_fullX_hourK1prod_poly2_M30_VG_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "ba656cf045ce26c023e799cb22129e3d88fcf6df92035ff006b75eb0c40f13b9",
+      "bytes": 25173
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M40/bike_fullX_hourK1prod_poly2_M40_BC_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M40/bike_fullX_hourK1prod_poly2_M40_BC_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "0efdf9446a689d1a71c32a649448a73a0042d20436b3410c7fb3d8c7aed2a6c8",
+      "bytes": 21100
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M40/bike_fullX_hourK1prod_poly2_M40_VG_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M40/bike_fullX_hourK1prod_poly2_M40_VG_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "0e06e43e56e51ba2f5d8af8eae59d0bf1dc4c4d8e5d27663abb17fd5975d683a",
+      "bytes": 25199
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M50/bike_fullX_hourK1prod_poly2_M50_BC_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M50/bike_fullX_hourK1prod_poly2_M50_BC_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "a45c84c596a81adb2611b5ec01ca3279897757bd0b7b9f497a71b3150fa46497",
+      "bytes": 20498
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M50/bike_fullX_hourK1prod_poly2_M50_VG_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/bike_fullX_hourK1prod_poly2/M50/bike_fullX_hourK1prod_poly2_M50_VG_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "c95deba5d3b70d0e13533701d9f43f9b9f0cad1cd6a0ff038f8634cbae3a4efa",
+      "bytes": 25215
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M10/concrete_cleanphys53_M10_BC_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M10/concrete_cleanphys53_M10_BC_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "6c989b947bf518642524571bc22e0a0415d69e6df8889791b34625820b466e82",
+      "bytes": 11896
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M10/concrete_cleanphys53_M10_VG_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M10/concrete_cleanphys53_M10_VG_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "5e1b50f2036d088cb6b05b5c967d0865ff10f9c9d19d2d66a3b8b223a6cc4025",
+      "bytes": 22942
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M20/concrete_cleanphys53_M20_BC_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M20/concrete_cleanphys53_M20_BC_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "3d059c256f013028d35d611b58d39b767edddb2ad17b068d5194feff1b8e1121",
+      "bytes": 12955
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M20/concrete_cleanphys53_M20_VG_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M20/concrete_cleanphys53_M20_VG_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "7c7fe53d96d46810e1993440138517d70da1ece8e002b3aff30f252e05b353d1",
+      "bytes": 23345
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M30/concrete_cleanphys53_M30_BC_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M30/concrete_cleanphys53_M30_BC_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "b516fc4937383b79e3533b8c0ee33359ec5faee271addc161cca6c8229142415",
+      "bytes": 14014
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M30/concrete_cleanphys53_M30_VG_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M30/concrete_cleanphys53_M30_VG_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "18d04fb2f7d07aeff6f80da3dd428fa5ae043b02cecaf78fb86fd98e01353956",
+      "bytes": 23433
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M40/concrete_cleanphys53_M40_BC_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M40/concrete_cleanphys53_M40_BC_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "8cd0c8ee6c8778738efe7798cafda85e3474cfd92b9bfa720fc123a1b4d76e08",
+      "bytes": 14869
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M40/concrete_cleanphys53_M40_VG_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M40/concrete_cleanphys53_M40_VG_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "a1892599822da9629a5cca61edd186ee9a9c76430b05e7e876ef231958ac154e",
+      "bytes": 23454
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M50/concrete_cleanphys53_M50_BC_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M50/concrete_cleanphys53_M50_BC_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "34387cbdb5303a22577313b7476d92d2886545afe168674c408613578c27d46a",
+      "bytes": 15334
+    },
+    {
+      "source": "Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M50/concrete_cleanphys53_M50_VG_seedbudget_summary_K1to25.csv",
+      "copy": "figureS16_Seed_budget_stability/inputs/Biowulfmirror/biowulf_vg2bc_upload/final_upload/runs/final3real_seedbudget_BC_VG_K1to25_260624/summary/concrete_cleanphys53/M50/concrete_cleanphys53_M50_VG_seedbudget_summary_K1to25.csv",
+      "role": "input or archived plot summary",
+      "sha256": "724ed0819d59845988c31a7399db51ad6d53dfd0ea2c51a4f10e41edfa86b9ce",
+      "bytes": 23569
+    }
+  ],
+  "recovery": {
+    "recovered_file": "figureS16_Seed_budget_stability/code/make_seed_budget_stability_summary_3real_PATCHED_polish_recovered_v01.py",
+    "sha256": "ae085df0029b46d9f9b1c30bec5fc6f813b3b4d8bf98dfec8ad1c21a82428402",
+    "stages": [
+      {
+        "transcript": "attachtoLLM/terminalhistory_vg2bc_260626to27.txt",
+        "transcript_sha256": "a2ef6b2847a2766a0db6acc7392f76893839f00787d7a85c73f70d8005fc3833",
+        "command_line": 5232,
+        "end_line": 5695,
+        "source_sha256": "ae085df0029b46d9f9b1c30bec5fc6f813b3b4d8bf98dfec8ad1c21a82428402",
+        "skipped_nonprompt_lines": [
+          5408,
+          5409,
+          5410,
+          5411,
+          5412,
+          5413,
+          5414,
+          5415,
+          5416,
+          5417,
+          5418,
+          5419,
+          5420,
+          5421,
+          5422,
+          5423,
+          5424,
+          5425,
+          5426,
+          5427,
+          5428,
+          5429,
+          5430,
+          5431,
+          5432,
+          5433,
+          5434,
+          5435,
+          5436,
+          5437,
+          5438
+        ],
+        "normalized_prompt_lines": [
+          5439
+        ]
+      }
+    ],
+    "syntax_valid": true,
+    "plotting_executed": false,
+    "note": "Recovered heredoc, not a byte-verified standalone original. Not rerun. The terminal transcript interleaves 31 unprompted duplicate paste-echo lines. Those lines are excluded and one displaced shell prompt is normalized. The complete raw excerpt and exact excluded line numbers are preserved."
+  },
+  "plotting_executed": false,
+  "scientific_validation_claimed": false
+}
